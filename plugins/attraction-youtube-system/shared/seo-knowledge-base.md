@@ -31,7 +31,7 @@ density**; how many people click and how long they keep watching decide how far 
   onboarding" → the Model bucket; the bottom of the funnel; the call line first in the description, in the
   call-to-action law's shape (house rules #15).
 - **Navigational** — the member's name, their organization's name, "[name] YouTube" → the channel page and the
-  about section must answer it (`yt-setup`).
+  about section must answer it (`launch-agent-attraction-youtube`).
 - **Career-stage** — "first year real estate agent tips", "real estate agent not making money", "how to get
   your first listing", "real estate agent burnout", "real estate agent part time" → the Situation bucket.
 Favor **long-tail** (3+ words): less competition, better-fit viewers. A new channel lives on long-tail.

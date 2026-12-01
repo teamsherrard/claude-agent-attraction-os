@@ -5,7 +5,7 @@ specific, complete enough that no other skill ever needs to ask "what brokerage 
 your story?". A section that was skipped gets one friendly placeholder line, never an empty heading and
 never an invented fact. Read at Step 4, not before.*
 
-The template files Setup scaffolds (owned by attraction-brain-setup's `references/brain-template/`) carry
+The template files Setup scaffolds (owned by launch-agent-attraction-brain's `references/brain-template/`) carry
 these same headings; this file is the content contract. Where the two differ, the template's heading text
 wins and this file's content rules apply.
 

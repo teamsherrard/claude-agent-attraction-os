@@ -1,7 +1,7 @@
 DEMO BRAIN — fictional member, illustrative data — never publish.
 
 # Taylor — Content Pillars (attraction content plan)
-*identity · pillars, cadence, the two CTAs · owner: the Short-Form System's `sf-gameplan` (the Short-Form Game Plan, run inside `sf-setup`, Week 3) — the Brain never writes this file. The YouTube plugin (Week 4) reads it.*
+*identity · pillars, cadence, the two CTAs · owner: the Short-Form System's `sf-gameplan` (the Short-Form Game Plan, run inside `launch-agent-attraction-short-form`, Week 3) — the Brain never writes this file. The YouTube plugin (Week 4) reads it.*
 *Written 2026-10-06 by `sf-gameplan` (demo — filled so the demo shows the finished product). Doctrine for the author: `shared/attraction-doctrine.md` §13 (Mike's four content types → the five attraction pillars, by these exact names: Authority · Perspective · Story · Proof · Personality).*
 
 **Content pillars (each with its one-line why):**

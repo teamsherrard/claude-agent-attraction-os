@@ -187,7 +187,7 @@ template's Listen · Validate · Reframe · Invite shape. A permanent playbook c
 playbook"* (the sitting's), never written here.
 
 ## The card — "Stacy — [Name]'s Sales Trainer"
-**Rendered by the Week 6 sitting at its close** (`cv-setup` writes `Stacy card: rendered YYYY-MM-DD` under `## Setup`
+**Rendered by the Week 6 sitting at its close** (`launch-agent-attraction-conversion` writes `Stacy card: rendered YYYY-MM-DD` under `## Setup`
 in `identity/conversion.md`). Here it is **re-rendered ONLY when the Top five's Working on list CHANGED in this
 session** (compare the five prompts and their order before and after the write — a score that moves but leaves the
 five the same is not a change) **or when no card exists yet** — the sitting has not run: `conversion.md` is missing

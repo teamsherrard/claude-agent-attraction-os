@@ -59,14 +59,14 @@ Members are encouraged to rename the workspace after their organization. Locate 
      ask: *"Your Brain lives in the [account] Drive — are you connected to that same account right
      now?"*
    - **Local copy exists?** Offer to **rebuild the workspace in the cloud from the local Brain** (a
-     full push through `attraction-brain-setup` Step 1's find-or-create, which writes the marker).
+     full push through `launch-agent-attraction-brain` Step 1's find-or-create, which writes the marker).
    - **Genuinely nothing anywhere** → they are new (or it was deleted): route to **"Set up my
      attraction brain"** — and say plainly that no existing Brain could be found, so they can stop
      you if that is wrong. **A tool error is never "no Brain":** if the search itself failed (auth,
      timeout, permission), say which connector failed and how to reconnect; never conclude the Brain
      doesn't exist and never suggest re-running setup because of an error.
    - **No local `config.md` → you cannot PUSH.** A push needs the provider + workspace from config;
-     if a skill wants to push and there is no config, hand to **attraction-brain-setup Step 1** to
+     if a skill wants to push and there is no config, hand to **launch-agent-attraction-brain Step 1** to
      create the workspace properly first — never invent a destination.
 
 ## PULL — cloud → local *(at session start, or before any Brain operation if local is missing)*
@@ -159,7 +159,7 @@ write, and always before a render.**
 4b. **The sitting's close — hand over the Board AND the Book (the owner, 2026-11-14).** When the calling skill marks
    this push as its sitting's CLOSING push (a weekly system's setup just finished: the Lead Magnet sitting, the
    Short-Form sitting, the YouTube sitting, and the later systems), then after step 4's Board render: run the Book's
-   **What's-next refresh** (`attraction-brain-setup`'s refresh mode, `shared/brain-book-spec.md` → Regeneration rules:
+   **What's-next refresh** (`launch-agent-attraction-brain`'s refresh mode, `shared/brain-book-spec.md` → Regeneration rules:
    Section 9 only, Sections 1 to 8 carried over untouched, about a minute) and **return both links to the calling
    skill** — the Board (`01 · AI Brain/🧠 [Name]'s Brain Board — [date].html`) and the Book (`01 · AI Brain/`, its
    dated name). The calling skill says the hand-over line before its breadcrumb: *"Your Brain Board and your Brain

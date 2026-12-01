@@ -67,7 +67,7 @@ change explains it maybe a third of the time; diagnose normally. **No tree fits:
   error; never let setup template files land over a real Brain.
 - **Routing IS the fix.** The trees end in an owning skill (`attraction-brain-sync`,
   `attraction-brain-migrate`, `attraction-compliance`, `attraction-debrief`, `studio-setup`,
-  `sf-setup`…). Hand off warmly and specifically: *"Found it — your Brain's latest copy is sitting
+  `launch-agent-attraction-short-form`…). Hand off warmly and specifically: *"Found it — your Brain's latest copy is sitting
   safe in your cloud drive; this machine just doesn't have it yet. Starting the restore now."* Then
   let the owning skill work. A scheduled agent is provisioned only by its owner, only with their yes.
 - **Retry discipline:** transient-looking errors get ONE retry. Two failures of the same fix →

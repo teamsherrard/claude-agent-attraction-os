@@ -113,7 +113,7 @@ phase needs them: §3 and §7 (Phase 2), §4 (Phase 3), §5 (Phase 4), §6 (Phas
 CTAs), §13–§14 (Phases 7–9). `references/starter-title-bank.md` at Phase 6 only, and only when the member has no
 titles of their own (the rule is stated there). Never the whole doctrine up front.
 
-**Run from setup (`yt-setup` Step 6b — after the member's Yes).** Setup's Step 6a has already settled the filming
+**Run from setup (`launch-agent-attraction-youtube` Step 6b — after the member's Yes).** Setup's Step 6a has already settled the filming
 day — read from the Brain when Week 4 saved one (written to `Filming day:`, nothing asked), otherwise asked as its
 ONE blanket question, the same for every member (the owner, 2026-11-16: "blanket questions… the same across the
 board", and "we don't really need more questions because they've already gone through a lot of this when they were
@@ -156,7 +156,7 @@ down with — **or asks who they are, what they like or what they are good at.**
 **On demand, a refresh ("refresh my attraction game plan") with the filming day `skipped` on file** first looks for
 a day the Brain now holds (setup's 6a order: `identity/operations.md → Filming window:`, then Week 4's answer): one
 on file is written to `Filming day:` and read back, never asked for. Only when none is on file does it ask that one
-question first, exactly as `yt-setup` Step 6a prints it; the answer replaces the entry and is written to
+question first, exactly as `launch-agent-attraction-youtube` Step 6a prints it; the answer replaces the entry and is written to
 `Filming day:` (this skill writes both). Either way the videos not yet started are re-dated from it — said in one line.
 From the member's Yes at setup's proposal the plan runs through with **no further stops**: the cadence is the one approved at 6a (Phase 2 — one video a
 week unless the member chose two), never asked again; goals at `seeds` are used
@@ -166,7 +166,7 @@ in two lines pointing at the document: no topic list, no title list, no calendar
 the closing hand-off is replaced by handing back to setup (Phase 9 step 7); compliance `unset` is not mentioned
 here (setup's close says the one line). The research line (Phase 3) is still said once — setup says it with its
 announce line; it is a progress line, not a question. **Also not done from setup:** the public channel page is not
-read a second time (the baseline `yt-setup` Step 3 wrote in `channel.md` is the audit's read); nothing is
+read a second time (the baseline `launch-agent-attraction-youtube` Step 3 wrote in `channel.md` is the audit's read); nothing is
 said about Studio screenshots, and the phrase that changes the pace is not said in the chat (it is one line of the
 document's pace band); and
 **the niche pillar's name and the four playlist names already in `identity/channel.md → ## Lanes and playlists` are
@@ -549,7 +549,7 @@ compliance status in plain words (Step 1b's sentence, never the status code).
    nothing here either — the ONE reply of an on-demand run is step 7's (the win line, two short lines, the stop
    line); never the doc in the chat, never a topic list, a title list, the calendar or goal numbers.
 4. **Save** as `🎬 [Name]'s YouTube Game Plan — YYYY-MM-DD` to `03 · Content/Long-Form/` (per
-   `${CLAUDE_PLUGIN_ROOT}/skills/yt-setup/references/drive-structure.md`); a refresh saves a new dated copy —
+   `${CLAUDE_PLUGIN_ROOT}/skills/launch-agent-attraction-youtube/references/drive-structure.md`); a refresh saves a new dated copy —
    newest is current. **Keep the Brain's copy** at `~/attraction-brain/exports/youtube-game-plan-YYYY-MM-DD.txt`:
    the document's text, then the **TITLE NOTES** block — one line per title (lane · the exact title · who it is for
    · the pain · why it is on the list: demand / news (dated) / asked / proven / gap / unresearched / starter — never
@@ -585,7 +585,7 @@ compliance status in plain words (Step 1b's sentence, never the status code).
    inside the 30-day window are swapped for the new titles, `Scripted` and later cards untouched, one line about
    what moved); no link → it builds the board (or, with Notion not connected, puts the Connect button in the chat
    once and says how). An older `declined` → no board step at all, and nothing is said about it.
-7. **Hand off:** inside setup → hand back to `yt-setup` (its Step 7 announces the board next); no closing line
+7. **Hand off:** inside setup → hand back to `launch-agent-attraction-youtube` (its Step 7 announces the board next); no closing line
    here. **On demand — the ONE reply of the run; it opens on the win line and ends on the stop line:**
    *"✓ Your YouTube Game Plan is [built | refreshed] — your four pillars, [one video a week | two videos a week][,
    filming on [day]s]. It's saved under Content → Long-Form: [link], and it opens with your next 7 days.

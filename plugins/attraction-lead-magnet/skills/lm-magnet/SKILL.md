@@ -122,7 +122,7 @@ in another member's guide.
 
 ## Phase 1 — The focus (skip this phase when it was handed to you)
 
-**First: do you have the locked focus and the intake in hand?** If `lm-navigator` (or `lm-magnet-ideas`)
+**First: do you have the locked focus and the intake in hand?** If `launch-agent-attraction-lead-magnet` (or `lm-magnet-ideas`)
 routed here with the focus locked — the shape · the type of agent · the one pain · the promise · "built from:
 [the framework step and its tool or template — or, on an older offer, the UVP mechanism or Teach-first lesson]" — plus the intake bundle, **skip this phase entirely**: the focus is
 set and the bundle joins the Brain as your source material. Go straight to Phase 2. A `planned` row in

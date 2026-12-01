@@ -3,8 +3,8 @@ name: lm-profiles
 description: >
   Writes the member's bios FIRST, in Week 2, after the Partner Offer — every bio / about section
   aligned to the agent-attraction funnel's CTA: Instagram, Facebook, TikTok, LinkedIn, YouTube (the
-  five sections sf-setup refreshes in Week 3), plus X, Threads, Google Business Profile, the
-  brokerage site, and an email signature — each sized to the platform's real limit (count shown),
+  five sections the Short-Form setup refreshes in Week 4), plus X, Threads, Google Business Profile, the
+  brokerage site, and an email signature — each sized to the platform's limit (count shown),
   passing the 5-question profile test (who you are · who you help · the outcome · why believe you ·
   what next) with ONE link (the funnel, else the booking link) and one identity line everywhere.
   Reads the Brain, writes identity/profiles.md and chapter 6 of the Week 3 Kit (no document of its own;
@@ -23,11 +23,11 @@ The three laws and who owns `profiles.md`: `${CLAUDE_PLUGIN_ROOT}/shared/brain-c
 
 **Ownership, said once (the user's ruling, 2026-10-10):** `identity/profiles.md` is **written first by this
 skill, in Week 2**, right after the Partner Offer session — bios are Week 2 homework. It creates the file with
-the five Short-Form headings in `sf-setup`'s order — `## Instagram` · `## Facebook` · `## TikTok` ·
+the five Short-Form headings in `launch-agent-attraction-short-form`'s order — `## Instagram` · `## Facebook` · `## TikTok` ·
 `## LinkedIn` · `## YouTube` — the bio text inside each aligned to the funnel's CTA, then appends its own extra
-platforms AFTER the five. The Short-Form plugin's `sf-setup` (Week 4) is the **updater of those five
+platforms AFTER the five. The Short-Form plugin's `launch-agent-attraction-short-form` (Week 4) is the **updater of those five
 sections**: it refreshes the bio text inside them, preserves every extra section this skill added, and never
-deletes or reorders a heading; `yt-setup` confirms `## YouTube` in Week 5. On a later run this skill reads the
+deletes or reorders a heading; `launch-agent-attraction-youtube` confirms `## YouTube` in Week 5. On a later run this skill reads the
 file if present and refines **inside the same `## <Platform>` section headings** — never renames, reorders, or
 deletes one.
 
@@ -42,7 +42,7 @@ Pull the Brain (house rule 2 — pull before concluding anything is missing), th
 `identity/compliance.md` (**the gate first — unset stops here**; license display rules — some states and
 provinces require the license number or the brokerage name in public profiles: whatever `compliance.md` says
 appears in EVERY long-form bio and never gets cut for space; recruiting scope), **`identity/profiles.md`** if
-it exists (an earlier run's bios, or `sf-setup`'s Week 3 refresh — the starting point for every section; note
+it exists (an earlier run's bios, or `launch-agent-attraction-short-form`'s Week 3 refresh — the starting point for every section; note
 each section's current CTA and link; absent on the first Week 2 run, which is the normal case),
 `identity/profile.md` (name, brokerage, what they're building, market, years, socials, booking link),
 `identity/positioning.md` (the one line, the messaging pillars), `identity/offer.md` (the UVP one-liner
@@ -57,14 +57,14 @@ words), `identity/voice.md` (tone + signature phrases) + `voice-samples.md` (the
 (`brain.md` quick-ref) → else a DM hook ("DM me GUIDE for the [guide, by name]"). Never more than one CTA per bio.
 **Present file = an UPDATE:** show, per platform, what changes and why (usually: the link, the CTA line, the
 identity line tightened to the finalized offer) — never silently rewrite; keep what the earlier run (or
-`sf-setup`'s Week 3 refresh) got right. **Absent file = the first write** — the normal Week 2 case.
+`launch-agent-attraction-short-form`'s Week 3 refresh) got right. **Absent file = the first write** — the normal Week 2 case.
 
 ## Step 1 — The identity line (the AI-search key — build it FIRST)
 One sentence, used VERBATIM as the first line of every platform's bio:
 **"[First Last] — helps [type of agent] [outcome] · [Brokerage as compliance.md requires] · [City]."**
 (e.g. "Taylor Brooks — helps agents in years 1–5 build a business that doesn't reset every January · Real
 Broker · Austin.")
-If an identity line already exists in the file (an earlier run, or `sf-setup`'s refresh), start from it and
+If an identity line already exists in the file (an earlier run, or `launch-agent-attraction-short-form`'s refresh), start from it and
 tighten it to the finalized offer; say what changed. Why (say it to the member in one line, labeled as the system's doctrine): AI assistants and search
 engines recommend people they can identify consistently — the same name + who they help + brokerage + city,
 word-for-word, on every profile is what lets "who should I talk to about joining a team in [city]" answers
@@ -72,7 +72,7 @@ triangulate to THEM. Confirm the identity line with the member once (your turn �
 Outcome, never compensation: "build a business that doesn't reset" is an outcome; "earn rev share" is not.
 
 ## Step 2 — The 5-question profile test (every bio passes it, in order)
-The cohort's rule — shared with `sf-setup` — every profile must answer five questions (built from
+The cohort's rule — shared with `launch-agent-attraction-short-form` — every profile must answer five questions (built from
 `07-instagram/87`'s bio formula):
 1. **Who are you?** — the identity line, or its compressed form.
 2. **Who do you help?** — the type of agent, by stage, in plain words (never a protected characteristic).
@@ -105,7 +105,7 @@ share, stock, or income. Nothing about any other brokerage. The brokerage name a
 | Brokerage site / team site | About | 200–300 words, long-form, proof-woven, the leader lane |
 | Email | Signature block | name · identity line · phone · the one link · the compliance line |
 
-The first five are the sections `sf-setup` refreshes in Week 3 (this skill writes them first); the rest are
+The first five are the sections `launch-agent-attraction-short-form` refreshes in Week 3 (this skill writes them first); the rest are
 this skill's additions. Platform notes that
 earn the expert badge: Instagram counts line breaks + emoji against the 150; LinkedIn's first 300 characters
 decide whether About gets expanded — and LinkedIn is where team leaders and broker-owners live, so the About
@@ -122,7 +122,7 @@ suggest four — the guide · how we work together · the community · the membe
    rules #5 (`set` → one reminder).
 2. Write **`~/attraction-brain/identity/profiles.md`** the way the contract says. **First run (the file is absent, OR present with only the template's `[bio]` placeholders — the normal Week 2
    case, since every Brain ships the empty file) → create or fill it** from the shape in `shared/brain-contract.md`: the header, the
-   five headings in `sf-setup`'s order (`## Instagram` · `## Facebook` · `## TikTok` · `## LinkedIn` ·
+   five headings in `launch-agent-attraction-short-form`'s order (`## Instagram` · `## Facebook` · `## TikTok` · `## LinkedIn` ·
    `## YouTube`), the final bio text inside each (identity line first), then `## X` · `## Threads` ·
    `## Google Business Profile` · `## Brokerage site` · `## Email signature` AFTER the five (same heading
    pattern). **Later run (real bios already inside the headings) → update it:** keep the header and every `## <Platform>` heading
@@ -132,7 +132,7 @@ suggest four — the guide · how we work together · the community · the membe
    (write → push → verify — the write-back law; the push also refreshes their Brain Board). Then hand the pack to
    the kit: inside the Week 2 sitting the navigator runs `lm-package` next; on a standalone run, run `lm-package`
    silently now so chapter 6 of the Week 3 Kit carries the new bios; if that fails, one line names "add my guide to my
-   kit" for later. `sf-setup` refreshes the five sections in Week 3 and keeps everything else; `yt-setup`
+   kit" for later. `launch-agent-attraction-short-form` refreshes the five sections in Week 3 and keeps everything else; `launch-agent-attraction-youtube`
    confirms `## YouTube` in Week 5. `lm-gbp` reuses the Google section; every other system now quotes the same
    identity.
 3. Close (standalone runs only — inside the sitting the navigator's finish line says it): *"Paste each one into its
@@ -140,7 +140,7 @@ suggest four — the guide · how we work together · the community · the membe
    live, your offer sharpens, or your brokerage changes, say 'update my attraction bios' and I'll refresh the whole
    stack."*
 
-## Silent mode (called by `lm-navigator` after the page outline, before the kit)
+## Silent mode (called by `launch-agent-attraction-lead-magnet` after the page outline, before the kit)
 No welcome, no question, no chat delivery: Steps 0–3 as written — except Step 1's doctrine line and its
 confirmation are skipped; the identity line is built from the offer's `Bio-safe line:` and `brain.md` without a
 question (the Brain answers everything — the offer, the market

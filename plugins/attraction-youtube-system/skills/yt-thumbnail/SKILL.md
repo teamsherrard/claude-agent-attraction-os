@@ -31,7 +31,7 @@ photo, paste the prompt, add the words. Apply `${CLAUDE_PLUGIN_ROOT}/shared/hous
   **One line of why for each direction stays in the chat; the scoring is silent** — a member never reads a
   score, a criterion or a rubric.
 - **A thumbnail sheet is never pasted anywhere else** — not a design project, not a design canvas. (The channel
-  BANNER is a different thing: it comes with the Week 3 brand kit — `yt-setup`.)
+  BANNER is a different thing: it comes with the Week 3 brand kit — `launch-agent-attraction-youtube`.)
 - **Member-facing words:** Week 5; "your thumbnail sheet"; plain and warm; never a skill id or a file path in a
   sentence to the member; never lane, bucket, pillar, packaging, "swipe file" or CTR ("how many people click") in
   the chat or on the sheet.

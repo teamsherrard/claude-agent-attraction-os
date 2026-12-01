@@ -36,7 +36,7 @@ unset stops here**; brokerage name display, license display, the compensation po
 agents — as outcomes), `identity/positioning.md` (the one line, the messaging pillars), `identity/avatars.md`
 (the questions agents actually ask), `identity/proof.md` (agents helped, consent; organization today, dated),
 `identity/voice.md` + `voice-samples.md` (the typed samples — every Q&A, post and reply is written in their voice),
-`identity/profiles.md` (the bios `lm-profiles` wrote in Week 2 — the Short-Form plugin's `sf-setup` refreshes them in Week 3 —
+`identity/profiles.md` (the bios `lm-profiles` wrote in Week 2 — the Short-Form plugin's `launch-agent-attraction-short-form` refreshes them in Week 3 —
 reuse the identity line from the first line of the Instagram bio and the `## Google Business Profile` section
 if one exists; never re-invent), and `memory/magnets.md` → `## Current magnet` (the live guide and its funnel URL).
 One status question only, with the answer filled in (your turn — one word): *"I'll assume your Google Business

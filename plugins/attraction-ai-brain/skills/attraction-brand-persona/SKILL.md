@@ -49,7 +49,7 @@ voice".
 
 Read `~/attraction-brain/brain.md` first. If the local copy is missing, pull it with **attraction-brain-sync**
 (never assume "no Brain" from an empty sandbox, and a connector error is never "no Brain" — name the
-connector and how to reconnect). If the cloud has no Brain either, run **attraction-brain-setup** Steps 0–1
+connector and how to reconnect). If the cloud has no Brain either, run **launch-agent-attraction-brain** Steps 0–1
 first so the workspace and storage exist; never write into a headless folder that cannot be saved.
 
 Then decide:
@@ -59,7 +59,7 @@ Then decide:
 | `identity/profile.md` is a template or missing | **First run.** The thirteen questions below, one per turn. |
 | `profile.md` already holds a real person | **Update.** One line, no form: *"I already know you as [name] at [brokerage] in [market]. Tell me what's changed and I'll update it — or say 'start over' to rebuild."* Apply what they give, rewrite the affected sections, keep everything else. Never silently overwrite a real profile. |
 | "update my voice" | **Voice update.** Read `identity/voice.md`, ask what changed in one line, rewrite only that, push. This skill owns later edits to `voice.md` (Setup's voice stop writes it first); never touch `voice-print.md`. |
-| Reached through **attraction-brain-setup** | **Inside Setup — the writer, invoked once at the checkpoint after Conversation 1.** Setup asked the thirteen questions itself and hands you the answers. Read only `references/knowledge-file-template.md`, write the three files silently from those answers (Step 3 and Step 4), push, hand control back. Never re-ask, never re-welcome, never orient, never show a draft. |
+| Reached through **launch-agent-attraction-brain** | **Inside Setup — the writer, invoked once at the checkpoint after Conversation 1.** Setup asked the thirteen questions itself and hands you the answers. Read only `references/knowledge-file-template.md`, write the three files silently from those answers (Step 3 and Step 4), push, hand control back. Never re-ask, never re-welcome, never orient, never show a draft. |
 
 **Never re-ask what the Brain knows.** Fold in and drop the question for anything that is already there:
 a Realtor Brain bridged by **attraction-import** (name, market, years licensed, before-story, agent type),
@@ -170,7 +170,7 @@ a reason. Their story is year one plus "what I'm building and why"; their leader
 to join this program. Never make them feel they have nothing, and never invent history for them.
 
 **When they say "I don't know" or "what do you think?"** — consult only on the questions
-`attraction-brain-setup`'s Principles list (of this conversation's thirteen: the big WHY and the sponsor
+`launch-agent-attraction-brain`'s Principles list (of this conversation's thirteen: the big WHY and the sponsor
 question; no other list exists): two or three options built from their own answers, say why each fits in
 one plain line, give the exact wording, recommend one, let them choose. On every other question, "I don't
 know" is a placeholder and the next question.

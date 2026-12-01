@@ -30,7 +30,7 @@ binds every line the member sees. This skill is the Voice-Print application of t
 be defaulted or invented. If they will not talk or say "you pick", treat it as **skip**: leave a friendly
 placeholder in `voice-print.md` and move on. Never generate a fake voice DNA.
 
-## Setup mode (inside `attraction-brain-setup` — the voice stop, three prompts, one per turn)
+## Setup mode (inside `launch-agent-attraction-brain` — the voice stop, three prompts, one per turn)
 Setup asks the three prompts itself and hands you the three transcripts (typed answers count too, with one
 line that the spoken layer can be added later). The prompts, exactly — one per turn, never bundled:
 1. Using voice dictation, talk about why you're excited about agent attraction.

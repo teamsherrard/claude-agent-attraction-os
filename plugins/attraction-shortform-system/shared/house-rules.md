@@ -12,6 +12,8 @@ brand and every Claude Design piece are Week 3; this plugin is Week 4; YouTube a
 week" — never a number until the owner confirms the dates. Rules #12 to #22 are the 2026-11-14 rewire (the evening's
 live-run rulings folded in); where an older line anywhere in this plugin disagrees with them, they win.
 
+**Never narrate the machine** — the first words of a sitting are its opener; while tools run, nothing is said about them, and no skill id, file name or path ever reaches the member (`${CLAUDE_PLUGIN_ROOT}/shared/how-we-speak.md` §9).
+
 ---
 
 ## 1. How we talk to the member (plain + warm — NEVER technical) — THE most important rule
@@ -41,7 +43,7 @@ assistant — never the machinery. **Vocabulary:** "the member" is the person we
   2026-11-17, shown "What do you do off the clock that the people around you know you for?": "makes no sense
   remove it").** The member is involved at every step — through what they ALREADY said, read back for a Yes or a
   change, not through a second interview. The Week 4 sitting asks exactly ONE question, word for word the same
-  for every member (`sf-setup` Step 3a: the day and place they film), plus one pick (how their first Reel opens).
+  for every member (`launch-agent-attraction-short-form` Step 3a: the day and place they film), plus one pick (how their first Reel opens).
   **The "off the clock" question is deleted — no skill of this plugin asks it, in any wording**, and none asks who
   the member is, what they like or what they are known for: the Brain holds it, or the pillar is drafted and read
   back. **A question is allowed only when** every member can answer it — including one who has never
@@ -69,7 +71,7 @@ assistant — never the machinery. **Vocabulary:** "the member" is the person we
   changed, and stop again; a question → one plain answer, then the stop line again; silence is never a Yes. The
   stop is not a menu and not one of the old questions — the step states what it built. "Do it all" / "don't stop"
   runs the rest without the stops only when the member says it, never offered. Each step still saves and stamps
-  when it is built, so nothing is lost if the member leaves. `sf-setup` carries each step's own stop line.
+  when it is built, so nothing is lost if the member leaves. `launch-agent-attraction-short-form` carries each step's own stop line.
 - **THE MEMBER'S PART AND THE WIN (the owner, 2026-11-15: "the student also needs to feel a WIN that they did
   something to achieve the result" · "a proper customer journey").** The member is the one who builds this; the
   system does the heavy lifting and says so in that order. In a sitting every step has four beats: **the win line**
@@ -412,7 +414,7 @@ the whole Brain, every file; a partial pull is completed first). Therefore:
   week's posts and your workflows."* When the session can show a file in the chat, show the Board file itself as well
   as the link. If the Board or the Book could not rebuild, say which, plainly, with the phrase that retries it
   ("refresh my brain board" / "show me my Brain") — never claim an update that did not happen. A demo Brain gets the
-  same close (the files are tagged DEMO). `sf-setup`'s close after the first Reel, `sf-talkinghead`'s hand-off,
+  same close (the files are tagged DEMO). `launch-agent-attraction-short-form`'s close after the first Reel, `sf-talkinghead`'s hand-off,
   `sf-batch-publish` after a film day and `sf-week-plan`'s close all end this way.
 - **Every scheduled run ends with a push** (rule #18), so the board shows it.
 - **The texts the board shows live in `~/attraction-brain/exports/`** (the Brain syncs `exports/*.txt`): the Game
@@ -451,7 +453,7 @@ performance read is on demand). The five by-phrase workflows still exist and are
 | Mid-week Nudge — "two posts due this week; here is today's script" | `attraction-sf-midweek-nudge` | `sf-week-plan` | by phrase | Wednesdays |
 | Monthly Deep Dive — the analytics report; the step to five proposed once a month at three has held | `attraction-sf-deep-dive` | `sf-analytics` | by phrase | the 1st of the month |
 | Daily Stories Prompt — three story ideas each morning | `attraction-sf-daily-stories` | `sf-stories` | by phrase | each morning |
-| Quarterly Profile Audit — the five-question test on every bio as the offer and proof change | `attraction-sf-profile-audit` | `sf-setup` (profile mode) | by phrase | quarterly |
+| Quarterly Profile Audit — the five-question test on every bio as the offer and proof change | `attraction-sf-profile-audit` | `launch-agent-attraction-short-form` (profile mode) | by phrase | quarterly |
 
 **Win and milestone posts are not a task of their own** (the owner, 2026-11-14): the Monday Week Plan scans the Brain
 (`memory/organization.md`, `identity/proof.md`, the newest wins in `memory/capture-log.md`) for new partners and wins

@@ -138,7 +138,7 @@ value marked "(default — change anytime)". Never a second round of questions, 
 question — the feel came from their voice.
 
 ## Write `identity/brand-visual.md` — the template is the law
-Write the file in the shape of the Brain template (`attraction-brain-setup/references/brain-template/
+Write the file in the shape of the Brain template (`launch-agent-attraction-brain/references/brain-template/
 attraction-brain/identity/brand-visual.md`): **Inventory** (the five answers, including the `Examples:` line) ·
 **Direction** (the derived feel — the member's correction verbatim if they gave one — the references from
 their examples or the three looks, the proposed colours with codes and roles, the font direction as the type

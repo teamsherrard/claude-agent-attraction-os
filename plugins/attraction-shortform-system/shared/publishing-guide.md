@@ -1,7 +1,7 @@
 # Publishing Guide — schedule + post (bring your own tool)
 
 How the system gets a finished post onto the member's socials through the tool they chose. Every workflow calls this
-at its scheduling step; `metricool-system` and `sf-batch-publish` own the scheduling conversation; `sf-setup` asks the one
+at its scheduling step; `metricool-system` and `sf-batch-publish` own the scheduling conversation; `launch-agent-attraction-short-form` asks the one
 statement (Metricool, stated — Mike, 2026-11-22; GoHighLevel only for a member who says they run it) as its last item after the Monday Week Plan and connects the tool — **the posting tool is
 not optional** (the owner, 2026-11-14 evening; house rules #21): never copy-paste as the plan, never an "optional"
 posting line. Apply house rules — talk plain, never "API" or "OAuth" in front of the member; "token" only as the thing they
@@ -31,7 +31,7 @@ paste into the connector's own fields, never into chat.
 
 ## Step 1 — Which tool? (read the Brain)
 Read the `Posting tool:` line in `~/attraction-brain/identity/publishing.md`. Its values (`declined` is gone — the
-owner, 2026-11-14): `manual` (the placeholder from the day `sf-setup` creates the file until its posting step runs,
+owner, 2026-11-14): `manual` (the placeholder from the day `launch-agent-attraction-short-form` creates the file until its posting step runs,
 the same sitting) · `chosen: metricool — connect pending` · `chosen: gohighlevel — connect pending` · `metricool ·
 connected YYYY-MM-DD · brand [name]` · `gohighlevel · connected YYYY-MM-DD · location [name]`.
 - **`manual`** (or the line is empty) — the one question has not been asked yet → ask it (the connect flow, below),

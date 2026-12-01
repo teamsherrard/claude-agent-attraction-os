@@ -68,7 +68,7 @@ doctrine is what makes the written portrait specific.
 
 | Situation | What you do |
 |---|---|
-| **DERIVE — inside setup, after Conversation 3** (`attraction-brain-setup` hands over) | **Zero questions.** Derive the primary group (and a second only when the answers clearly point to one) from the files above, write `avatars.md`, hand control back. The member sees it in the Book's "Who your story speaks to" section, never a card to approve. |
+| **DERIVE — inside setup, after Conversation 3** (`launch-agent-attraction-brain` hands over) | **Zero questions.** Derive the primary group (and a second only when the answers clearly point to one) from the files above, write `avatars.md`, hand control back. The member sees it in the Book's "Who your story speaks to" section, never a card to approve. |
 | **Standalone, no real group yet** (setup was skipped or the file is a template) | DERIVE from whatever the Brain holds; if the Brain holds no story at all, say so in one line and point at "set up my attraction brain" — never interview here. |
 | **REFINE** (a real group exists — "who should I attract", "refine who I attract", "update my agent avatars") | Show the inferred group in three lines ("Here's who your story speaks to, from what you've told me: …"), then at most two questions about the AGENT (never about a type): *"What's the one thing you hear from agents like this, in their words?"* and *"What have they already tried that didn't work?"* Edit the portrait; never silently overwrite. |
 | **"Add a second avatar"** (content or conversations are pulling a different kind of agent) | One question — *"Who's been reaching out or relating lately — tell me about one of them."* — then derive the second group from that answer plus the Brain, in the short form. |
@@ -138,7 +138,7 @@ primary group when the member's skill plainly speaks to more.
 
 Written for the Brain (third person about the agent, "you" for the member where it reads naturally),
 developed from the sources above and the doctrine, never transcribed. The template
-(`attraction-brain-setup/references/brain-template/attraction-brain/identity/avatars.md`) carries every
+(`launch-agent-attraction-brain/references/brain-template/attraction-brain/identity/avatars.md`) carries every
 heading and field name every other plugin reads — keep them exactly; only how the file is produced changed.
 Four fields are mandatory per group because the Book's "Who your story speaks to" section and every content
 skill render them: **Their biggest problem, in their words** (the member's words, from the mistakes they
@@ -178,7 +178,7 @@ once, then stop.
 
 ## Close
 
-Inside setup (DERIVE): hand control back to `attraction-brain-setup` silently — its breadcrumb says *"I know
+Inside setup (DERIVE): hand control back to `launch-agent-attraction-brain` silently — its breadcrumb says *"I know
 who they'll land with."*
 
 Standalone or REFINE: a short brief, warm, no file names —

@@ -14,6 +14,8 @@ marked "2026-11-21" are the owner's decisions after the full review of that date
 Mike's rulings of 2026-11-23 — wins over everything in this file, the doctrine's own text included** (Mike is the
 partner; his doctrine is the source of truth, and §0 is its newest page).
 
+**Never narrate the machine** — the first words of a sitting are its opener; while tools run, nothing is said about them, and no skill id, file name or path ever reaches the member (`${CLAUDE_PLUGIN_ROOT}/shared/how-we-speak.md` §9).
+
 ## 0. Mike's rulings, 2026-11-23 (they win over every line below and over any older line anywhere in this plugin)
 1. **No channel trailer. Anywhere.** Not in the first videos, not on the board, not in the Game Plan, not on the
    Channel Page (eight pieces, never a ninth), not in setup's close. ("You may not even be able to add one until you
@@ -21,7 +23,7 @@ partner; his doctrine is the source of truth, and §0 is its newest page).
    trailer` is never said.
 2. **The first three videos, exactly — never three announced and four listed:** (1) **THE BLUEPRINT** — the
    most-searched topic that can be associated with the member's value proposition, taught start to finish (the
-   first-video rule: `yt-setup` Step 6a, `yt-gameplan`); (2) **WHY I JOINED MY BROKERAGE** (the Why I Switched
+   first-video rule: `launch-agent-attraction-youtube` Step 6a, `yt-gameplan`); (2) **WHY I JOINED MY BROKERAGE** (the Why I Switched
    format — the former brokerage never named; no switch on file → "Why I chose my brokerage"); (3) **AN INTERVIEW
    WITH ANOTHER AGENT**. The 8-video cycle's locked order at one a week follows from it: the blueprint (topic) · why
    I joined my brokerage (the first cycle's model slot) · interview · topic · interview · topic · interview ·
@@ -45,7 +47,7 @@ partner; his doctrine is the source of truth, and §0 is its newest page).
    no link-check machinery runs for one, no "watch first" line is said. Research may still look at what works under
    the hood; it never prints a link to the member. (Rule #6's link rule is replaced by this one.)
 6. **ONE video a week, fully broken down — never a batch of summaries.** The sitting scripts the FIRST video in
-   full (`yt-setup` Step 9, by `yt-script`'s full mode); the Monday Kickoff drafts ONE video in full each week.
+   full (`launch-agent-attraction-youtube` Step 9, by `yt-script`'s full mode); the Monday Kickoff drafts ONE video in full each week.
    "In full" = BOTH forms in the one package: **(a) the bullet-point breakdown with a word-for-word SCRIPTED HOOK**,
    and **(b) the full teleprompter script, 8 to 12 minutes**. "script my first three videos" (the batch) and its
    First Batch — Film Day sheet are retired as a member path. An interview week = the question list, no script. The
@@ -294,7 +296,7 @@ silently); the calendar in the Brain and the Game Plan doc are the window. Bring
 the Brain Board (rule #20) is the read-only map** — never the other way round.
 
 ## 12. The setup journey (one order, announced out loud — Week 5)
-`yt-setup` runs five steps the member hears one at a time — *"Okay, cool, now I'm going to…"* — with one fact
+`launch-agent-attraction-youtube` runs five steps the member hears one at a time — *"Okay, cool, now I'm going to…"* — with one fact
 question (the channel) and **at most one blanket question, its Step 6a's — the filming day, asked only when no
 filming day is on file** (2026-11-21: a day already on file from Week 4 is read back in the proposal and never
 asked — rule #23's blanket-question paragraph), about thirty-five minutes. **One step per reply, and every reply ends on its stop** — the
@@ -476,7 +478,7 @@ thumbnails land in the video's own folder next to the sheet.
 
 **The banner.** The channel banner is NOT written here and gets no new brief: the Week 3 brand kit already made it
 (the canonical file `banner-youtube.png` in the member's Brand folder; `identity/brand-visual.md → ## Final kit`
-records the kit). `yt-setup` looks for it — found → one line pointing at it and at where it goes in YouTube Studio
+records the kit). `launch-agent-attraction-youtube` looks for it — found → one line pointing at it and at where it goes in YouTube Studio
 (Customization → Profile → Banner image, then Publish — checked 2026-11-21; never "the Branding page"); not
 found → one line (*"Your banner comes from your brand kit — in your Claude Design project say 'make my brand kit'
 and it builds your YouTube banner first; then upload it here."*) plus the short words-only brief kept as the copy
@@ -517,7 +519,7 @@ read as the YouTube cadence. The board carries four or five cards at one a week,
 Every skill that writes the Brain pushes through `attraction-brain-sync` immediately (write → push → verify — the
 second law); the sync re-renders the member's **Brain Board** on every push, from the WHOLE local Brain (a PULL is the
 whole Brain, every file; a partial pull is completed first). Therefore:
-- **`yt-setup`'s closing push** — after the first video — goes through `attraction-brain-sync` marked as **the
+- **`launch-agent-attraction-youtube`'s closing push** — after the first video — goes through `attraction-brain-sync` marked as **the
   sitting's closing push**: the sync rebuilds the Brain Board AND refreshes the Brain Book's "What's next" page and
   hands back two links (both files in the member's `01 · AI Brain` folder). The close is a fixed, visible step (the
   owner, 2026-11-14 evening), never a passing mention — in this shape, before the breadcrumb: *"Your Brain Board and
@@ -531,7 +533,7 @@ whole Brain, every file; a partial pull is completed first). Therefore:
   named plainly with the retry phrase ("refresh my brain board") — never claimed.
 - **Every scheduled run ends with a push** (rule #21), so the board shows it.
 - **The texts the board shows live in `~/attraction-brain/exports/`** (the Brain syncs `exports/*.txt`), written
-  beside the `.docx` in the same run: the Channel Page as `channel-kit-YYYY-MM-DD.txt` (`yt-setup`; the file name is
+  beside the `.docx` in the same run: the Channel Page as `channel-kit-YYYY-MM-DD.txt` (`launch-agent-attraction-youtube`; the file name is
   unchanged), the Game Plan as `youtube-game-plan-YYYY-MM-DD.txt` (`yt-gameplan` — the document's text plus the
   TITLE NOTES), the Monday Kickoff's NOTE as `youtube-kickoff-YYYY-MM-DD.txt` (`yt-briefing` — one name, one
   meaning, in every file), each Monthly Channel Review as `youtube-review-YYYY-MM-DD.txt` (`yt-triggers`) — those four are kept for the board (today its page shows the Kickoff's note, the last review, the last video read and the Game Plan's date). Two more are kept the same way: each deep dive and each on-demand
@@ -564,13 +566,13 @@ The weekly numbers are the member's on demand ("how did my video do", "which vid
   Monthly Channel Review" will do only when it has READ a task id on that workflow's line in `config.md → ##
   YouTube (Week 5)`; `later`, `paused`, no line, or a demo Brain → the sentence is left out. The Game Plan document
   names neither — it is written before any workflow is on.
-- **The card's Yes, told not asked (rule #23).** The one card at the journey's fourth step (`yt-setup` Step 8) states the one workflow — the Kickoff, with its
+- **The card's Yes, told not asked (rule #23).** The one card at the journey's fourth step (`launch-agent-attraction-youtube` Step 8) states the one workflow — the Kickoff, with its
   first-Monday review — in plain words with its time and the email note, and closes with "Say Yes" — never "all, some, or not yet", never a choice of defaults.
   **The card is its own short message — nothing else in it, at most 70 words before "Say Yes"** (the owner's
-  review; `skills/yt-setup/references/workflows-consent.md` holds its words). A
+  review; `skills/launch-agent-attraction-youtube/references/workflows-consent.md` holds its words). A
   task is provisioned with `create_scheduled_task` — always with a plain `title` the member will recognise in their
   Scheduled list ("Your Monday Kickoff") and the one-line `description` the tool
-  requires, both fixed in `yt-setup/references/workflows-consent.md` — only on that Yes (or the owning skill's own "turn on …" phrase
+  requires, both fixed in `launch-agent-attraction-youtube/references/workflows-consent.md` — only on that Yes (or the owning skill's own "turn on …" phrase
   after a pause), its prompt the verbatim file in the owning skill's `references/`, verified with
   `list_scheduled_tasks` (adopt an existing twin, never create a second). Never claim a schedule that did not save. A
   demo Brain never gets a task.
@@ -701,12 +703,12 @@ this sitting's question about which topic the member could talk about for twenty
 question doesn't really make sense. I'm a bit confused about how to answer it or why it is important. Why is this
 needed?").** The member is
 involved at every step — through what they ALREADY said, read back for a Yes or a change, not through a second
-interview. The Week 5 sitting asks **at most ONE question**, word for word the same for every member (`yt-setup`
+interview. The Week 5 sitting asks **at most ONE question**, word for word the same for every member (`launch-agent-attraction-youtube`
 Step 6a: the day they can film a full video) — **and only when no filming day is on file** (2026-11-21). A day
 already on file — Week 4's, or an earlier YouTube sitting's (rule #12 has the order) — is never asked for: setup
 writes it to `channel.md → Filming day:` and reads it back in the proposal's pace line, where the member's Yes or
 change is their part. Which topic the first full video is on is chosen from the Brain by the
-first-video rule (`yt-setup` Step 6a, `yt-gameplan`) and read back with where it came from — never asked.
+first-video rule (`launch-agent-attraction-youtube` Step 6a, `yt-gameplan`) and read back with where it came from — never asked.
 **Never a question about who the member is, what they like or what they are good at** — the Brain holds it, or it
 is drafted and read back.
 **A question is allowed only when** every member can answer it — including one who has never attracted an agent
@@ -756,7 +758,7 @@ sense and three different "kits". So, in every skill of this plugin:
   Brain predates is created by this plugin's own write where the contract allows it (the calendar file) or named
   once, plainly, with its exact phrase, at the step that needs it — never as a trailing aside.
 - **One "kit".** To the member "your kit" is always the Week 3 Kit and "your brand kit" the Week 3 design pieces.
-  The document `yt-setup` saves is **"your Channel Page"** (the document "Channel Page — [Name]") — never a kit.
+  The document `launch-agent-attraction-youtube` saves is **"your Channel Page"** (the document "Channel Page — [Name]") — never a kit.
   Its export keeps the file name `channel-kit-YYYY-MM-DD.txt` and the `Setup:` stamp keeps the value `kit done`;
   neither is ever shown to the member.
 - **The member's words, in every sentence they read or hear** — rule #4 has the list and the words that are never

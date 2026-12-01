@@ -59,12 +59,12 @@ method per section, the calendar's date rules, the gate). The starter hook bank
 and only where the member's own material leaves a pillar short — the rank there is law.
 
 ## Three ways it runs
-- **Inside setup** (`sf-setup` Step 3 — the normal Week 4 path): the member just heard *"now I'm going to build
+- **Inside setup** (`launch-agent-attraction-short-form` Step 3 — the normal Week 4 path): the member just heard *"now I'm going to build
   your Short-Form Game Plan"*; the two keywords, the platforms and the profiles are already confirmed. **It runs in TWO
   replies, AFTER setup's one blanket question (the owner, 2026-11-15: "it should WAIT for me"; 2026-11-16: the
   questions are "blanket… the same across the board", and "we don't really need more questions because they've
   already gone through a lot of this when they were building their AI brain"; 2026-11-17, on the "off the clock"
-  question: "makes no sense remove it"):** `sf-setup` Step 3a has asked the member its one question — the day and
+  question: "makes no sense remove it"):** `launch-agent-attraction-short-form` Step 3a has asked the member its one question — the day and
   place they film — and saved the answer under `identity/content-pillars.md → ## In your words`; first Phases 1 to
   3 — the pillars and the week are PROPOSED from the member's Brain and that answer in one short message, saved, and the reply stops on setup's stop line (the document is NOT
   built yet);
@@ -131,7 +131,7 @@ Phase 5 → `identity/voice.md` · Phase 6 → `memory/intel.md` · `memory/cont
 every state — but `unset` means the hooks and the calendar's posts cannot ship: put it on the plan's section 7
 line (*"compliance: not set — nothing posts until it is"*) and, on demand, say so once in plain words and route to
 `attraction-compliance` after delivery. **Inside setup this skill says no compliance line in chat** — the section 7
-line carries it and `sf-setup`'s close says the one compliance line of the whole sitting. `set` → apply the
+line carries it and `launch-agent-attraction-short-form`'s close says the one compliance line of the whole sitting. `set` → apply the
 cardinal rules and the no-compensation rule to every line now and remind once at the end (inside setup: setup's
 close does); `confirmed` → apply. "If empty, proceed" is banned.
 
@@ -152,7 +152,7 @@ Same structure, same gate.
   more of them — the Brain already holds the rest).** Read `identity/content-pillars.md → ## In your words`: the
   member's answer about their week (and an `Off the clock` line, where an earlier version saved one). The pillars
   and the week are PROPOSED in one short message,
-  in the shape `sf-setup` Step 3a prints — each pillar one line with where in the member's own Brain it came from
+  in the shape `launch-agent-attraction-short-form` Step 3a prints — each pillar one line with where in the member's own Brain it came from
   ("from your method", "from the story you told in Week 1"), then the
   week with their filming day — and the reply ENDS on setup's stop line: *"**If that sounds like you, say Yes** and I'll build your Game Plan on it — your next thirty days of posts — or tell me what to change: a pillar, how many posts a week, or your filming day. **Your turn.**"* (a statement, not a second question — the
   sitting promised one) **No question is ever asked that assumes the member has attracted an
@@ -161,7 +161,7 @@ Same structure, same gate.
   rules (the five OS pillars stay five; the cadence and the filming day are the member's to set), show only what
   changed, save, and stop again with the same line. ManyChat is told, never asked (Phase 5); the platforms are
   stated (Phase 3); nothing else is a question. On demand the same applies to a first BUILD: when `## In your
-  words` holds no `Your week` entry the one blanket question is asked first, exactly as `sf-setup` Step 3a prints
+  words` holds no `Your week` entry the one blanket question is asked first, exactly as `launch-agent-attraction-short-form` Step 3a prints
   it and in plain chat — never on a question card, never with options (this skill then saves the answer itself);
   then the proposal, then the Yes. An UPDATE changes the one part the member named and says so.
 
@@ -285,7 +285,7 @@ it names the time, never one or two. **The 15-minute routine** (same time every 
 question, answer every DM the same day, five real comments on agents' posts in the lane, never a negative one) is
 one line in the document.
 Proposed, in one line: *"Your week: two Reels you film and one carousel you post — three posts, every week,
-starting this week. Filming on [day]s."* **Then the stop line, and the reply ends** (inside setup, `sf-setup` Step
+starting this week. Filming on [day]s."* **Then the stop line, and the reply ends** (inside setup, `launch-agent-attraction-short-form` Step
 3a's line; on demand the same words): *"**If that sounds like you, say Yes** and I'll build your Game Plan on it —
 your next four weeks, with a date on every post — or tell me what to change: a pillar, or your filming day. **Your
 turn.**"* The lines below are written now (they are the proposal on file); a change at the stop rewrites them
@@ -471,7 +471,7 @@ board or keyword-sheet lines.
    week, section 9 as the three lines in order —, the SOURCES band (every search and page read, dated; `starter` and `unresearched`
    rows counted; demo → "nothing searched"), the closing paragraph (consistency before cleverness — "be consistent,
    not complicated", `07-instagram/89`), the stamp per house rules #4 (byline and footer only).
-3. **Deliver in chat — on demand only; inside setup nothing is said here** (`sf-setup` Step 3b's own hand-over
+3. **Deliver in chat — on demand only; inside setup nothing is said here** (`launch-agent-attraction-short-form` Step 3b's own hand-over
    lines are the only ones the member reads — never the inventory twice, never the location twice) — a warm
    summary, not the doc: *"Here's your Short-Form Game Plan — two Reels and one carousel a week, filming on
    [day], with a date on every post for the next four weeks. It's in your workspace under Content → Short-Form."*
@@ -486,7 +486,7 @@ board or keyword-sheet lines.
    `YYYY-MM-DD → YYYY-MM-DD` · research budget used) and the hooks block; `publishing.md` — the strategy lines from Phases 3 and 5 and, inside setup,
    `Short-form setup: game plan done`; `memory/content-calendar.md` — the window; the exports text. Push via
    `attraction-brain-sync`, verify — **the push re-renders the Brain Board**.
-6. **Hand off.** Inside setup → return to `sf-setup` Step 3b, which hands the plan over and says its stop line (the
+6. **Hand off.** Inside setup → return to `launch-agent-attraction-short-form` Step 3b, which hands the plan over and says its stop line (the
    board is NOT started in this reply; setup's close names the Brain Board). On demand → *"Your Brain Board is updated. Say 'map my next 30 days' and these thirty days go onto your
    content board; 'script my first attraction reel' scripts your first Reel."*
 

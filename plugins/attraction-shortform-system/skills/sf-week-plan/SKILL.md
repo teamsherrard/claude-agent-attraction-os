@@ -240,7 +240,7 @@ Read `config.md`'s Short-Form block, call `list_scheduled_tasks`, and show — i
 | Mid-week Nudge | Wednesdays | by phrase | this skill | `attraction-sf-midweek-nudge` |
 | Monthly Deep Dive | the 1st of the month | by phrase | `sf-analytics` | `attraction-sf-deep-dive` |
 | Daily Stories Prompt | each morning | by phrase | `sf-stories` | `attraction-sf-daily-stories` |
-| Quarterly Profile Audit | quarterly | by phrase | `sf-setup` | `attraction-sf-profile-audit` |
+| Quarterly Profile Audit | quarterly | by phrase | `launch-agent-attraction-short-form` | `attraction-sf-profile-audit` |
 
 Each workflow's line in the block is found by its label (the locked label — `Week Plan task:` ·
 `Daily Stories task:` and the rest of the contract's list) or by its task id value; a line missing is `later`. The five

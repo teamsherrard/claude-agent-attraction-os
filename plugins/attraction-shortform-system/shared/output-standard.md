@@ -277,7 +277,7 @@ the calendar is the five columns above, dates are written "Tue, Nov 17" (never 2
 "carries", "branch", "the OS default", "the kit's CALLS TO ACTION table, verbatim" or a System ID appears anywhere.
 
 **The bios have no document** (the owner's ruling, 2026-11-14 — the former profile pack is retired): they live in
-chapter 6 of the kit and in `identity/profiles.md`. A bio `sf-setup` refreshes (only when the offer, the proof or the
+chapter 6 of the kit and in `identity/profiles.md`. A bio `launch-agent-attraction-short-form` refreshes (only when the offer, the proof or the
 funnel URL changed) is shown in chat as a copy block under a clear label, written back to `profiles.md` and pushed.
 
 **The Carousel build sheet** (`sf-carousel` → `03 · Content/Graphics/[month]/`, named `YYYY-MM-DD · Carousel · [Short

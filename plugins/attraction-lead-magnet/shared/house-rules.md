@@ -8,6 +8,8 @@ consultant not scribe) — every skill reads them **by reference, never copied i
 what this plugin adds. Read `${CLAUDE_PLUGIN_ROOT}/shared/brain-contract.md` for the three laws and what this
 plugin reads and writes.
 
+**Never narrate the machine** — the first words of a sitting are its opener; while tools run, nothing is said about them, and no skill id, file name or path ever reaches the member (`${CLAUDE_PLUGIN_ROOT}/shared/how-we-speak.md` §9).
+
 **Vocabulary (for you, never out loud):** "the member" is the real estate leader we serve — the person
 attracting agents to a cloud-brokerage organization, a local team, or a local brokerage. "Agents" are the
 licensed agents they attract. The reader of every magnet, page, email, and DM this plugin writes is a
@@ -245,7 +247,7 @@ The two documents sell each other. They are built in order — magnet first, fun
   read off the magnet doc. One story, not two.
 - What's marketed on the page is precisely what the agent receives. No mismatch, ever.
 
-If a page is asked for and no magnet exists yet, the front door (`lm-navigator`) owns that cold start — it
+If a page is asked for and no magnet exists yet, the front door (`launch-agent-attraction-lead-magnet`) owns that cold start — it
 writes the guide first, then comes back to the page.
 
 ---
@@ -329,7 +331,7 @@ never in the document.** A different idea of the member's own is sized against t
   captured row) is one of the candidates the recommender sizes — never a queue-jumper, never ignored.
 - **Compliance gate hard** (rule #5): the magnet is public; unset blocks the document; compensation numbers
   follow the strict default.
-- The navigator (`lm-navigator`) owns the session order (the Week 2 outcome statement → the offer → one
+- The navigator (`launch-agent-attraction-lead-magnet`) owns the session order (the Week 2 outcome statement → the offer → one
   recommendation → the yes → the intake → the magnet → the funnel outline); the recommender owns the
   recommendation and the next best; the magnet skill honours a locked focus handed to it and runs the
   recommender itself when entered without one.
@@ -360,8 +362,8 @@ between sessions; only the cloud copy survives. The writes (full shapes in `shar
 - **`memory/list-growth.md`** — the list tool, the nurture sequence status, the weekly list numbers, and the
   partners ledger.
 - **`identity/profiles.md`** — the bios. **`lm-profiles` (Week 2) writes it first** — the five headings in
-  `sf-setup`'s order (Instagram · Facebook · TikTok · LinkedIn · YouTube), the bio text inside each aligned to
-  the funnel's CTA, its own extra platforms appended after the five; the Short-Form plugin's `sf-setup`
+  `launch-agent-attraction-short-form`'s order (Instagram · Facebook · TikTok · LinkedIn · YouTube), the bio text inside each aligned to
+  the funnel's CTA, its own extra platforms appended after the five; the Short-Form plugin's `launch-agent-attraction-short-form`
   (Week 3) then refreshes the bio text inside those five sections and preserves every extra section and
   update line (never renames, reorders, or deletes one). A later `lm-profiles` run reads the file if present
   and refines inside the same headings.

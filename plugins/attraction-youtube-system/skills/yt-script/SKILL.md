@@ -106,7 +106,7 @@ and §10 (the two CTAs) only if a line needs re-grounding. Never the whole doctr
   your compliance basics are set"** (the line under the script's title; the brokerage's wording never invented),
   and say ONE line at the close of the chat: *"One thing before you film this: say 'paste my compliance link' — two
   minutes — so your brokerage's wording is on it."* (inside `yt-make-video`, that chat's close says its own one
-  line and this skill stays silent; the same inside `yt-setup`'s close — the sitting's own close says it). set → write, apply, remind once at the close: *"One thing: check this wording
+  line and this skill stays silent; the same inside `launch-agent-attraction-youtube`'s close — the sitting's own close says it). set → write, apply, remind once at the close: *"One thing: check this wording
   with your brokerage, then say 'confirm my compliance'."* confirmed → write, apply.
 - Missing local Brain → `attraction-brain-sync` first; a tool error is never "no Brain."
 
@@ -215,7 +215,7 @@ them for the week's Reels. Nothing more is written here.
 
 ## Step 7 — Save, log, push (write → push → verify)
 1. The video folder `03 · Content/Long-Form/YYYY-MM-DD · [Title]/` (resolve per
-   `${CLAUDE_PLUGIN_ROOT}/skills/yt-setup/references/drive-structure.md`; create only now). Render on the Script
+   `${CLAUDE_PLUGIN_ROOT}/skills/launch-agent-attraction-youtube/references/drive-structure.md`; create only now). Render on the Script
    skeleton (`references/script-format.md` → `${CLAUDE_PLUGIN_ROOT}/shared/doc-format.md`) via `render_doc.py`;
    upload as **`Script`**. Confirm plainly: *"Saved under Content → Long-Form → [video] → Script."*
 2. **The content-log row at Scripted** (`memory/content-log.md`, the locked shape): Date · Platform `YouTube` ·
@@ -226,12 +226,12 @@ them for the week's Reels. Nothing more is written here.
    **update that row** — never a second one. A captured idea the member brought straight here → mark its
    `ideas.md` row used now (make-video does this otherwise). When they have the board, the document goes onto the card —
    form (a), the scripted hook and the breakdown, into 🎯 THE HOOK; form (b), the full teleprompter script, into
-   🎬 SCRIPT (make-video Step 6, the Monday Kickoff or `yt-setup`'s close writes the card; replaced in place, never
+   🎬 SCRIPT (make-video Step 6, the Monday Kickoff or `launch-agent-attraction-youtube`'s close writes the card; replaced in place, never
    stacked).
 3. Stamp the story's Used-where. Push via `attraction-brain-sync`; verify. Save fails → say it is not saved,
    keep the script visible, retry once, stop.
 
-## Hand-off (a script asked for on its own — inside `yt-make-video` that chat's reply 2, or inside `yt-setup`'s close that sitting's Step 5 of 5, says its lines and this skill stays silent)
+## Hand-off (a script asked for on its own — inside `yt-make-video` that chat's reply 2, or inside `launch-agent-attraction-youtube`'s close that sitting's Step 5 of 5, says its lines and this skill stays silent)
 The reply is short; the document holds the script — never the whole script in the chat. In this order: *"✓ Your
 video '[title]' is written in full — the breakdown and the script, about [n] minutes."* · where it is saved, in plain
 words · the opening line ·

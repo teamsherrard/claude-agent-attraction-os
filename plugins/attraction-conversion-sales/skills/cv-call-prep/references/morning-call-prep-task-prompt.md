@@ -1,6 +1,6 @@
 # Morning Call Prep — Scheduled Task Prompt (Week 6 · Brain-native, workspace-backed, draft-only)
 
-Create ONLY after the member's explicit Yes — the Yes on `cv-setup`'s card (its card — the fourth of the member's five steps) or "turn on my morning
+Create ONLY after the member's explicit Yes — the Yes on `launch-agent-attraction-conversion`'s card (its card — the fourth of the member's five steps) or "turn on my morning
 call prep" later (`cv-call-prep` → "The Morning Call Prep — the one thing that runs"): `list_scheduled_tasks`
 first (adopt `cv-morning-call-prep-daily` if it exists, never a twin), else `create_scheduled_task` with
 `taskId: cv-morning-call-prep-daily`, `title: Your Morning Call Prep`, `cronExpression: 0 7 * * *` (7:00 am, or

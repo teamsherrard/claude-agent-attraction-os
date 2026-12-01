@@ -2,12 +2,12 @@
 
 *Mike's thirteen questions of Setup Conversation 1 ("who you are as a leader"), one per turn, with no
 follow-ups except two — Q10's prompts when the brokerage story comes back thin, and the one on Q12 when the
-story comes back as a one-line summary — and the common answers. Inside Setup, `attraction-brain-setup` asks
+story comes back as a one-line summary — and the common answers. Inside Setup, `launch-agent-attraction-brain` asks
 the questions itself; this guide is read when YOU ask the first question (a standalone run), and its rules on
 answers bind the writer either way. The questions are the owner's (2026-11-02); do not add to them, bundle
 them, or reorder them. Follow `shared/ask-once-default.md`: one plain question per turn inside the Brain setup,
 every question a handoff, every question skippable; "I don't know" earns a consult only on the questions
-`attraction-brain-setup`'s Principles list (the WHY, the sponsor, the strategy, the 12-month number) — no
+`launch-agent-attraction-brain`'s Principles list (the WHY, the sponsor, the strategy, the 12-month number) — no
 other list.*
 
 ## How to run it
@@ -121,7 +121,7 @@ cap that did not move, or a conversation. "Haven't fully decided" is recorded as
 | "The hardest stretch is right now." | Record it as the present tense. The "who relates to this" line practically writes itself: agents in the same stretch. |
 | "I haven't decided to build an organization." | Fine and common. Record "deciding" and the reason they are in the room. No push. |
 | "My why is to make a lot of money." | Write what they say — no follow-up; the second spoken answer deepens it. Never invent a nobler reason. |
-| "Can you just write something good?" | The WHY is on `attraction-brain-setup`'s consult list, so consult: propose 2–3 WHY lines built only from what they have told you (the before-story, the family they mentioned, the agent they helped), say why each fits, recommend one, let them choose. Mark it "(drafted — confirm)". |
+| "Can you just write something good?" | The WHY is on `launch-agent-attraction-brain`'s consult list, so consult: propose 2–3 WHY lines built only from what they have told you (the before-story, the family they mentioned, the agent they helped), say why each fits, recommend one, let them choose. Mark it "(drafted — confirm)". |
 
 ---
 

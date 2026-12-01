@@ -1,8 +1,8 @@
 # Monday Kickoff — Scheduled Task Prompt (Week 5 · Brain-native, workspace-backed, draft-only)
 
-Create ONLY after the member's explicit yes — the Yes on `yt-setup`'s workflows card (the journey's fourth step) or
+Create ONLY after the member's explicit yes — the Yes on `launch-agent-attraction-youtube`'s workflows card (the journey's fourth step) or
 "turn on my attraction Monday kickoff" (`yt-briefing` Step 5, from `paused` or `later`) — per
-`${CLAUDE_PLUGIN_ROOT}/skills/yt-setup/references/workflows-consent.md`: `list_scheduled_tasks` first (adopt
+`${CLAUDE_PLUGIN_ROOT}/skills/launch-agent-attraction-youtube/references/workflows-consent.md`: `list_scheduled_tasks` first (adopt
 `attraction-monday-kickoff` if it exists, never a twin), else `create_scheduled_task` with
 `taskId: attraction-monday-kickoff`, `cronExpression: 0 9 * * 1` (Mondays 9:00 am, or the member's hour, in
 their local time from `~/attraction-brain/config.md → Timezone`), the block below as the task `prompt`
