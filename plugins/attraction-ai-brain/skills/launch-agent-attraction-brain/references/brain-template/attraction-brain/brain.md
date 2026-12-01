@@ -52,7 +52,7 @@ If `~/attraction-brain/` is missing, pull it with **attraction-brain-sync** firs
 - **Voice in one line:** [from the three spoken answers — e.g., "Calm, practical, teacher energy — never hype"]
 - **This week's activity target:** [proposed at setup: N conversations/week — "set my attraction goals" locks it; then from goals.md]
 - **Organization today:** [N agents] · **12-month target:** [N agents] · **Long-term goal:** [N agents] · **Hours a week:** [N]
-- **Booking link:** [set in Week 2 — "write my booking page"] · **Primary CTA:** [set in Week 2] · **Socials:** [@instagram, @youtube, @tiktok — if given]
+- **Booking link:** [your calendar link — none yet] · **Primary CTA:** [Book a call: the calendar link — none yet] · **Socials:** [@instagram, @youtube, @tiktok — if given]
 - **Live magnet:** [none yet (Week 2) — the Lead Magnet plugin writes `[Magnet Name] · keyword GUIDE · funnel URL [url or not live yet]` here when the magnet is built; it mirrors `memory/magnets.md → ## Current magnet`, which stays the source of truth]
 - **Brand colors:** [set in the brand chat — "my attraction brand direction"] · **Fonts:** [set in the brand chat] · **Logo:** [set in the brand chat]
 - **Compliance:** [unset — "paste my compliance link" (two minutes) / set / confirmed] · **Locale:** [country · currency · units — format every number and date to this (config.md)]
@@ -76,7 +76,7 @@ If `~/attraction-brain/` is missing, pull it with **attraction-brain-sync** firs
 - `identity/content-pillars.md` — attraction content pillars, cadence, the two CTAs (written by the Short-Form System in Week 4; empty until then by design)
 - `identity/publishing.md` — the short-form layer: platforms, cadence, the keyword, posting tool, best times, content board, link in bio (Short-Form-owned, Week 4; YouTube reads `Content board:` and `Keyword:` here)
 - `identity/profiles.md` — THE bios file, one `##` per platform (Instagram · Facebook · TikTok · LinkedIn · YouTube) — `lm-profiles` writes it in Week 2 (aligned to the funnel's CTA), `launch-agent-attraction-short-form` confirms its five sections in Week 4, `launch-agent-attraction-youtube` confirms YouTube in Week 5
-- `identity/channel.md` — the YouTube channel: lanes and playlists, the CTA line, upload defaults, baseline, the Game Plan anchors, dated `## Performance` blocks (YouTube-owned, Week 5)
+- `identity/channel.md` — the YouTube channel: lanes and playlists, the CTA line (the calendar link — "Book a call"), baseline, the Game Plan anchors, dated `## Performance` blocks (YouTube-owned, Week 5)
 - `identity/conversion.md` — the partner call: the enrollment call script, the presentation one-pager, the objection playbook, the 3-way partner line (Conversion-owned, Week 6; mirrors the 3-way partner in operations.md)
 - `identity/goals.md` — the four numbers from setup (today · 12 months · long term · hours), then the 12-month milestones, 30-60-90 targets and weekly activity once locked; the money scenarios (illustrative, on demand, never in the Book)
 - `identity/execution-framework.md` — the 12-month plan, weekly KPIs, monthly metrics, the CEO rhythm (built after goals lock)

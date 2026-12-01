@@ -1,9 +1,31 @@
-# Script Format — the breakdown + the full script + the first Short (layout, conventions, the two CTAs)
+# The video package — ONE document per video: the script (both forms) · the optimization · the thumbnail
 
 **Applies the attraction doctrine** (`${CLAUDE_PLUGIN_ROOT}/shared/attraction-youtube-doctrine.md`): §8 the
 structure, §9 the title and thumbnail promise the hook must match, §10 the two warm CTAs — in the shape of the CTA
 law (the rewire brief, 2026-11-14), §15 what never goes public. The steps per format live in
-`format-playbooks.md`; this file is how the script looks on the page.
+`format-playbooks.md`; this file is how the package looks on the page. `${CLAUDE_PLUGIN_ROOT}/shared/doc-format.md`
+is the look (the renderer's grammar); this file is the content ORDER — where the two disagree, this file wins.
+
+## The package (Mike, 2026-12-01: one document, three parts, nothing else)
+Every video the system makes — in the setup sitting, on a Monday Kickoff, on "make my attraction video" or on "write
+my attraction script" — lands in **ONE document, `Video — [title]`**, in the video's folder, holding in this order:
+1. **PART 1 — THE SCRIPT**, both forms: the bullet breakdown with the opening scripted word for word, then the full
+   8 to 12 minute teleprompter script.
+2. **PART 2 — THE OPTIMIZATION**: the title and two spares · the description (line 1 the call with the calendar
+   link, line 2 the free guide with its link, then the body, the chapters, the disclosure block) · the tags · the
+   pinned comment.
+3. **PART 3 — THE THUMBNAIL**: three directions for Higgsfield — the words on it, the expression, the backdrop — and
+   the one to make first.
+**Nothing else on the member's page.** No "extra footage to film", no props, no shopping list, no notes section, no
+"your first Short" or "clip this moment", no three ways to open (the chosen opening is the one on the page). The
+only filming words are the one teleprompter line under the title and — **only when `identity/operations.md →
+Filming window:` holds a day** — one `Film day:` line, nothing more. An interview's PART 1 is **THE GUEST** (the
+question list and the invite — `yt-interview`'s; never a script); its parts 2 and 3 are the same. The same three
+parts, under the card's headings, are the whole card page (`shared/notion-board-spec.md`): 🎬 SCRIPT · 🔍
+OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT.
+**Two phrases the member has, named once at the close:** **"edit my script: [what to change]"** — one targeted
+change, the document re-saved in place, the card's section updated, nothing else re-done; **"bullets only"** — the
+breakdown (form a) printed on its own in the chat, nothing written.
 
 ## Keep it tight (not a 10-page essay)
 - **~140 spoken words per minute. 8 to 12 minutes, every format (Mike, 2026-11-23) ≈ 1,100–1,700 words.** A
@@ -11,13 +33,24 @@ law (the rewire brief, 2026-11-14), §15 what never goes public. The steps per f
 - As long as it needs to be for the viewer to get the outcome, as short as it can be without filler (`/94`).
 - Scannable for a teleprompter: short sentences, clear sections, generous spacing, bullets for lists; easy to
   *speak*, never a stiff essay. Mike records from bullets; the hook is the only part he writes word for word — so
-  every video ships in BOTH forms, in one document: **THE BREAKDOWN** (the hook verbatim, the sections as bullets)
-  first, then **THE SCRIPT** (the full teleprompter script). Never one without the other; never a summary in place
-  of the script.
+  every video ships in BOTH forms: **THE BREAKDOWN** (the hook verbatim, the sections as bullets) first, then **THE
+  SCRIPT** (the full teleprompter script). Never one without the other; never a summary in place of the script.
 
-## The breakdown (form a — the first page of the document)
+## The top of the document (every video)
 ```
-TITLE: {final title}
+VIDEO — "{title}"
+About {N} minutes  ·  For: {the type of agent, in plain words}  ·  {date in words}
+Read the plain lines out loud. A line that starts with >> is words on screen — your editor adds them. A line in [square brackets] is a note for you; don't read it.
+Film on your phone in Instagram's free Edits app — it has a teleprompter built in: paste the script, press record, read.
+{Film day: {the day, in words}{ · {the place, when the window names one}}   ← ONLY when identity/operations.md → Filming window: holds a day; otherwise this line does not exist}
+{hold until your compliance basics are set   ← ONLY when compliance.md → Status: unset}
+```
+
+## PART 1 — THE SCRIPT · form (a) THE BREAKDOWN (the first page)
+```
+════════════════════════════════════════════
+PART 1 — THE SCRIPT
+════════════════════════════════════════════
 THE BREAKDOWN — film from this page if you like working from bullets. The full script follows.
 
 YOUR OPENING — say it word for word:
@@ -38,11 +71,9 @@ NEXT VIDEO: {the next video, named}
   and principles outrank invented precision.
 - **Never a compensation figure, rev-share tier, stock number, or income claim** — the call carries numbers.
 
-## The script (form b — the full teleprompter script, after the breakdown; the content ORDER — `shared/doc-format.md` is the look)
+## PART 1 — THE SCRIPT · form (b) THE SCRIPT (the full teleprompter script, after the breakdown)
 ```
-TITLE: {final title}
-About {N} minutes  ·  For: {the type of agent, in plain words}  ·  {date in words}
-Read the plain lines out loud. A line that starts with >> is words on screen — your editor adds them. A line in [square brackets] is a note for you; don't read it.
+THE SCRIPT — the whole video, word for word. Paste it into the teleprompter and read.
 
 [YOUR OPENING — 0:00]
 {Written word for word. Call out the viewer's situation → the tension / question → what they'll have by the
@@ -72,7 +103,7 @@ Read the plain lines out loud. A line that starts with >> is words on screen —
  line}." Nothing recorded in the offer's Value stack (Status: seeds): "If you want my help with this, it's free.
  {the booking line}." — no lessons, templates or community named. Never the brokerage as the pitch; never a
  promise of the member's time per partner. The words are the kit's; only the sentence leading into them bends
- to the video.}
+ to the video. The booking line always points at the calendar link — never "message me" anywhere.}
 
 [PAYOFF — ~MM:SS]
 {Deliver the promise; the reassurance the avatar came for; the one thing to do this week.}
@@ -88,13 +119,15 @@ CHAPTERS (planned — the real times come from your edit):
 ```
 
 ## Teleprompter conventions
-The one filming line, on every script (Mike, 2026-11-22: name the app): *"Film on your phone in Instagram's free Edits app — it has a teleprompter built in: paste the script, press record, read."*
+- The one filming line, on every package (Mike, 2026-11-22: name the app): *"Film on your phone in Instagram's
+  free Edits app — it has a teleprompter built in: paste the script, press record, read."* It sits under the
+  legend at the top; it is never repeated.
 - Spoken words the way the member talks — contractions, their rhythm, their signature phrases (`voice-print.md`).
-- `[brackets]` = delivery and extra-footage notes (not spoken). `>>` = on-screen text (not spoken). A source is
-  never inside a spoken line — it goes in the footer. The legend under the title says this to the member in plain
-  words, on every script.
-- Never printed in a script: "hook" (the band is YOUR OPENING), "b-roll" (say "extra footage"), a bucket, a lane,
-  a format name, or the word "member".
+- `[brackets]` = a delivery note (not spoken). `>>` = on-screen text (not spoken). A source is never inside a
+  spoken line — it goes in the footer. The legend under the title says this to the member in plain words.
+- Never printed in a package: "hook" (the band is YOUR OPENING), a footage or props list of any kind ("film the
+  door", "a shot of your desk", "b-roll" — none of it: the editor finds its own footage), a bucket, a lane, a
+  format name, or the word "member".
 - Full sentences for parts read verbatim (the opening, the two asks, the close); bullets for list content.
 - Pop-up rules (the kit's): six words or fewer, two lines at most, three seconds on screen; never over the face;
   the name card in the first three seconds; the stamp on every end card.
@@ -111,28 +144,89 @@ The one filming line, on every script (Mike, 2026-11-22: name the app): *"Film o
    time per partner. The brokerage name raises the guard (`/94`) — never "if you want to join [brokerage], click
    below." Compensation never. Nothing recorded in the offer's `## Value stack` (its `Status:` reads `seeds`) →
    the call line names no lessons, templates or community: *"If you want my help with this, it's free."*
-Both lines come from the Week 3 Kit's chapter 7 CALLS TO ACTION table (the newest `exports/week3-kit-*.txt`),
+3. **The call is the calendar link (Mike, 2026-12-01: "the calendar link is the main CTA").** The booking line is
+   the link on `identity/operations.md → Booking:` (mirrored on `identity/profile.md → Booking link / primary CTA`
+   and `identity/channel.md`). Spoken: "the link's in the description" / "grab the call below"; written (the
+   description's line 1, the pinned comment, an end card): `Book a call: [the calendar link]`. **Never "message me
+   on Instagram", never "DM me", never "text me"** — a Brain whose Booking line is not a link (empty, or the
+   template's placeholder) gets a held place, `[your calendar link]`, and the one line at the close that asks for
+   it, once (`yt-script` Step 7): *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."*
+Both spoken lines come from the Week 3 Kit's chapter 7 CALLS TO ACTION table (the newest `exports/week3-kit-*.txt`),
 verbatim; `identity/channel.md`'s CTA line mirrors them. A light reminder at the close is fine; never a third
 pitch. Both feel like invitations, which is why they work.
 
-## The first Short (the moment, 30–45 s)
+## PART 2 — THE OPTIMIZATION (`yt-seo`'s method; to the member "your title and description")
 ```
 ════════════════════════════════════════════
-THE FIRST SHORT — {MM:SS–MM:SS}
+PART 2 — THE OPTIMIZATION   (paste these into YouTube Studio on publish day)
 ════════════════════════════════════════════
-{the pain in line one, straight in → one point → the ask with one of the two keywords (GUIDE · the offer's word)}
-After the edit, say "cut reels from this" and your AI Editing Studio cuts this moment. After the video is out, say
-"repurpose my attraction video" and three clip scripts are written for your week.
-```
+YOUR TITLE:  {the title, word for word — the one the video was written to}
+SPARE TITLES (only if this one is slow after a month):   1. {…}   2. {…}
 
-## Footer (every script)
+YOUR DESCRIPTION — select everything in the box and paste this whole block over it:
+{line 1 — the call: the kit's call line in the law's shape, the method named, ending  Book a call: {the calendar link}}
+{line 2 — Free guide — {the guide's title}: {the funnel URL} (or comment GUIDE and I'll send it)}
+
+{the body — 150 to 250 words in the member's voice: who this video is for, in the agent's own words; what it
+ teaches; the keyword used naturally (2–3 times); it may close on the YouTube bio's one line. Then, only when the
+ channel already has published videos: WATCH NEXT — two or three of the member's own, by title and link.}
+
+{CHAPTERS — the names now, from the sections; the times only after the edit:
+ 00:00 {Opening} · {MM:SS Section} · …   — until the edit this block sits under the description, headed
+ "CHAPTERS — add after your edit", outside the text to paste; after the edit it moves inside, the real times beside the names}
+
+{the disclosure block — the brokerage name and license display exactly as your compliance wording says · the
+ disclaimer line, verbatim. Compliance unset → one bracketed held line, never invented.}
+
+TAGS:  {four to six, specific — the exact phrase · one variation · the long-tail version · one to three secondaries}
+HASHTAGS:  {three to five, from the agent's search language}
+PINNED COMMENT:  {the guide's link + "comment GUIDE and I'll send it" + one real question for the viewer; an interview: thanks to the guest, by name}
+PLAYLIST:  {this video's topic playlist, by its exact name}   ·   END SCREEN:  {the next video + the playlist; a first video: the playlist alone}
+```
+Line 1 is always the call with the calendar link; line 2 is always the free guide. **Never a handle, never
+"message me", never "find me on Instagram" anywhere in the description or the pinned comment** — the channel's
+three links carry Instagram; the description carries the call and the guide. Nothing promises the member's time.
+
+## PART 3 — THE THUMBNAIL (`yt-thumbnail`'s method; to the member "your thumbnail brief")
+```
+════════════════════════════════════════════
+PART 3 — THE THUMBNAIL   (for Higgsfield, where you make your thumbnails: upload your photo, paste the backdrop, add the words)
+════════════════════════════════════════════
+Make thumbnail 1 first. Thumbnails 2 and 3 are spares — make them only if you want YouTube to test three.
+All three: a 16:9 frame at 1280×720 · your face about a third of the frame · the words differ from the title · readable on a phone.
+
+1 — MAKE THIS ONE FIRST
+The words on it:    {3–5 words — never the title's}
+Your expression:    {the expression — upload: {which of the member's own photos, named as it is in their Brand folder, or "your {expression} photo from film day"; the expression missing → "take this one first: {the expression to shoot}"}}
+The backdrop — paste this into Higgsfield:
+{one paragraph the member pastes as it is: the scene · the person in the uploaded photo, their expression · where they sit in the frame (about a third, left or right, eyes toward the open side) · the background and one supporting element at most · the brand's colours in plain words (the hex in brackets) · "16:9 frame, 1280×720, clear space on the {side} for text, no text in the image"}
+
+2
+The words on it:    {…}
+Your expression:    {…}
+The backdrop — paste this into Higgsfield:
+{the same shape — the one change from thumbnail 1}
+
+3
+The words on it:    {…}
+Your expression:    {…}
+The backdrop — paste this into Higgsfield:
+{the same shape — the one change from thumbnail 1}
+
+{only where the member's brokerage rules ask for it: "Your brokerage's mark, never another brokerage's · say it is an AI-made picture if your brokerage's rules ask you to"}
+When they're made: drop the finished thumbnails into this video's folder (Content → Long-Form → {video}) and say "my thumbnail is done".
+```
+An interview's thumbnail 1 is two faces — the guest's photo uploaded only with their recorded consent; the words
+are the guest's transformation in their own stated words, never a number or an income word they did not state.
+
+## Footer (every package)
 ```
 ────────────────────────────────────────────
 Story used: {its name — or "none: built on your own experience"}.   Facts checked: {claim} — {title · outlet · date · link}.
-Your brokerage's wording goes in the description, not in what you say.
+Your brokerage's wording is in the description above, not in what you say.
 ```
 The compliance check itself — cardinal rules · no compensation figures · former brokerage unnamed · nothing
-promises the member's time per partner — is run before saving (`yt-script` Step 6) and is never printed. Compliance
+promises the member's time per partner — is run before saving (`yt-script` Step 5) and is never printed. Compliance
 `unset` → the one stamp line under the title, "hold until your compliance basics are set".
 
 ## Voice guardrails

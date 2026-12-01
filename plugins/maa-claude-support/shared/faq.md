@@ -715,17 +715,22 @@ interview goes on your plan the day you name someone ("set up an agent interview
 On the same Notion content board as your Reels, under its own YouTube tab (the tabs sit at the top of the board: Graphics, Reels,
 YouTube, Calendar). The tab holds your next 30 days only — four or five cards at one a week (three or four on your
 first day, because your first video is at least three days out) — never all ninety days; the rest stays in your Game
-Plan. Every card opens to the same page: the scripted hook with its breakdown, the full script (an interview: the
-question list), your thumbnail sheet, your title and description, the resource, the guest, notes, your publish
-checklist, and how it did. No video to watch first — your card is about your video (Q66).
+Plan. Every card opens to the same page — your video's complete package, in this order: the script in both forms (the
+bullet breakdown with the scripted hook word for word, then the full teleprompter script; an interview: the question
+list and the invite), the optimization (the title and two spares, the description with the call and your calendar link
+on line 1 and the free guide on line 2, chapters, tags, the pinned comment), the thumbnail brief for Higgsfield, then
+your publish checklist and how it did. Nothing else — no extra footage to film, no first Short. No video to watch first
+— your card is about your video (Q66).
 
 **Q61. What does the Monday Kickoff actually do, and will it email me?**
-Every Monday it reads your Game Plan and your board, drafts this week's ONE video in full onto its card — the title,
-the scripted hook with its bullet-point breakdown, and the full script of eight to twelve minutes you read off the
-teleprompter (an interview week: the question list, no script) — notes it in your Brain and your
+Every Monday it reads your Game Plan and your board, and delivers this week's ONE video complete — one document and its
+card: the script in both forms (the bullet breakdown with the scripted hook word for word, then the full script of eight
+to twelve minutes you read off the teleprompter; an interview week: the question list and the invite, no script), the
+optimization (the title and two spares, the description with the call and your calendar link first and the free guide
+second, chapters, tags, the pinned comment) and the thumbnail brief for Higgsfield — notes it in your Brain and your
 video's folder, keeps your next 30 days on the board, leaves a short note in Cowork, and sends you one short email at your own address
 (the same as your short-form notes; nothing if no mail is connected). On an interview week with no guest named yet, it drafts the next video
-from your three topics instead, so no week is ever empty. On the first Monday of each month it also reviews last month — your month in one line and the one next step — so there is no separate monthly task; "run my monthly channel review" runs that review any day. It never posts, publishes or sends anything else. "Make my attraction video: [title]" finishes the video in a fresh chat, in three short steps (Q70).
+from your three topics instead, so no week is ever empty. On the first Monday of each month it also reviews last month — your month in one line and the one next step — so there is no separate monthly task; "run my monthly channel review" runs that review any day. It never posts, publishes or sends anything else. "Make my attraction video: [title]" makes the same complete package for any video on your plan, in one fresh chat (Q70).
 
 **Q62. Do I switch the workflows on one by one, or pick which ones I want?**
 Neither. Setup tells you what it is switching on — one for short-form (your Monday Week Plan), one for YouTube (your Monday Kickoff, with your monthly review inside it on the first Monday) — and you say Yes to that
@@ -741,10 +746,10 @@ and saves it in your Brand folder; "show my design package brief" reprints it an
 before any design skill.
 
 **Q64. Where do I make my YouTube thumbnails?**
-In Higgsfield, the same place the cohort makes them. Say "thumbnail for my attraction video" and you get a short
-sheet for each of three directions: the prompt to paste, which of your own photos to upload, and the three to five
-words to put on it. Make it in Higgsfield, drop the finished picture into that video's folder and say "my thumbnail is
-done". Your channel banner is different: it was made with your brand kit in Week 3 and is already in your Brand folder.
+In Higgsfield, the same place the cohort makes them. You never ask for the brief: it is the third part of every video's
+document (after the script and the optimization) — three directions, each with the words on it, the expression and the
+backdrop, and the one to make first. Make it in Higgsfield, drop the finished picture into that video's folder and say
+"my thumbnail is done". Your channel banner is different: it was made with your brand kit in Week 3 and is already in your Brand folder.
 
 **Q65. Does YouTube add to my short-form workload?**
 No, it feeds it. Three short clip scripts are written from each video — on your Yes right after "my video is
@@ -783,7 +788,9 @@ breakdown and the full eight-to-twelve-minute script you read off the teleprompt
 scripts the next one the same way onto its card. The interview needs no script: when a guest is named (anyone
 successful in your upline, downline or brokerage), you get the question list. "Script my first three videos" (the
 old batch) is retired; if you want the second video early, say "make my attraction video: [title]" — it is on your
-plan by title — and film both on your filming day. Each still goes out on its own week.
+plan by title — and you get that video complete in one chat: the script in both forms, the optimization (title, description
+with your calendar link first, chapters, tags, pinned comment) and the thumbnail brief. Film both on your filming day.
+Each still goes out on its own week.
 
 **Q70. It built everything while I stepped away. Can it wait for me?**
 It does now. Your short-form setup and your YouTube setup go one step at a time: each step shows you what it built
@@ -791,8 +798,10 @@ It does now. Your short-form setup and your YouTube setup go one step at a time:
 "Yes" to move on, or tell it what to change and it changes that and waits again. Both setups also ask you one
 short question along the way — the day you can film (Q71). If you walk away, nothing more
 happens until you are back. If you would rather it ran straight through, say "do it all" — it then stops only for
-your Yes on the workflows. Making a video works the same way: "make my attraction video" shows you the direction and
-waits, then your script and waits, then finishes the rest.
+your Yes on the workflows. Making a video is different on purpose: "make my attraction video: [title]" hands you the
+whole package in one go — one document with the script in both forms, the optimization and the thumbnail brief — because
+the plan already holds the direction. Then two phrases are yours: "edit my script: [what to change]" changes that one
+thing and re-saves the document; "bullets only" gives you the breakdown alone.
 
 **Q71. Why are my short-form and YouTube setups asking me questions? I thought they already knew me.**
 They do know you — they never ask again for anything you told your Brain, and they build from it. Each setup asks
@@ -818,7 +827,8 @@ just decided or did (that is the "✓" line), and each reply hands you one thing
 in your own words, a choice about your own content, or a two-minute action such as opening your plan. The sitting
 closes with "what you did today" — four short lines in short-form — and this week's work: in short-form, film your two
 Reels on your day (the first one's script is right there; film it in Instagram's free Edits app, teleprompter built
-in) and post your carousel; in YouTube, your three channel pieces, ready to paste.
+in) and post your carousel; in YouTube, your two channel pieces ready to paste (the description and the three links) and
+your first video's complete package.
 
 **Q73. It stopped and says "Your turn." Is it stuck?**
 No — it is waiting for you. Your short-form and YouTube setups do one step, then stop until you answer. Read the last
@@ -866,7 +876,9 @@ a shorter proposal. (Earlier versions asked more: four questions for a few
 days, then "what do you do off the clock" in short-form and "which topic could you talk about for twenty minutes" in
 YouTube; a short-form setup that says "about an hour… your car", asks "Metricool or GoHighLevel", switches on four
 workflows or names Batch Prep, or opens your calendar with six designed posts before any Reel, is before 0.10.0; a YouTube setup that switches on two
-workflows, says "about an hour" for a full video, or says "two a week comes later" is before 0.11.0. If
+workflows, says "about an hour" for a full video, or says "two a week comes later" is before 0.11.0; one that hands you
+three channel pieces with upload defaults, writes "message me on Instagram" anywhere, names a guest you never mentioned,
+or makes a video in three steps with the title and thumbnail apart from the script is before 0.13.0 (Q88–Q90). If
 yours does any of those, or says "Question 1 of 4" or "Question 1 of 2", it is an older version.) Update your plugins (Customize →
 Plugins), open a new chat and say the setup phrase again — it picks up where you were. A setup you already finished
 is never run again unless you ask: "redo my attraction short-form" or "redo my attraction YouTube setup". Stopped part-way? "Continue my attraction short-form" or "continue my attraction YouTube setup" picks up exactly where you were.
@@ -1010,3 +1022,32 @@ on. One moment while I open your Brain…"* (each week has its own line). The ne
 five steps and "Say **Yes**…". You never see a skill name, "loading", a file name or what it is reading.
 
 Next step: update the plugins, open a new chat in your Agent Attraction project, and say the phrase for your week.
+
+**Q88. It named someone I never mentioned (Priya). Who is that? (Week 5)**
+Nobody — that is an older build. The Brain's files ship with a few example rows that show the shape of a list, and an
+older Game Plan read one of them ("Priya") as a real agent. Since 1 Dec 2026 (Brain 0.9.28, YouTube 0.13.0) those rows
+are placeholders marked "example — never read as real", and your plan names a person only from your own Brain — your
+Top-50, your organization list, the proof you entered — and says where from ("from your organization list"); when it
+has nobody, it writes "an agent you'll name" or "guest to be named". Update the Brain plugin and the YouTube plugin
+(Customize → Plugins), open a new chat and say "refresh my attraction game plan"; nothing of yours moves except that
+name. If a real Priya is in your Top-50, she stays.
+
+**Q89. My channel description (or my video description) says "message me on Instagram". I thought the call was the main thing. (Week 5)**
+It is. That line came from an older build, on a Brain with no calendar link on file — it filled the gap with Instagram.
+Since 0.13.0 the calendar link — the Calendly page you set up in Week 2 — is the call in every copy-and-paste piece:
+"Book a call: [your calendar link]", never "message me on Instagram". If your Brain has no link yet, the channel step
+asks you for it once, at the start — "One thing I need from you: your calendar link" — and it goes into your Brain and
+every piece. The channel's links are exactly three, in this order: Book a call · Free guide · Instagram. To fix yours:
+update the plugins, tell it "my booking link is …" in a new chat, then say "repair my channel for agents" with the link — the
+description and the links come back with the link in; your next video's description has it on line 1.
+
+**Q90. Where's my thumbnail? Where's my title? It only gave me a script. (Week 5)**
+Either an older build, or you said "bullets only". Since 0.13.0 every video is ONE document and its card, in this order:
+the script in both forms (the bullet breakdown with the scripted hook word for word, then the full eight-to-twelve-minute
+teleprompter script), the optimization (the title and two spares, the description — the call with your calendar link on
+line 1, the free guide on line 2, then the body, chapters and the disclosure block — the tags, the pinned comment), and
+the thumbnail brief for Higgsfield (three directions — the words on it, the expression, the backdrop — and the one to
+make first). Nothing else is on your page: no extra footage to film, no first Short. Your first video comes complete at
+the end of the sitting, your Monday Kickoff delivers one complete video a week, and "make my attraction video: [title]"
+makes one in one chat. "Edit my script: [what to change]" changes that one thing and re-saves the document. If yours came
+in three steps with the title and thumbnail separate, update the plugin and say "make my attraction video: [title]" again.

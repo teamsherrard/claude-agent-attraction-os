@@ -9,9 +9,12 @@ or not yet", never "want me to email you?", never a choice between defaults, nev
 on the explicit Yes**, draft-only, adopted before created, verified after, recorded in the Brain, stoppable in one
 sentence. **Mike, 2026-11-22: "one scheduled task a week."** The Monthly Channel Review is no longer its own task: it runs inside
 the Kickoff on the first Monday of each month (the Kickoff prompt's step 5b), and on demand ("run my monthly channel
-review"). **Mike, 2026-11-23: the Kickoff drafts ONE video a week IN FULL** — the bullet breakdown with the hook
-scripted word for word AND the full teleprompter script (8 to 12 minutes) in one package; an interview week is the
-question list, no script; no reference video and no competitor summary in anything it leaves. "Drafted" on the card
+review"). **Mike, 2026-11-23 and 2026-12-01: the Kickoff delivers ONE video a week as its COMPLETE package** — ONE
+document: the script in both forms (the bullet breakdown with the hook scripted word for word AND the full teleprompter
+script, 8 to 12 minutes), the optimization (the title and two spares, the description with the calendar link on line 1
+and the guide on line 2, the tags, the pinned comment) and the thumbnail brief (three directions for Higgsfield);
+an interview week is the question list, the invite, the title and description and the thumbnail brief — no script;
+nothing else on the page; no reference video and no competitor summary in anything it leaves. "Drafted" on the card
 below means that. To the member: "your Monday Kickoff", "your month reviewed", "a short note to your inbox" — never
 a task id, a skill name or a file path.
 
@@ -78,8 +81,9 @@ runs on Mondays or on the 1st. (Inside setup each of these lines is said once, a
 ## On the Yes — provision the ONE task, then push once
 1. **Monday Kickoff** — `list_scheduled_tasks`; adopt `attraction-monday-kickoff` if it exists (never a twin), else
    `create_scheduled_task` with `taskId: attraction-monday-kickoff`, `title: Your Monday Kickoff` (the name the
-   member sees in their Scheduled list), `description: Drafts this week's YouTube video in full every Monday, and
-   reviews the month on the first Monday — draft only, nothing is published.` (the tool requires one), `cronExpression: 0 9
+   member sees in their Scheduled list), `description: Drafts this week's YouTube video as a complete package every
+   Monday — script, title and description, thumbnail brief — and reviews the month on the first Monday; draft only,
+   nothing is published.` (the tool requires one), `cronExpression: 0 9
    * * 1` (or the member's hour), local time, the prompt **verbatim** from
    `${CLAUDE_PLUGIN_ROOT}/skills/yt-briefing/references/weekly-task-prompt.md`. Verify (present, enabled, a
    `nextRunAt`). Write `Monday Kickoff task: attraction-monday-kickoff · runs Mondays [time]`.

@@ -22,4 +22,5 @@
 - [the group's success stories, the training they can show on a call — "our group has…"]
 
 ## Seeds (from capture — flesh out on "refresh my proof")
-- [YYYY-MM-DD] [e.g., "Priya got her first buyer under contract from the open-house routine"]
+- [YYYY-MM-DD] [one seed line, in the member's words — a name, what happened, where it came from]
+<!-- example — never read as real: - YYYY-MM-DD "[Name] got her first buyer under contract from the open-house routine" — a shape, not a person or a result; never quoted as proof, never named in a plan. -->

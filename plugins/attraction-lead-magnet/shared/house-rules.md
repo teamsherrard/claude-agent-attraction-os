@@ -68,15 +68,25 @@ writes is built from it.
   board (2026-11-10). **Only if the cloud truly has no Brain either**, send
   them to Brain setup — *"say 'set up my attraction brain'"* — warmly, with the way back: *"…when that's done, just say 'set
   up my lead magnet for agents' and we'll pick straight back up."* A tool error is never "no Brain."
-- **The booking link, the call's length, the follow-up cadence and the signature come from the Brain** —
-  `brain.md`'s quick reference and `identity/operations.md`, never a question. If `operations.md` still reads
-  "set in Week 2" (the normal state before the tools conversation) or holds no booking link, say it once, in
-  one line — *"a booking link is this week's small setup: a free Calendly, one 30-minute Zoom event with the five
-  questions Mike uses — the intake sets it up with you in five minutes; paste the link with 'my booking link is …'
-  and every page points at it"* — and keep going: until the link exists, every "book a call" line becomes *"email me at
-  [the address in profile.md]"* or *"message me on Instagram @[handle]"* — never "reply", because a page and a
-  guide have nothing to reply to. The Conversion plugin designs the full booking page in Week 5; the link comes
-  first. Never a bracket token where a link should be.
+- **The calendar link is THE call to action (Mike, 2026-12-01).** The member's calendar link (the Calendly page
+  set up in the program) is the call in every public piece this plugin writes — the guide's close, the page's
+  Book-a-call area and thank-you page, the bios, the DMs, the emails, the kit: **"Book a call → [calendar link]"**.
+  "Message me on Instagram @[handle]" / "DM me" is **never** offered as the call once a calendar link exists. The
+  link, the call's length, the follow-up cadence and the signature come from the Brain — `brain.md`'s quick
+  reference `Booking link:` and `identity/operations.md` → `Booking:`, never a question. **No calendar link on file**
+  (`operations.md` still reads "set in Week 2", or the line is empty or a bracket) → it is the one fact the Brain
+  cannot hold, so ask for it **once**, as the one allowed extra line, at the start of the step that first needs it:
+  *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here and it goes into
+  every piece."* A pasted link is written to `brain.md`'s `Booking link:` and `operations.md`'s `Booking:` (and
+  `profile.md`'s Booking link where the label exists), pushed, and used everywhere; the intake carries the
+  five-minute Calendly set-up card for a member who has no page yet. Asked once per sitting, never twice (the
+  navigator's intake asks it; every later skill reads the answer). **Never substitute Instagram silently.**
+  **The "no calendar link yet" branch — the only place an Instagram line may stand as the call:** the member said
+  "later" or has no page. Then, labelled so in the skill text, every "book a call" line becomes *"email me at [the
+  address in profile.md]"* or *"message me on Instagram @[handle]"* — never "reply", because a page and a guide have
+  nothing to reply to — and the member is told, in one line, that the calendar link replaces it: *"paste your
+  calendar link any time with 'my booking link is …' and every piece points at it."* The Conversion plugin designs
+  the full booking page in Week 5; the link comes first. Never a bracket token where a link should be.
 - **The Partner Offer (`identity/offer.md`) is the anchor** — the member's unique value proposition; the
   magnet is built straight out of it and the funnel presents it. Since the offer became a program definition,
   the magnet is cut from ONE step of the member's named framework (`## The framework`; the `Lead-magnet seed:`
@@ -400,3 +410,6 @@ kit's calls to action — has one shape, in the member's voice: **the person · 
   as the reason). The method the guide teaches is always named in the CTA ("running this", "your first weekend",
   "your open houses"), so the reader knows what the help is FOR. Compensation never. The member's own primary CTA
   from the Brain wins when it already carries this shape; otherwise it is adapted to it, not pasted.
+- **"[the call]" is always the calendar link** (rule #2): the line ends "Book a call → [calendar link]". Never a
+  DM or an Instagram handle as the call once the link exists; no link on file → the one ask, then the labelled
+  no-link branch in rule #2.

@@ -1,34 +1,52 @@
 ---
 name: yt-make-video
 description: >
-  Make This Attraction Video — the production flow of the Agent Attraction YouTube System (Week 5).
-  One chat = one video, in full, in three replies that each wait for a Yes: it proposes the title and
-  how it opens; writes the whole video in the member's voice — the bullet breakdown with the opening
-  scripted word for word and the full 8 to 12 minute teleprompter script — with the two CTAs; then
-  writes the thumbnail sheet for Higgsfield and the title and description, fills the board card and
-  states the editing next step. An interview gets its question list, no script. Never a reference
-  video, never a trailer. After publish it writes the content-log row and, on a Yes, the clip scripts.
-  Never posts; compliance read first, never a stop. Trigger on: "make my attraction video", "let's
-  make the agent video", "build this attraction video", "make this agent interview video", "make this
-  model breakdown video for agents", "my video is published", or a chosen attraction idea pasted into
-  a fresh chat.
+  Make This Attraction Video (Agent Attraction YouTube System, Week 5). One chat = one video,
+  complete, in TWO replies: reply 1 proposes the title, how it opens (three ways) and the story, and
+  waits for a Yes; reply 2 saves the whole package in ONE document — the script in both forms (the
+  breakdown with the opening word for word, the full 8 to 12 minute teleprompter script), the title
+  and description (the calendar link on line 1, the free guide on line 2), the thumbnail brief for
+  Higgsfield — fills the card and closes. An interview gets its question list and invite, no script.
+  Never a reference video or trailer; the thumbnail is in the package, never a separate Yes. After
+  publish: the content-log row and, on a Yes, the clip scripts. Never posts. Trigger on: "make my
+  attraction video", "let's make the agent video", "build this attraction video", "make this agent
+  interview video", "make this model breakdown video for agents", "my video is published", or an
+  attraction idea pasted into a fresh chat.
+
 ---
 
-# Make This Video — one chat = one video, in full
+# Make This Video — one chat = one video, complete
 
-This chat IS the video — **three replies, and it waits after each** (house rules #23, ONE STEP, THEN WAIT; it wins
-over every older "no stop" line — "The three replies", below). Everything saves to this video's folder. The member
-only ever feels "we're making my video." Apply
+This chat IS the video — **two replies, and it waits after the first** (house rules #23, ONE STEP, THEN WAIT; it wins
+over every older "no stop" line — "The two replies", below). Everything saves to this video's folder, in ONE
+document. The member only ever feels "we're making my video." Apply
 `${CLAUDE_PLUGIN_ROOT}/shared/house-rules.md`, §8 (the video structure) and §10 (the two CTAs) of
 `${CLAUDE_PLUGIN_ROOT}/shared/attraction-youtube-doctrine.md`, and `${CLAUDE_PLUGIN_ROOT}/shared/brain-contract.md`
 (read `brain.md` first · write then push via `attraction-brain-sync` · `compliance.md` before anything public).
 
+**The package (Mike, 2026-12-01: "one document per video, and the card").** What this chat makes is **`Video —
+[title]`** — one document in the video's folder holding, in order: **PART 1 THE SCRIPT** (both forms) · **PART 2 THE
+OPTIMIZATION** (the title and two spares; the description — line 1 the call with the calendar link, line 2 the free
+guide with its link, the body, the chapters, the disclosure block; the tags; the pinned comment) · **PART 3 THE
+THUMBNAIL** (three directions for Higgsfield — the words, the expression, the backdrop — and the one to make first)
+— the layout in `${CLAUDE_PLUGIN_ROOT}/skills/yt-script/references/script-format.md`. **Nothing else**: no "extra
+footage to film", no props, no notes section, no "first Short", no three ways to open in the document. The same
+three parts are the card: 🎬 SCRIPT · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT. **The optimization and the
+thumbnail are IN the package — never a separate step the member asks for**; the old split ("say Yes and I'll write
+your thumbnail sheet and your title and description") is gone.
+
 **Week 5 rules that bind every video** (the rewire brief, 2026-11-14 — where older text disagrees, these win):
 - **Two CTAs, two keywords.** The resource is the Week 2 guide — `memory/magnets.md → ## Current magnet` (keyword
   GUIDE; its funnel URL on description line 2 and in the pinned comment; the spoken line may say "comment GUIDE
-  and I'll send it"). The call is the booking link on description line 1, in the law's shape. The second keyword
+  and I'll send it"). The call is the calendar link on description line 1, in the law's shape. The second keyword
   is the offer's `Comment keyword:` (`identity/offer.md`); both sit on `identity/publishing.md`'s `Keyword:` line.
   Never a third word.
+- **The call is the calendar link** (Mike, 2026-12-01: "the calendar link is the main CTA"): `identity/operations.md
+  → Booking:` (mirrored on `identity/profile.md → Booking link / primary CTA`). Every written call reads `Book a
+  call: [the calendar link]`; spoken, "the link's in the description". **Never "message me on Instagram", never
+  "DM me", never "text me"** — in a script, a description, a pinned comment or an end card. The Booking line is not
+  a link (empty, or the template's placeholder) → every piece carries the held place `[your calendar link]` and
+  the close says the one line that asks for it, once ("What is missing", below): *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."* — the one fact the Brain cannot hold.
 - **The call ask follows the law** — the person · their help · free · to run the method; never the brokerage as
   the reason, never compensation. Join register (`offer.md → Join-gated package allowed: yes` or `unknown`):
   *"If you want my help running this — the lessons, the templates, the community — partner with me and it's
@@ -52,42 +70,42 @@ only ever feels "we're making my video." Apply
 - **Cadence** is the `Cadence:` line of `identity/channel.md → ## Game Plan anchors` — one video a week the
   default for the first month, two the step-up. This chat makes one video regardless.
 - **Member-facing words:** Week 5; "your content board", "its card", "the YouTube tab at the top of your board";
-  "your thumbnail sheet" (the member makes the thumbnail in Higgsfield), "your title and description" (never "the
-  SEO package"), "how it opens" / "three ways to open" (never "the hook"), "your Game Plan", "your four pillars" /
-  "a topic video", "your pace", "your filming day", "extra footage" (never "b-roll"), "your Channel Page"; never
-  lane, niche, bucket, pillar, cadence or packaging in a sentence the member reads (they stay in the Brain's
-  rows); the editing next step stated, never hedged, in the words of Step 7 (never "Plugin 5", an engine's name,
-  "marketplace" or a "Not installed yet?" question); the short-form system by phrase, and only when `config.md`
-  holds a `## Short-Form (Week 4)` block; never a skill id, a file path or a task id in a sentence to the member.
+  "your video" / "your video's package" (the document), "your thumbnail brief" (the member makes the
+  thumbnail in Higgsfield), "your title and description" (never "the SEO package"), "how it opens" / "three ways
+  to open" (never "the hook"), "your Game Plan", "your four pillars" / "a topic video", "your pace", "your filming
+  day", "your Channel Page"; never lane, niche, bucket, pillar, cadence, SEO or packaging in a sentence the member
+  reads (they stay in the Brain's rows); never a footage list, "b-roll" or "extra footage" — the editor finds its
+  own footage; the editing next step stated, never hedged, in the words of Step 4 (never "Plugin 5", an engine's
+  name, "marketplace" or a "Not installed yet?" question); the short-form system by phrase, and only when
+  `config.md` holds a `## Short-Form (Week 4)` block; never a skill id, a file path or a task id in a sentence to
+  the member.
 
-> If the member wants one piece only (just the script, just the title and description, just the thumbnail sheet),
-> jump to that skill; never force the whole sequence.
+> If the member wants one piece only (just the title and description for a video made outside the system, just the
+> thumbnail brief), jump to that skill; never force the whole sequence. A video made in the system always gets
+> the whole package.
 
-## The three replies — one step, then wait (the owner, 2026-11-15: "it should WAIT for me")
+## The two replies — one step, then wait (the owner, 2026-11-15: "it should WAIT for me")
 A reply shows what it built in a few lines (the document holds the rest), opens with a true win line when there
-is one, and ends on its stop line; nothing of the next reply is read, built, saved or said before the member
+is one, and ends on its stop line or its close; nothing of reply 2 is read, built, saved or said before the member
 answers. "Do it all" runs straight through only when the member says so — never offered.
 1. **The direction** (Steps 0–1) — the title · how it opens, three ways, the recommended one first · the story it
-   will use. Nothing is written or saved before the Yes. It ends: *"Say **Yes** and
-   I'll write your script — or tell me what you'd change. **Your turn.**"*
-2. **The script — the whole video, in full** (Step 2; Mike, 2026-11-23: the bullet breakdown with the opening word
-   for word AND the full 8 to 12 minute teleprompter script, in one document) — opens *"✓ You chose your title and
-   how it opens."* Shows the title, the opening line, about how many minutes it runs and where it is saved — never
-   the whole script in the chat. It ends: *"Say
-   **Yes** and I'll write your thumbnail sheet and your title and description, and put them on your card — or tell
-   me what you'd change in your script. **Your turn.**"* (no board: *"Say **Yes** and I'll write your thumbnail
-   sheet and your title and description, and add your six publish steps — or tell me what you'd change in your
-   script. **Your turn.**"*)
-3. **The rest, and the close** (Steps 3–7) — the thumbnail sheet, the title and description, the card, then the
-   close (Step 7). Its pieces follow from the script the member has just approved, so they are built together —
-   never a wait between them.
-A change at a stop → make it, show only what changed, the same stop line again; a question → one plain answer,
-then the stop line; silence is never a Yes.
-**Two replies, not three, when there is no script to write:** an interview (no script — the question list and the
-invite are `yt-interview`'s; Mike, 2026-11-23) or a video already scripted (Step 0, below). Reply 1 is the direction
-(an interview: the title, the guest, how the member opens) and ends *"Say **Yes** and I'll write your thumbnail
-sheet and your title and description — or tell me what you'd change. **Your turn.**"*; the Yes brings Steps 3 to 7
-as one reply.
+   will use. Nothing is written or saved before the Yes. It ends: *"Say **Yes** and I'll make your video — the script,
+   your title and description, your three thumbnails — or tell me what you'd change. **Your turn.**"*
+2. **The package, saved — and the close** (Steps 2–4) — the whole video in the one document (Mike, 2026-11-23: the
+   bullet breakdown with the opening word for word AND the full 8 to 12 minute teleprompter script; Mike,
+   2026-12-01: the optimization and the thumbnail in the same document), the card filled, then the close (Step 4).
+   It opens *"✓ You chose your title and how it opens."* and shows the title, the opening line, about how many
+   minutes it runs, the thumbnail to make first and where it is saved — never the whole script in the chat. The
+   parts follow from the opening the member has just approved, so they are built together — never a wait between
+   them, never a Yes for the thumbnail or the title and description.
+A change at the stop → make it, show only what changed, the same stop line again; a question → one plain answer,
+then the stop line; silence is never a Yes. A change after the package is saved is the member's phrase — *"edit my
+script: [what to change]"* (`yt-script`) — one targeted change, re-saved; nothing else re-done.
+**An interview — two replies, no script** (the question list and the invite are `yt-interview`'s; Mike, 2026-11-23):
+reply 1 is the direction (the title, the guest, how the member opens — unscripted, from the moments they will hear)
+and ends *"Say **Yes** and I'll make your video — the questions and the invite, your title and description, your
+three thumbnails — or tell me what you'd change. **Your turn.**"*; the Yes brings Steps 2 to 4 as one reply, PART 1
+being THE GUEST.
 
 ## Step 0 — Set up the video (reply 1 begins — nothing is written yet)
 State the title in one line — no title in the member's words → this week's video: the calendar row dated this
@@ -99,7 +117,7 @@ content-log Pillar cell carries Authority / Proof / Perspective by the mapping i
 video's row if `yt-interview` or `yt-model-breakdown` already wrote one), `identity/avatars.md` (the viewer this
 video is for). Resolve the save spot — `03 · Content/Long-Form/{YYYY-MM-DD · Title}/` (naming per
 `${CLAUDE_PLUGIN_ROOT}/skills/launch-agent-attraction-youtube/references/drive-structure.md`) — but create nothing yet: the folder and
-its first document are made on the Yes that ends reply 1, and reply 2 says where they are, in plain words.
+its one document are made on the Yes that ends reply 1, and reply 2 says where they are, in plain words.
 Missing local Brain → `attraction-brain-sync` first; a tool error is never "no Brain".
 
 **No channel trailer — ever** (Mike, 2026-11-23: "don't think they need one"). "Make my attraction video: my
@@ -107,32 +125,34 @@ channel trailer", or a trailer row an older plan still carries → never made: o
 trailer — your first video is '[title]'."* — and this chat makes that video (the plan's first row that is not a
 trailer and not an interview with no guest named); an older trailer row or card is never drafted, never counted.
 
-**Scripted already?** (Mike, 2026-11-23: the Monday Kickoff writes the week's video in full, and the setup sitting
-writes the first video in full.) This video's folder holds a `Script` document, or its card's 🎬 SCRIPT holds the
-whole video (the breakdown and the teleprompter script) → **the script is never rewritten**, and replies 1 and 2
-are already behind the member. Say one line — *"Your video is already written — I'm building the rest around it."*
-(the Kickoff's: *"Your Monday Kickoff already wrote your video — I'm building the rest around it."*) — then Steps 3
-to 7 as ONE reply: the thumbnail sheet (it stands unless the title changed — a check, not a rewrite), the title and
-description (the Kickoff's start is completed), the card with its publish checklist, the close. Nothing is left to
-decide, so there is no stop before it; a change the member asks for in the script → `yt-script` makes it in place,
-one line says what changed, and the reply goes on. The win line and "what you did today" appear only when the
-member said they filmed it (*"✓ You filmed '[title]'."*). **A Kickoff draft from an older Brain with a script START
-and no `Script` document**, or a card seeded at `Idea` with only its title → the usual three replies: reply 1 reads
-the brief's title, opening and story back for the Yes, and reply 2 writes the whole video (Step 2).
+**Complete already?** (Mike, 2026-12-01: the Monday Kickoff delivers the complete package for each week's video,
+and the setup sitting hands over the first video's complete package.) This video's folder holds a `Video — [title]`
+with all three parts, or its card's 🎬 SCRIPT · 🔍 OPTIMIZATION · 🖼 THUMBNAIL are filled → **nothing is rewritten and
+nothing is asked**: ONE reply, no stop — *"Your video is already complete — [where it is saved, in plain words]."*
+(the Kickoff's: *"Your Monday Kickoff already made your video, complete — [where]."*) · the opening line · the
+thumbnail to make first · then the close's lines (Step 4: the two phrases, the filming line, the editing line, the
+compliance line when due). A change the member wants → *"edit my script: …"*, named in the close. **A folder from an
+older Brain holding a `Script` document (and maybe a `Thumbnail Brief` or an `SEO Package`) but no `Video — [title]`**
+→ the script is never rewritten (Mike, 2026-11-23); ONE reply, no stop: *"Your video is already written — I'm
+completing its package around it."* — the missing parts written into one `Video — [title]` (the older documents
+folded in, nothing deleted), the card in the locked order, the close. **A Kickoff draft from an older Brain with a
+script START and no `Script`**, or a card seeded at `Idea` with only its title → the usual two replies: reply 1 reads
+the title, opening and story back for the Yes, and reply 2 makes the package (Step 2).
 **Filmed or not is read from the date, never asked:** today is on or after the row's Recording date → it is
 treated as filmed — say one line (*"I've marked it as filmed — tell me if it isn't yet."*); **the title and the
-opening are fixed** (they are on camera); the thumbnail sheet names the photos taken on film day; the card and the
-calendar row go to `Recorded`, never back to `Scripted`; and the close says only the editing line. Today is before the Recording
-date → not filmed yet: the usual "before you film" lines apply, the Status stays `Scripted`, and the title and
-the opening stay as the script has them unless the member asks for a change.
+opening are fixed** (they are on camera); the thumbnail brief name the photos taken on film day; the card and
+the calendar row go to `Recorded`, never back to `Scripted`; and the close says only the editing line. Today is
+before the Recording date → not filmed yet: the usual "before you film" lines apply, the Status stays `Scripted`, and
+the title and the opening stay as the package has them unless the member asks for a change.
 
 **Opened later:** Step 1 → `identity/offer.md` · `identity/voice.md` · `identity/story-bank.md` ·
-`memory/magnets.md` (the live guide) · the newest `exports/week3-kit-*.txt` (chapter 7) · (an interview)
-`memory/interview-pipeline.md` · (only if the idea came from them) `memory/ideas.md` · `memory/intel.md` · Step 2
-→ `identity/publishing.md` (the `Keyword:` line) · `identity/content-pillars.md` · Step 6 → `identity/publishing.md`
-(the `Content board:` line) · Step 9 → `config.md` (the `Monday Kickoff task:` line of `## YouTube (Week 5)`). The
-script, thumbnail, SEO and repurposing skills — and `yt-leads`, only for the Starter Resource fallback — open
-their own files in their own step, never here.
+`memory/magnets.md` (the live guide) · the newest `exports/week3-kit-*.txt` (chapter 7) · `identity/operations.md`
+(`Booking:` — the calendar link; `Filming window:`) · (an interview) `memory/interview-pipeline.md` · (only if the
+idea came from them) `memory/ideas.md` · `memory/intel.md` · Step 2 → `identity/publishing.md` (the `Keyword:`
+line) · `identity/content-pillars.md` · Step 3 → `identity/publishing.md` (the `Content board:` line) · Step 7 →
+`config.md` (the `Monday Kickoff task:` line of `## YouTube (Week 5)`). The script skill opens its own files in its
+own step — and inside it the optimization's and the thumbnail's method files, and `yt-leads` only for the Starter
+Resource fallback — never here.
 
 ## Step 1 — The direction (reply 1 — proposed, never built; then wait)
 **Read now:** `identity/offer.md` — the header (`Status:`; `Join-gated package allowed:` = the register of every
@@ -143,7 +163,8 @@ name) · `identity/voice.md` (the opening in their voice) · `identity/story-ban
 (one story, unused recently — the content-log says which are fresh) · `memory/magnets.md → ## Current magnet`
 (the Week 2 guide: its title, GUIDE, its funnel URL) · the newest `exports/week3-kit-*.txt` → chapter 7's CALLS
 TO ACTION table (the spoken resource line, the spoken call line, the pop-ups, the end cards — every CTA in this
-chat quotes it).
+chat quotes it) · `identity/operations.md → Booking:` (the calendar link; not a link → the held place and the
+close's line).
 **Interview?** Open `memory/interview-pipeline.md`. A guest is named → run `yt-interview` first if they are not
 yet there at Booked or later. **No guest named** (the row is titled "A conversation with an agent — guest to be
 named" — the normal state of a member attracting for the first time) → never a stop, never an invented name, no
@@ -152,11 +173,12 @@ next `Idea` row on the plan whose bucket is Problem, Situation or Future), and t
 open week after a guest is named (the plan and the Monday Kickoff re-date it — this skill never re-dates a row).
 Say it once, in these words — *"No guest named yet, so this week's video is '[title]' — a topic video. Your
 first interview goes on your plan the day you name someone — say 'set up an agent interview'."* — and go on with
-that video. **An interview has no script** (Mike, 2026-11-23): `yt-interview`'s Interview Prep holds the question
-list and the invite; this chat runs two replies (above) and skips Step 2. **Model breakdown?** Run `yt-model-breakdown` (it gates on `identity/brokerage-model.md`). **A row titled "Why I
-joined my brokerage" / "Why I chose my brokerage"** takes the Why I Switched format, from `identity/journey.md` (the
-member's own move — the wall, what they looked for, what changed; the former brokerage never named), whatever its
-slot on the plan — a Situation row, never the model-breakdown gate.
+that video. **An interview has no script** (Mike, 2026-11-23): `yt-interview` holds the question list and the
+invite — PART 1 THE GUEST of the package; this chat runs its two replies (above). **Model breakdown?** Run
+`yt-model-breakdown` (it gates on `identity/brokerage-model.md`). **A row titled "Why I joined my brokerage" / "Why
+I chose my brokerage"** takes the Why I Switched format, from `identity/journey.md` (the member's own move — the
+wall, what they looked for, what changed; the former brokerage never named), whatever its slot on the plan — a
+Situation row, never the model-breakdown gate.
 **No guide yet?** `## Current magnet` empty (nothing, or the template's placeholder — the member skipped the
 Week 2 session) → the script still has to name a real file, so reply 1 proposes the fallback in one line, with
 the rest of the direction — *"You don't have a guide yet, so this video will point to a one-page starter,
@@ -172,77 +194,53 @@ question and what the ranking titles promise — it sharpens the title and the o
 anyone's video, never a channel named, never "watch this first", never a list of what others made, never "the one
 thing we do better" — in the reply, on the card, in a document. An older row's `Reference video` cell or card link
 is never read, re-checked or rewritten; the card's old reference section is deleted when the card is written (Step
-6). Never a sign-in, a connection check or an ask here.
+3). Never a sign-in, a connection check or an ask here.
 **Then propose — never lock — the direction, and stop.** Reply 1, short, in this order: **the title** (the
 viewer's question, pain or desire named — `97`; a title the member typed stands as typed — a stronger wording is
 put beside it in one line, never swapped in) · **how it opens, three ways**, each one breath, the recommended one
 first (the first 15–30 s, straight into the question, no "welcome back") · **the story it will use**, by its name
 (none that fits, or an empty bank → say what the opening is built on instead: the member's own years as an agent
 from `journey.md`, or a line straight to the viewer — never an invented story, agent, name or result) · reply 1's
-stop line, last. Never a video to watch, never a link (Mike, 2026-11-23). **Nothing is written or saved in reply 1** — no
-folder, no document, no row, no card.
+stop line, last. Never a video to watch, never a link (Mike, 2026-11-23). **Nothing is written or saved in reply 1** —
+no folder, no document, no row, no card. The three ways to open live in this reply only — the document carries the
+chosen one.
 
-## Step 2 — Script (reply 2 — on the Yes; then wait)
+## Step 2 — The package (reply 2 begins — on the Yes; Steps 2 to 4 are ONE reply)
 **On the Yes, first** — this is where an idea becomes a video: if the idea came from
 `~/attraction-brain/memory/ideas.md`, open it and mark that row Used now; if it drew on a `memory/intel.md` row,
-mark that row's `Used?` column too; and when reply 1 proposed the Starter Resource, `yt-leads` builds it now (its 1a — its own closing paragraph is not repeated in this chat; reply 2 says the save in half a
-line).
+mark that row's `Used?` column too; and when reply 1 proposed the Starter Resource, `yt-leads` builds it now (its
+1a — its own closing paragraph is not repeated in this chat; reply 2 says the save in half a line).
 **Read now:** `identity/publishing.md` → the `Keyword:` line (`GUIDE · [the offer's word]` — the keyword's single
 source) · `identity/content-pillars.md` (its CTA line mirrors the kit; its cadence line is the short-form cadence
 — the YouTube cadence is the Game Plan anchor in `identity/channel.md`).
-`yt-script` writes the whole video, in full, in two forms in one document (Mike, 2026-11-23): **(a) the bullet
-breakdown** — the opening the member chose written word for word, the sections as bullets, the two asks, the payoff,
-the next video — and **(b) the full teleprompter script, 8 to 12 minutes**, in the member's voice on the structure:
-the opening → the guide ask inside minute one ("comment GUIDE" or "link in the description") → body → the call ask
-in the law's shape a third to halfway in and again at the end → the next-video pointer (`98`, `99`). Format by bucket
-(Why I Switched · Pain Point · Model Breakdown · Niche Breakdown; an interview never reaches this step — no script).
-Never a summary in place of the script, never a batch.
-`yt-script` writes the content-log row at Scripted and stamps the story's Used-where. Save as **Script**. Name the
-strongest 30–45 s moment for the first Short — the editor cuts a clip only when asked, so the script's band says:
-*"After the edit, say 'cut reels from this' and your AI Editing Studio cuts this moment."* (the Reels themselves
-are the short-form system's — Step 9).
-**Reply 2** is as "The three replies" prints it: the win line, then the title · the opening line · about how many
-minutes it runs · where it is saved — never the whole script; the document holds it — and its stop line (the
-no-board form when there is no board). `yt-script`'s own hand-off line is not said here. A change to the script →
-make it, say in one line what changed, the same stop line again.
+**`yt-script` in full mode writes the whole package** — its Steps 2 to 7, in one run, into ONE document, `Video —
+[title]`: **PART 1 THE SCRIPT** — (a) the bullet breakdown with the opening the member chose written word for word,
+the sections as bullets, the two asks, the payoff, the next video, and (b) the full teleprompter script, 8 to 12
+minutes, in the member's voice on the structure: the opening → the guide ask inside minute one ("comment GUIDE" or
+"link in the description") → body → the call ask in the law's shape a third to halfway in and again at the end → the
+next-video pointer (`98`, `99`); format by bucket (Why I Switched · Pain Point · Model Breakdown · Niche Breakdown);
+**PART 2 THE OPTIMIZATION** — `yt-seo`'s method: the title the member chose as YOUR TITLE and two spares; the
+description — line 1 the call in the law's shape ending `Book a call: [the calendar link]`, line 2 `Free guide — [its
+title]: [the funnel URL] (or comment GUIDE and I'll send it)`, the body, the chapter names (their times come from the
+edit — Step 5), the disclosure block — the tags, the hashtags, the pinned comment (the guide's link + "comment
+GUIDE"), the playlist by its exact name and the end screen (the live demand check runs here, ≤5 searches); **PART 3
+THE THUMBNAIL** — `yt-thumbnail`'s method: three directions, each the words on it, the expression and the photo to
+upload, the backdrop to paste into Higgsfield; direction 1 the one to make first. Never a summary in place of the
+script, never a batch, never a document per part. **An interview:** PART 1 is THE GUEST — `yt-interview`'s question
+list, edification lines, the two CTA lines and the invite (already in the package when the guest was booked; written
+now when not) — parts 2 and 3 the same way.
+`yt-script` writes the content-log row at Scripted and stamps the story's Used-where. Compliance per the gate below
+(the stamp on every part when `unset`). `yt-script`'s own hand-off lines, `yt-seo`'s and `yt-thumbnail`'s are not said
+here — this chat's close (Step 4) says its own.
 
-## Step 3 — The thumbnail sheet (for Higgsfield) (reply 3 begins — on the second Yes; Steps 3 to 7 are ONE reply)
-`yt-thumbnail`: three directions scored silently, one recommended, and the ONE sheet — for each direction the
-image prompt to paste (the scene, the expression, the background, the brand's colours in plain words, a 16:9 frame
-at 1280×720 with clear space for the words), which of the member's own photos to upload, and the 3 to 5 words to
-add. In this chat the sheet is saved and goes on the card; the reply shows one line a thumbnail (its words and
-the expression, the recommended one first) — never the scores, never the whole sheet. The member makes the
-thumbnail in Higgsfield — say it in the sheet's own words: *"Take this to Higgsfield,
-where you make your thumbnails: upload your photo, paste the prompt, add the words. Drop the finished thumbnail
-into this video's folder and say 'my thumbnail is done'."* A thumbnail sheet is never pasted anywhere else. Do
-this BEFORE filming so the member shoots the expression the sheet needs.
-
-## Step 4 — The title and description (the saved document keeps its name, SEO Package)
-`yt-seo`: the member's title, printed first as YOUR TITLE, and two spare titles · the description — line 1 the
-call in the law's shape with the booking link, line 2 the guide's funnel URL, line 3 the compliance and contact
-line — the chapter names (their times come from the edit — Step 7), tags, hashtags, the pinned comment (the
-guide's link + "comment GUIDE"), playlist and end-screen notes. Save as **SEO Package** — the file's name; to the
-member it is always "your title and description". No board → `yt-seo` adds the six publish steps as the
-document's last block (Step 6).
-
-## Step 5 — The two calls to action (checked — no document of their own)
-The CTA pair for this video, quoted from the kit's table (read in Step 1): the resource line names the live guide
-(or the fallback Starter Resource proposed in Step 1) and the funnel URL the description points to; the call line
-in the law's shape. Both are already in the script (Step 2) and the description (Step 4), and they go into the
-card's 🧲 THE RESOURCE section (Step 6). **Nothing is saved for this step** — no Lead Map, no extra document, and
-`yt-leads` is not run here (in this chat it runs only for the Starter Resource fallback).
-
-## Step 6 — The board card (if they have the board — before filming)
+## Step 3 — The board card (if they have the board — before filming)
 Open the board line now — `identity/publishing.md → Content board:`; that file absent (the member skipped Week
 4) → `identity/channel.md → Board:`. A URL → find this video's card (System ID → exact
 title → near match) and write the card page in the locked order of `${CLAUDE_PLUGIN_ROOT}/shared/notion-board-spec.md`
-— **🎯 THE HOOK** (the scripted hook word for word — the opening the member chose — then the bullet breakdown; the
-three ways to open stay in reply 1 and the document, never on the card) · **🎬 SCRIPT** (the full teleprompter script;
-**an interview card has NO 🎬 SCRIPT** — its 🎙 GUEST holds the question list, then the member's own opening and the
-two CTA lines) · **🖼 THUMBNAIL BRIEF** (the thumbnail sheet for Higgsfield) · **🔍 SEO PACKAGE** (the title and description) · **🧲 THE RESOURCE** (the guide, GUIDE,
-the funnel URL, the booking line — the two calls to action of Step 5) · **🎙 GUEST** (interviews only — the question
-list) · **📋 ASSETS & NOTES** (extra footage to film, the
-compliance lines to say, and — last, so it is there on film day — the editing line of Step 7) ·
+— **🎬 SCRIPT** (PART 1, both forms: the breakdown with the scripted opening word for word, then the full
+teleprompter script; the three ways to open stay in reply 1, never on the card; **an interview card has 🎙 GUEST in
+its place** — the question list, the member's own opening lines, the two CTA lines, the invite) · **🔍
+OPTIMIZATION** (PART 2) · **🖼 THUMBNAIL** (PART 3) ·
 **✅ PUBLISH IT — SIX STEPS IN YOUTUBE STUDIO** (the owner, 2026-11-14: uploading is where older members get
 stuck — six real to-do items, `- [ ]`, in Studio's own order, each with its click path and THIS video's own values;
 click paths checked against YouTube Help, 2026-11-21:
@@ -250,8 +248,8 @@ click paths checked against YouTube Help, 2026-11-21:
 title, printed (a first video — no YouTube row at `Published` in the content log — adds: *"The first time, YouTube
 asks you to verify your account by a text or a call, at youtube.com/verify — you need it once, to add your own
 thumbnail and to upload a video longer than fifteen minutes."*) ·
-**2 Description** — Details → Description: the description, with line 1 the call and the booking link, line 2 the
-guide, line 3 the compliance and contact line (*"If the box already holds your default lines, select everything
+**2 Description** — Details → Description: the description, with line 1 the call and the calendar link, line 2 the
+guide, then the body, the chapters and the disclosure block (*"If the box already holds anything, select everything
 in it and paste this over it."*) ·
 **3 Thumbnail** — Details → Thumbnail → Upload file: the thumbnail made in Higgsfield, from this video's folder
 (all three made, and Studio shows Test & compare there → upload the three and YouTube picks the winner) ·
@@ -264,38 +262,49 @@ names (a first video: the playlist alone), and Subscribe ·
 Save); then, on the video's own page: the pinned comment from the title and description, then ⋮ → Pin; under the six,
 *"All six ticked? Say 'my video is published' and I'll move this card to Published."* Boxes the member already
 ticked stay ticked; the system never ticks one) ·
-**📊 AFTER IT'S OUT** (left empty — the Monthly Channel Review, or "how did my video do", writes it). A section already there (the Kickoff's
-start) is **replaced in place, never stacked**; an older card's reference-video section is deleted, never kept
-(Mike, 2026-11-23: no reference video on any card); the workspace links go in the columns; Status → `Scripted`; the
-card's Topic renamed to the final title if it changed. **No board or `declined`** → no card, never a nag — and
-the publish steps are never lost: the same six, with this video's own values and the editing line above them, are
-the last block of the title-and-description document (`yt-seo` writes it there, under PUBLISH IT — SIX STEPS IN
-YOUTUBE STUDIO), and the close says *"Your six publish steps are at the end of your title and description."*
+**📊 AFTER IT'S OUT** (written only after publish, by the Monthly Channel Review or "how did my video do" — never
+laid down empty). A section already there (the Kickoff's) is **replaced in place, never stacked**; an older card's
+🎯 THE HOOK, 🧲 THE RESOURCE, 📋 ASSETS & NOTES or reference-video section is deleted when the card is written (Mike,
+2026-12-01: nothing else on the member's page; 2026-11-23: no reference video on any card); the workspace link (the
+`Script` column → `Video — [title]`; the `SEO / Post Package` column → the same document) goes in the columns;
+Status → `Scripted`; the card's Topic renamed to the final title if it changed. **No board or `declined`** → no card,
+never a nag — and the publish steps are never lost: the same six, with this video's own values and the editing line
+above them, are the last block of the package (`yt-seo` writes it there, under PUBLISH IT — SIX STEPS IN YOUTUBE
+STUDIO), and the close says *"Your six publish steps are at the end of your video's package."*
 
-## Step 7 — The close, then film and edit (the editing step is stated, never hedged)
-**The close of reply 3 — in this order, and nothing after it:** the win line (*"✓ You approved your script."*) ·
-one line each for what was just built (the thumbnails, then the Higgsfield line of Step 3 · your title and
-description · its card — or, with no board, where the six publish steps are) · **what you did today**, each line
-beginning "You", counted from this chat and never padded (*"You chose your title and how it opens. You approved
-your script."*) · **your first win this week** (*"Film it on [the row's Recording date, in words — else the
-filming day in `identity/channel.md`]. Film on your phone in Instagram's free Edits app — it has a teleprompter built in: paste the script, press record, read."*; no date on file: *"Film it this week. Film on your phone in Instagram's free Edits app — it has a teleprompter built in: paste the script, press record, read."*) · **the editing line**, as a
-fact, word for word (the owner, 2026-11-14 evening — the editor is part of the process): *"When it's filmed, open
-a new chat and say 'edit my YouTube video' (or 'edit my interview') — your AI Editing Studio edits it."* · what is
-missing, when anything is (the section below) · the compliance line, when one is due (Compliance, below).
+## Step 4 — The close, then film and edit (the editing step is stated, never hedged)
+**The close of reply 2 — in this order, and nothing after it:** the win line (*"✓ You chose your title and how it
+opens."*) · one line for what was just made — *"Your video '[title]' is complete: the script in both forms, your
+title and description, and your three thumbnails — saved under Content → Long-Form → [video], and on its card."*
+(no board: *"… Your six publish steps are at the end of your video's package."*) · the opening line · the
+thumbnail to make first, in one line (its words and the expression), then: *"Make it in Higgsfield — upload your
+photo, paste the backdrop, add the words — drop it into this video's folder and say 'my thumbnail is done'."* ·
+**the two phrases, once** (Mike, 2026-12-01): *"Want a change? Say 'edit my script: [what to change]' and I change
+just that. Say 'bullets only' and I print the breakdown on its own."* · **what you did today**, each line beginning
+"You", counted from this chat and never padded (*"You chose your title and how it opens. You approved your
+video."*) · **your first win this week** (*"Film it on [the row's Recording date, in words — else the filming day in
+`identity/channel.md`]. Film on your phone in Instagram's free Edits app — it has a teleprompter built in: paste the
+script, press record, read."*; no date on file: *"Film it this week. Film on your phone in Instagram's free Edits app
+— it has a teleprompter built in: paste the script, press record, read."*) · **the editing line**, as a fact, word
+for word (the owner, 2026-11-14 evening — the editor is part of the process): *"When it's filmed, open a new chat and
+say 'edit my YouTube video' (or 'edit my interview') — your AI Editing Studio edits it."* · what is missing, when
+anything is (the section below) · the compliance line, when one is due (Compliance, below).
 **The install sentence** follows the editing line only when the editor is seen to be missing — no AI Editing
 Studio skill is in this session's skill list: *"Install the AI Editing Studio from the same place you installed
 this plugin, then say 'set up my video editor' once."* In doubt, it is installed (Week 4); never a question.
 The member records (a guest on separate tracks). Nothing here edits video. The edit returns the section map — the
-real time each section starts in the finished video; it cuts a clip only when the member asks (Step 2's line).
-**When the member comes back from the edit** (they say 'title and description for my attraction video', or they
-paste the section map into this chat) → `yt-seo` writes the real times beside the chapter names in
-the description — in the document and in the card's 🔍 SEO PACKAGE section, replaced in place — before the
-description is pasted on publish day; nothing else in it changes. When they say it is filmed → flip this video's
-row in `memory/content-calendar.md → ## Long-form (YouTube)` and the board card to `Recorded` (the section absent →
-nothing to flip); push. When the edit is done and the video waits to go out → flip the calendar row and the card
-to `Ready to Post` (the content-log row reads `Edited`, the editor's word; the board says `Ready to Post`); push.
+real time each section starts in the finished video.
 
-## Step 8 — Publish → the content-log row
+## Step 5 — Back from the edit, filmed, ready
+**When the member comes back from the edit** (they say 'title and description for my attraction video', or they
+paste the section map into this chat) → `yt-seo` writes the real times beside the chapter names in the description
+— in the document's PART 2 and in the card's 🔍 OPTIMIZATION section, replaced in place — before the description is
+pasted on publish day; nothing else in it changes. When they say it is filmed → flip this video's row in
+`memory/content-calendar.md → ## Long-form (YouTube)` and the board card to `Recorded` (the section absent →
+nothing to flip); push. When the edit is done and the video waits to go out → flip the calendar row and the card to
+`Ready to Post` (the content-log row reads `Edited`, the editor's word; the board says `Ready to Post`); push.
+
+## Step 6 — Publish → the content-log row
 **The phrase is "my video is published"** (the card's own last line says it; "it's live", "I uploaded it" and the
 like are the same thing). **The editor posted it** ("my editor posted it" — the AI Editing Studio can post a
 finished video on the member's own yes) → treat it as "my video is published", and read back in one line the
@@ -316,7 +325,7 @@ to `Published`, flip the board card to `Published` (📊 AFTER IT'S OUT is writt
 the board to its next 30 days from the Game Plan
 (`${CLAUDE_PLUGIN_ROOT}/skills/yt-board/references/thirty-day-mapping.md`, the rolling rule — the Monday Kickoff
 does the same every week). **Every card this skill creates is recorded** — the top-up's cards here, and a card
-made in Step 6 for a video that had none: append one short block under `memory/content-calendar.md → ## Kickoff
+made in Step 3 for a video that had none: append one short block under `memory/content-calendar.md → ## Kickoff
 briefs (YouTube)`, `Board — YYYY-MM-DD · carded: [System IDs]`, in the same push — the record that lets a later run
 tell a card that was never made from one the member took off the board. Push via `attraction-brain-sync` and say the save happened, or that it did not.
 **Open the reply with the member's win — they did this** (the owner, 2026-11-15): *"✓ '[title]' is published —
@@ -329,10 +338,10 @@ For an interview, move its `memory/interview-pipeline.md` row to Published and h
 distribution sentences (`yt-interview` Step 6).
 **The reply ends on a stop — the clip scripts and the conversation starters are never written on their own:**
 *"Say **Yes** and I'll write three clip scripts for you to film and three conversation starters from this video —
-or tell me what you'd change. **Your turn.**"* Nothing of Step 9 is read, written or queued before that Yes.
+or tell me what you'd change. **Your turn.**"* Nothing of Step 7 is read, written or queued before that Yes.
 
-## Step 9 — After it's out: the clip scripts and the conversation starters (only on the Yes, or on the phrase)
-**It runs only when the member says Yes to Step 8's stop line, or says "repurpose my attraction video"** — never
+## Step 7 — After it's out: the clip scripts and the conversation starters (only on the Yes, or on the phrase)
+**It runs only when the member says Yes to Step 6's stop line, or says "repurpose my attraction video"** — never
 on its own after a publish.
 - `yt-repurpose` writes the pack from the script or transcript — the three clip scripts, the three conversation
   starters, and an email only when the member has a list — every ask one of the two CTAs in the law's shape, and
@@ -350,48 +359,56 @@ on its own after a publish.
 Then the last line — after the pack, or as the whole reply when the member passes on it — chosen by what is on
 file; a workflow that is not on is never promised:
 - `config.md → ## YouTube (Week 5)` holds a task id on its `Monday Kickoff task:` line, and there is a board →
-  *"Next Monday your Kickoff drafts your next video onto your content board. Sooner than that, say 'what's my next
-  attraction video'."*
-- a task id on that line, no board → *"Next Monday your Kickoff drafts your next video and leaves you a note.
-  Sooner than that, say 'what's my next attraction video'."*
+  *"Next Monday your Kickoff makes your next video, complete, onto your content board. Sooner than that, say 'what's
+  my next attraction video'."*
+- a task id on that line, no board → *"Next Monday your Kickoff makes your next video, complete, and leaves you a
+  note. Sooner than that, say 'what's my next attraction video'."*
 - no task id there (`later`, `paused`, or no block at all) → *"When you're ready for the next one, say 'what's my
   next attraction video'."* — the Kickoff is not mentioned.
 
 ## What is missing — said once, at the close (never a list, never an apology)
-A piece from an earlier week that this video had to work around is said ONCE in the whole chat, in reply 3's
-close, with its one phrase: the kit (*"Your two spoken lines come from your offer for now — say 'rebuild my kit'
-to replace them."*) · the offer's word (*"One more piece comes with your offer — say 'build my partner offer'
-when you're ready."*) · the brand colours (*"Your thumbnails use a plain dark background for now — say 'my
-attraction brand direction' and your colours go on the next sheet."*). The guide's one mention is reply 1's line
-(Step 1). **Three or more missing** → ONE general line in their place: *"A few earlier pieces aren't in your Brain
-yet, so I built this video from what is there. Say 'check my attraction brain' and I'll show you the one to add
-first."* `yt-script`, `yt-thumbnail` and `yt-seo` stay silent about a missing piece inside this chat. A later-week
-file and a missing board are never mentioned.
+A piece from an earlier week that this video had to work around is said ONCE in the whole chat, in reply 2's
+close, with its one phrase: **the calendar link** (the Booking line is not a link — the one fact the Brain cannot
+hold; Mike, 2026-12-01: *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it
+here, or say 'my booking link is …' any time, and it goes into every piece."* — on the paste, write `operations.md → Booking:` and `profile.md → Booking link /
+primary CTA` in their locked shape, replace every `[your calendar link]` in the document and on the card, push, say
+*"✓ Your calendar link is in."*; this line is never dropped for the three-or-more rule below) · the kit (*"Your two
+spoken lines come from your offer for now — say 'rebuild my kit' to replace them."*) · the offer's word (*"One more
+piece comes with your offer — say 'build my partner offer' when you're ready."*) · the brand colours (*"Your
+thumbnails use a plain dark background for now — say 'my attraction brand direction' and your colours go on the next
+video."*). The guide's one mention is reply 1's line (Step 1). **Three or more missing** (the calendar link not
+counted) → ONE general line in their place: *"A few earlier pieces aren't in your Brain yet, so I built this video
+from what is there. Say 'check my attraction brain' and I'll show you the one to add first."* `yt-script`,
+`yt-thumbnail` and `yt-seo` stay silent about a missing piece inside this chat. A later-week file and a missing board
+are never mentioned.
 
 ## Compliance (3-state — never a stop, never a detour)
-`identity/compliance.md`'s first line, `Status:` (read at Step 0). **`unset`** → make the whole video package
-anyway: the script, the thumbnail sheet, the title and description are written, delivered and saved, each **stamped
-"hold until your compliance basics are set"** (the line under the document's title; the disclosure block's place
-kept as one bracketed line, never invented), and the member is told ONCE, as the last line of reply 3 — never in
-the middle of a step: *"One thing before this video goes out: say 'paste my compliance link' — two minutes — so your
-brokerage's wording is on it."* **`set`** → apply, and remind once, as the last line of reply 3: *"One thing: check
-this wording with your brokerage, then say 'confirm my compliance'."*
+`identity/compliance.md`'s first line, `Status:` (read at Step 0). **`unset`** → make the whole package anyway:
+all three parts are written, delivered and saved, the document **stamped "hold until your compliance basics are
+set"** (the line under its title; the disclosure block's place kept as one bracketed line, never invented), and the
+member is told ONCE, as the last line of reply 2 — never in the middle of a step: *"One thing before this video goes
+out: say 'paste my compliance link' — two minutes — so your brokerage's wording is on it."* **`set`** → apply, and
+remind once, as the last line of reply 2: *"One thing: check this wording with your brokerage, then say 'confirm my
+compliance'."*
 **`confirmed`** → apply. Never "if empty, proceed" without the stamp and the line; never a hand-off to the
 compliance skill mid-video. Apply, in every state = the two cardinal rules · no compensation figures · the former
 brokerage unnamed · the brokerage name and license as the file says (or their held place) · a named agent only
-with consent · nothing that promises the member's time per partner.
+with consent · nothing that promises the member's time per partner · every written call `Book a call: [the calendar
+link]`, never "message me".
 
 ## Rules
-- Three replies, and it waits after each (the direction · the script · the rest and the close); "do it all" only
-  on the member's word. Nothing is written or saved before the first Yes; the clip scripts and the conversation
-  starters are never written without a Yes or the phrase. "Your turn" on a fact only for the live link at publish and "which one went out".
+- Two replies, and it waits after the first (the direction · the package and the close); "do it all" only on the
+  member's word. Nothing is written or saved before the Yes; the clip scripts and the conversation starters are
+  never written without a Yes or the phrase. "Your turn" on a fact only for the live link at publish and "which one
+  went out".
 - No file paths, skill names or task ids in front of the member; a workflow is never promised unless its line in
   `config.md` holds a task id.
 - Never post, publish, send, or schedule. Never invent a view count, a stat, a quote, a story or a guest. Every CTA
-  quotes the kit.
+  quotes the kit; every written call is the calendar link.
 - **No reference video, no trailer, no competition lines** (Mike, 2026-11-23): never a link to another channel's
   video, never "watch this first", never a list of what others made, never a trailer — in a reply, on a card or in
-  a document. One chat makes one video, written in full — both forms — never a batch, never a summary.
-- Done = the folder holds Script · Thumbnail Brief (the thumbnail sheet) · SEO Package (the title and description)
-  and no other document, the card page is in the locked order, the content-log row is Published, the Brain is
-  pushed. The repurposing pack is its own Yes.
+  a document. One chat makes one video, complete — never a batch, never a summary.
+- Done = the folder holds **`Video — [title]`** — the script in both forms, the optimization, the thumbnail — and no
+  other document, the card page is in the locked order (🎬 SCRIPT · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT; an
+  interview: 🎙 GUEST first), the content-log row is Published, the Brain is pushed. The repurposing pack is its own
+  Yes.

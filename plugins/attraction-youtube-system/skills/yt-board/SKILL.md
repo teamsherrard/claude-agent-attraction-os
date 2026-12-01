@@ -30,12 +30,13 @@ find-or-create rules, two-way sync, "how the board looks". **The window is 30 da
 member's cadence — four or five cards at one a week (the default for the first month), eight or nine at two; the
 Monday Kickoff keeps it full; the 90-day backlog stays in the Game Plan.
 
-**What a card is (Mike, 2026-11-23).** A card carries the member's OWN video and nothing else: no reference video,
-no "watch first" link, no competitor video or summary, anywhere on the board — and there is never a channel-trailer
-card. When its Monday comes the Kickoff drafts the week's ONE video in full onto its card — the title, the scripted
-hook with the bullet-point breakdown, and the full teleprompter script (eight to twelve minutes); an interview card
-gets the question list instead, never a script. Until then a card is a seed: the title, a working opening line and the
-brief.
+**What a card is (Mike, 2026-11-23 and 2026-12-01).** A card carries the member's OWN video and nothing else: no
+reference video, no "watch first" link, no competitor video or summary, anywhere on the board — and there is never a
+channel-trailer card. When its Monday comes the Kickoff makes the week's ONE video, complete, onto its card — the
+same three parts as the video's one document: 🎬 SCRIPT (the scripted hook with the bullet-point breakdown, and the
+full teleprompter script, eight to twelve minutes; an interview card gets 🎙 GUEST, the question list, never a
+script) · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT. Until then a card is a seed: the title, its dates and the
+brief in its Context cell — its page empty (no working line, no notes section: "it just gets in their way").
 
 **Two ways in.** Inside `launch-agent-attraction-youtube` (the journey's third step — announced, never offered; no question) and on
 demand by the phrases above. Either way: find the board, add the tab, map, count-check, hand back or hand off.
@@ -172,25 +173,20 @@ mapping reference:
   is used, labeled, only when that block is empty — a board built before the channel step ever ran) · the calendar row's **System ID** (a fresh one only when the row has none, written back to the
   row) · the card icon 🎬. **Never a Reference Video, never References, never a link to anyone else's video** —
   the cell, the column and the section are gone (Mike, 2026-11-23); nothing is searched for a card.
-- **The card page at seed — 🎯 THE HOOK and 📋 ASSETS & NOTES only**, in the
-  spec's locked order: 🎯 one working opening line from the plan's title promise, labeled "working line — the scripted
-  hook and the breakdown are written when this video is drafted" (never a promise of the Monday Kickoff: a card is seeded
-  before the member has said Yes to any workflow); 📋 the
-  brief, in plain words — which of your four pillars it belongs to, by the pillar's own name (an interview or a
-  model video says so) · who it is for · the problem it answers · why it is on your plan, as a sentence · the
-  filming date · your two calls to action · the compliance line to say. **The plan's private note is never copied
-  onto a card** (its codes are the Brain's): the reason is one of these sentences — "agents search for this"
-  (`demand`) · "it is in the news" (`news`) · "an agent asked you this" (`asked`) · "your channel has nothing on it
-  yet" (`gap`) · "not yet checked against what agents search" (`unresearched`, `starter`) — never "a video like it
-  did well for another channel" (competitor talk is not on the board), and the brief never says "lane", "niche",
-  "bucket" or "pillar". **The Monday Kickoff then drafts the week's ONE video in full onto its card** — 🎯 THE HOOK
-  becomes the scripted hook, word for word, with the bullet-point breakdown under it; 🎬 SCRIPT the full teleprompter
-  script, eight to twelve minutes; an interview card gets 🎙 GUEST with the question list and NO 🎬 SCRIPT section —
-  confirms the Topic as the final title, and lays down ✅ PUBLISH IT — SIX STEPS IN YOUTUBE STUDIO (the six tick
-  boxes with their click paths); Status → `Scripted`. The Monthly Channel Review
-  and the on-demand video reads ("how did my video do") write 📊 AFTER IT'S OUT; `yt-make-video` completes the card —
-  🖼 THUMBNAIL BRIEF · 🔍 SEO PACKAGE · 🧲 THE RESOURCE, and the publish checklist filled with that video's own values. A section is replaced in
-  place, never stacked.
+- **The card page at seed is EMPTY** (Mike, 2026-12-01: nothing on the member's page but the video's package). The
+  brief lives in the Context cell — `• Pillar:` first, then `• What:` (the title's promise) and `• Outcome:` (what
+  the viewer can do after it), each ≤ 12 words; the two calls to action in Resource Assets. **The plan's private note
+  is never copied onto a card** (its codes are the Brain's) and never a reason sentence of the old brief's kind; no
+  "lane", "niche", "bucket" or "pillar" in a cell the member reads; never a working opening line, never a notes
+  section, never a footage list. **The Monday Kickoff then makes the week's ONE video, complete, onto its card** —
+  the spec's locked order: 🎬 SCRIPT (the scripted hook, word for word, with the bullet-point breakdown under it, then
+  the full teleprompter script, eight to twelve minutes; an interview card gets 🎙 GUEST with the question list and
+  the invite in its place) · 🔍 OPTIMIZATION (the title and two spares, the description with the calendar link on line
+  1 and the free guide on line 2, the tags, the pinned comment) · 🖼 THUMBNAIL (three directions for Higgsfield and the
+  one to make first) · ✅ PUBLISH IT — SIX STEPS IN YOUTUBE STUDIO (the six tick boxes with their click paths and this
+  video's own values) — confirms the Topic as the final title; Status → `Scripted`. `yt-make-video` makes the same
+  complete card for a video started sooner. The Monthly Channel Review and the on-demand video reads ("how did my
+  video do") write 📊 AFTER IT'S OUT after publish. A section is replaced in place, never stacked.
 - Find-first (System ID → exact title → near match): a video already carded, or already `Scripted` / `Published`
   in the log, is skipped — never duplicated; a card the member took off the board stays off (*"skipping [title] —
   you took it off the board"*) — the carded test in `references/thirty-day-mapping.md` §4 tells the two apart, and
@@ -234,17 +230,18 @@ Say **Yes** and I'll start '[the next video's title]' with you — or tell me wh
   card's Guest cell holds a name ("[first name] is on the card for [the date, in words]").
 - **The Monday Kickoff is named only when this run has READ that it is on** — `config.md → ## YouTube (Week 5) →
   Monday Kickoff task:` holds a task id (not `later`, not `paused`); then one sentence may follow the count:
-  *"Your Monday Kickoff scripts each week's video in full onto its card."* Otherwise the sentence is left out — nothing is promised.
+  *"Your Monday Kickoff makes each week's video, complete, onto its card."* Otherwise the sentence is left out — nothing is promised.
 - **An interview week with no guest was found** (Step 3) → the reply carries the one line, word for word: *"No guest
   named yet, so this week's video is '[title]', from your topics. Your first interview goes on your plan the day
   you name someone — say 'set up an agent interview'."*
 Inside setup: none of the above — hand back to `launch-agent-attraction-youtube` Step 7 with the count it needs.
 
 ## Ongoing
-Per the spec: the Monday Kickoff (`yt-briefing`) drafts this week's ONE video in full onto its card (the title, the
-scripted hook with the breakdown, the full script — or the question list for an interview; Status → `Scripted`) and
-tops up the window; `yt-make-video` fills the card completely (sections replaced,
-never stacked; found by System ID first) and, on "my video is published", moves it to `Published`; the Monthly Channel Review and the on-demand video reads ("how did my
+Per the spec: the Monday Kickoff (`yt-briefing`) makes this week's ONE video, complete, onto its card (🎬 SCRIPT —
+the scripted hook with the breakdown and the full script, or 🎙 GUEST for an interview · 🔍 OPTIMIZATION · 🖼
+THUMBNAIL · ✅ PUBLISH IT; Status → `Scripted`) and tops up the window; `yt-make-video` makes the same complete card
+for a video started sooner (sections replaced, never stacked; found by System ID first) and, on "my video is
+published", moves it to `Published`; the Monthly Channel Review and the on-demand video reads ("how did my
 video do") write 📊 AFTER IT'S OUT; statuses flip as things happen (filmed → `Recorded`, edited and waiting →
 `Ready to Post`, live → `Published`); the member's own edits and deletions are kept; "update my attraction video board" reconciles with
 `memory/content-log.md` and the interview pipeline and tops up the 30 days.

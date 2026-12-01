@@ -201,9 +201,16 @@ never a `[` bracket token. The parts, in order:
    its cadence from `## The program` and the deliverables table's rows as outcomes when the offer has them; what's
    included otherwise) · the brokerage line ("and
    everything [Brokerage] provides — I walk you through that on a call") · `Proof:` one real, consented point
-   if there is one (else omit the label) · the third `Call to action:` with the booking link (none on file yet → "email me at [the address in
-   profile.md]" or "message me on Instagram @[handle]" — never "reply", a guide has nothing to reply to; house
-   rules #2) — it belongs here, in the page's Book-a-call area and on the thank-you page. No compensation, no
+   if there is one (else omit the label) · the third `Call to action:`, ending **"Book a call → [the calendar
+   link]"** — the member's calendar link from `brain.md` → `Booking link:` / `operations.md` → `Booking:` (house
+   rules #2: the calendar link is THE call; never "message me on Instagram" or "DM me" once it exists). **No
+   calendar link on file** → ask for it once, before writing the close, unless the intake already asked this
+   sitting: *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here and it
+   goes into every piece."* — write it to the Brain, push, use it. **The "no calendar link yet" branch** (the member
+   said "later" or has no page): the close ends "email me at [the address in profile.md]" or "message me on
+   Instagram @[handle]" — never "reply", a guide has nothing to reply to — and the delivery line tells them once
+   that the calendar link replaces it: *"paste your calendar link any time with 'my booking link is …' and your
+   guide's close points at it."* The call belongs here, in the page's Book-a-call area and on the thank-you page. No compensation, no
    "join [brokerage]," no invented urgency (the offer's honest why-now may appear once, verbatim). **At
    `Join-gated package allowed: no`** the close is what the member teaches, their story and how
    they mentor — offered to any agent who wants to learn it; nothing reads "join me and get X". The shape is
@@ -223,10 +230,11 @@ mid-document line on ONE body page — the page that most needs a walkthrough (t
 the step most agents get wrong): *"If you want me to walk you through this on your own numbers, grab 20 minutes
 with me — the link's on the last page."* (no link); (2) the "what to do next" page's line (no link): *"Run this once.
 Then, if you want my help running it every week, grab 20 minutes with me — last page."*; (3) the closing page's line
-with the booking link, in the law's register shape: at `yes`/`unknown` *"If you want my help running this — the
-lessons, the templates, the community, everything I teach — partner with me and it's free. Grab [the call] and
-we'll see if it's a fit. If not, that's okay."*; at `no` *"If you want my help running this, grab [the call] — I'll
-walk you through it, free, no strings."* The member's words, the method named.
+with the calendar link, in the law's register shape: at `yes`/`unknown` *"If you want my help running this — the
+lessons, the templates, the community, everything I teach — partner with me and it's free. Book a call → [calendar
+link] and we'll see if it's a fit. If not, that's okay."*; at `no` *"If you want my help running this, book a call →
+[calendar link] — I'll walk you through it, free, no strings."* The member's words, the method named. The link is
+always the calendar link; the Instagram or email line only on the labelled no-calendar-link branch above.
 
 **Shape rules that bind** (the reference has each in full): a **comparison guide** writes every model in the
 SAME shape, the member's own included with the intake's trade-off said straight — no ranking, no verdict, no
@@ -293,7 +301,8 @@ is still thin and why (*"proof is light — I wrote it honestly without a number
    step:` as an activity, 120 to 200 words.
 7. The closing page is present: 120 to 200 words, outcomes only from `offer.md`, the brokerage line, one
    consented `Proof:` or none; in the register `Join-gated package allowed:` sets (`no` → the
-   teaching, the story, the mentorship; never "join me and get").
+   teaching, the story, the mentorship; never "join me and get"); its call to action ends "Book a call → [the
+   calendar link]" — an Instagram or email line stands there only on the labelled no-calendar-link branch.
 8. The back page is present: `Contact:` and `Compliance:`; `Last updated:` when the shape needs it;
    `Socials:` only if real.
 9. No compensation, split, cap, fee, tier, stock, rev-share or income figure anywhere (the member's own plan

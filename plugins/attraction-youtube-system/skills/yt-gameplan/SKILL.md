@@ -37,6 +37,16 @@ delivered as a clean doc — never visual design.
 - **No channel trailer** — no row, no card, no line. **No reference videos** — no column, no cell, no link, no
   "watch first", anywhere the member reads. **No competition analysis** in the document: research reads other
   channels under the hood for the titles and the blueprint's topic, and prints the topic and the title only.
+- **Names (Mike, 2026-12-01; house rules §0.8):** a person is named on the plan only from the member's OWN Brain rows
+  — a row they entered in `memory/organization.md`, a dated row in `identity/proof.md`, a `memory/ideas.md` row they
+  tagged `interview`, a pipeline row their words created — **never a template example**: a row inside an HTML comment
+  (`<!-- … -->`), an "e.g." line, a bracketed placeholder or any name the Brain template shipped is not a person (the
+  plan once read the template's example row as a real guest). **A named person carries one clause saying where
+  from** — "from your organization list" · "from your wins on file" · "the guest you saved" — in the document, the
+  reply, the row's Guest cell and the card. Nobody under the rule → "an agent you'll name" in prose and the slot
+  title "A conversation with an agent — guest to be named". **The call in every CTA line the plan writes is the
+  calendar link** — "Book a call: [the calendar link]" (`operations.md → Booking:`; a value that is not a link is
+  empty); never "message me on Instagram", never "DM me".
 
 Apply `${CLAUDE_PLUGIN_ROOT}/shared/house-rules.md` — the doctrine (#1), the Brain first (#2), 3-state
 compliance (#3), plain talk (#4), sourcing (#6), docs (#7), the stamp (#9), demo mode (#13). The Brain Contract
@@ -62,7 +72,8 @@ YouTube page reads it) — nothing else in the Brain. Every write is pushed thro
   program's scalable assets in the member's words. (The member's own filming day is their routine and is fine.)
 - **Two CTAs, two keywords.** The resource = the Week 2 guide (`memory/magnets.md → ## Current magnet`; its funnel
   URL on description line 2 and in the pinned comment; the spoken line may say "comment GUIDE"); the call = the
-  booking link on description line 1, in the law's shape. The two words are `identity/publishing.md → Keyword:
+  calendar link (`operations.md → Booking:`) on description line 1, in the law's shape — "Book a call: [the calendar
+  link]"; never a social channel as the call (Mike, 2026-12-01). The two words are `identity/publishing.md → Keyword:
   GUIDE · [the offer's word]`; every other default is retired; never a third.
 - **The kit first.** The spoken lines, pop-ups and end cards come from the Week 3 Kit's chapter 7 CALLS TO ACTION
   table verbatim (`exports/week3-kit-*.txt`); the program's words from `offer.md → ## The program` and
@@ -94,7 +105,8 @@ YouTube page reads it) — nothing else in the Brain. Every write is pushed thro
   ninety-day plan" as its name), "your eight-video plan" (never "the 3-1-4 cycle"), "your four pillars" and "a topic
   video" (a video from pillar 1 or 2; never "lane" or "bucket"), "your blueprint" (the first video), "your pace"
   (never "cadence"), "your filming day", "your hook, scripted word for word" and "your full script", "your title and
-  description" (never "SEO"), "your thumbnail sheet", "your content board" and "its card", "the agents you want to
+  description" (never "SEO"), "your package" (the one document a video gets — the script in both forms, the title and
+  description, the thumbnail brief), "your thumbnail brief", "your content board" and "its card", "the agents you want to
   attract" (never "your agents", "your team", "your organization" or "your guests" as a fact), "your Channel Page"
   (never a kit).
 - **The first-date rule** (the owner's review, 2026-11-14 — a card never says "record today"). Video 1's Recording
@@ -372,7 +384,12 @@ sponsor, a leader above them, an agent they brought in, an agent at their broker
 someone who did it with their value proposition, great — otherwise just interview anyone successful." **Who may be
 NAMED as a guest by the plan — one rule, the same in the plan, on the calendar and on a card:** a person the member
 named (an `ideas.md` row tagged `interview`, or a pipeline row their own words created) or a person the Brain holds
-in the member's upline, downline or brokerage (`organization.md`, `proof.md`). **A name from the Top 50 is never put
+in the member's upline, downline or brokerage (`organization.md`, `proof.md`) — **a row the member entered, never a
+template example (Mike, 2026-12-01):** a row inside an HTML comment, an "e.g." line, a bracketed placeholder or any
+name the Brain template shipped is not a person and is skipped; a file that holds only such lines holds nobody.
+**Every named guest carries the clause that says where from** — `organization.md` → "from your organization list" ·
+`proof.md` → "from your wins on file" · an `ideas.md` or pipeline row → "the guest you saved" — in the guest table's
+"Where they come from" column, in the reply, on the row and on the card. **A name from the Top 50 is never put
 on the plan as a guest by the plan itself** — the member adds one by saying "set up an agent interview". From those:
 up to 6–10 candidate guests with the **hook-and-transformation title** each ("How [guest] built … while …"),
 sequenced for relatability across types (new agent · experienced · top producer · team leader · broker-owner ·
@@ -525,11 +542,14 @@ compliance status in plain words (Step 1b's sentence, never the status code).
 ## Phase 9 — Assemble, deliver, save, anchor, hand off
 1. Assemble on the **Game Plan skeleton** in `${CLAUDE_PLUGIN_ROOT}/shared/doc-format.md`, in its order —
    Read this first (with the pace line) · **YOUR NEXT 7 DAYS** (its own block: the first video — the blueprint — by
-   exact title, with where its full script is (written at setup's close; on demand, "make my attraction video:
-   [title]" writes it); its filming day is given in words and may be more than seven days out, so the line never
+   exact title, with where its complete package is — the script in both forms, the title and description, the
+   thumbnail brief: inside setup "comes at the end of this sitting" (never "is in this video's folder" before Step 9
+   has written it); on demand later, "is in this video's folder", or "comes with 'make my attraction video:
+   [title]'" when none is written yet; its filming
+   day is given in words and may be more than seven days out, so the line never
    calls filming this week's job unless the date is inside the seven days · the interview — your third video — the
-   guest to invite (nobody on file → the skeleton's line: anyone successful in your upline, downline or brokerage,
-   never "the first agent you have helped") · the one channel fix — or, when nothing needs fixing (the Channel Page
+   guest to invite, with where they come from (nobody on file → the skeleton's line: someone successful in your
+   upline, downline or brokerage — you name them; never "the first agent you have helped") · the one channel fix — or, when nothing needs fixing (the Channel Page
    is pasted and the audit found nothing), the line says so: "YOUR CHANNEL — set. Nothing to fix this week." —
    three numbered lines, never a fourth) · your channel today (the audit — the member's own channel only) ·
    positioning (the two calls to action, the WHY) · **your four pillars** (Mike's four, the niche named) · your
@@ -590,10 +610,13 @@ compliance status in plain words (Step 1b's sentence, never the status code).
    *"✓ Your YouTube Game Plan is [built | refreshed] — your four pillars, [one video a week | two videos a week][,
    filming on [day]s]. It's saved under Content → Long-Form: [link], and it opens with your next 7 days.
    Your first video is your blueprint, '[title]', filming [the day, in words][ — the topic agents search for most
-   that fits what you're known for]. Then 'Why I joined my brokerage', then your first interview.
+   that fits what you're known for]. Then 'Why I joined my brokerage', then [an interview with [first name] — from
+   your organization list | an interview with someone successful in your upline, downline or brokerage — you name them].
    Say **Yes** and I'll put your next 30 days on your content board — or tell me what you'd change. **Your turn.**"*
    - The bracket on the second line is said only when this run settled the blueprint's title (the first-video
-     rule, no `First full video:` line on file, or research changed a working title). Never a trailer line.
+     rule, no `First full video:` line on file, or research changed a working title). Never a trailer line. The
+     interview clause names a guest only under Phase 4's rule, with its source clause ("from your organization list"
+     · "from your wins on file" · "the guest you saved" — Mike, 2026-12-01); otherwise the second form, as printed.
    - **The stop line's step, by what is true:** a board link on file → "put your next 30 days on your content
      board" (after a refresh: "update your content board to match"); no link, Notion connected → "build your
      content board and put your next 30 days on it"; no link, Notion not connected → "set up your content board
@@ -610,7 +633,8 @@ compliance status in plain words (Step 1b's sentence, never the status code).
 - [ ] Four Brain files at Step 1, the kit's CALLS TO ACTION table first at Phase 1, the rest opened at their phase, nothing read twice; research that came back empty → the titles marked `unresearched` in the TITLE NOTES, one plain line in Read-this-first, the count in WHAT I CHECKED — never a fourth line in YOUR NEXT 7 DAYS
 - [ ] Audit scaled — the member's own channel only, never another channel's videos, numbers or summary; the positioning read present; the two CTAs stated verbatim from the kit (the guide; the call in the CTA law's shape for the register — `yes` or `unknown` join, `no` open)
 - [ ] **Mike's four pillars, stated, never chosen** — the niche named from the Brain (the Problem bucket), "Helping struggling and new agents succeed" verbatim (the Situation · Future buckets), brokerage model breakdowns, agent interviews; never a pillar of the plan's own; each topic title for a named avatar and pain; the content-pillar mapping kept in the Brain's rows and never printed; the titles that teach drawn from the method's steps and the guide's pages
-- [ ] Interviews — anyone successful in the member's upline, downline or brokerage — with hook-and-transformation titles, a guest named only under Phase 4's rule (never a Top 50 prospect); a question list, never a script; the playlist "Agent interviews"; pipeline rows seeded at `Candidate` in yt-interview's shape; no invented guests; no promise of the member's time; nobody on file → every interview row and card titled exactly "A conversation with an agent — guest to be named", no interview title in the list, no pipeline row, and Phase 8's rule for the week that arrives with no guest
+- [ ] Interviews — anyone successful in the member's upline, downline or brokerage — with hook-and-transformation titles, a guest named only under Phase 4's rule (never a Top 50 prospect; **never a template's example row, an "e.g." line or a placeholder — Mike, 2026-12-01**), **every named guest with the clause saying where from** ("from your organization list" · "from your wins on file" · "the guest you saved"); a question list, never a script; the playlist "Agent interviews"; pipeline rows seeded at `Candidate` in yt-interview's shape; no invented guests; no promise of the member's time; nobody on file → every interview row and card titled exactly "A conversation with an agent — guest to be named", no interview title in the list, no pipeline row, and Phase 8's rule for the week that arrives with no guest
+- [ ] The call in every CTA line the plan writes is the calendar link — "Book a call: [the calendar link]"; never a social channel as the call; YOUR NEXT 7 DAYS line 1 points at the video's complete package (script · title and description · thumbnail brief), never "the script" alone
 - [ ] Model videos answer what agents research; mechanics public, compensation private; comparison warning stated
 - [ ] ~50 titles (fewer when nobody is on file to interview — no interview titles then, never a bracket), listed under each pillar's own name; every title passes the hard gates and cites a signal in its note (the Brain's copy only — never a link to another channel's video); the UVP's content branches lead the niche and the bank when the offer carries them
 - [ ] The WHY in the positioning band — three statements in the member's voice from the Brain, drafted and labeled where the Brain is empty, never a question box

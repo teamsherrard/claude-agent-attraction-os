@@ -32,6 +32,16 @@ immediately via `attraction-brain-sync`, and read `identity/compliance.md` befor
 - **An interview has no script** (Mike, 2026-11-23): the output is the question list and the invite (plus the
   title, the edification lines and the two CTA lines, the kit's). Nothing is scripted — not an intro, not an outro;
   `yt-script` writes nothing for an interview.
+- **An interview's package is ONE document too** (Mike, 2026-12-01): `Video — [title]`, in the video's folder —
+  **PART 1 THE GUEST** (the question list and the invite — this skill's) · **PART 2 THE OPTIMIZATION** (the title and
+  two spares; the description with the calendar link on line 1 and the free guide on line 2, the body, the chapters,
+  the disclosure block; the tags; the pinned comment thanking the guest by name) · **PART 3 THE THUMBNAIL** (three
+  directions for Higgsfield — two faces, the guest's photo only with consent — and the one to make first), on the
+  layout in `${CLAUDE_PLUGIN_ROOT}/skills/yt-script/references/script-format.md`. This skill writes PART 1 when the
+  guest is chosen and completes parts 2 and 3 **at the booking** (Step 6b — the guest has said yes and consent is
+  recorded), by `yt-seo`'s and `yt-thumbnail`'s methods; the Monday Kickoff or `yt-make-video` write them the same
+  way when the interview is the week's video. The card is 🎙 GUEST · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT.
+  Nothing else in the document or on the card — no notes, no footage list, no clip section.
 - **The guest's consent** is recorded before anything public names them; **never a dollar, income or commission
   figure — not even one the guest volunteers**; a deal count or a milestone only as the guest stated it, with
   their okay, labeled as theirs — "closed her first deal" over any number.
@@ -128,18 +138,18 @@ broker-owner · switched · outside the org; a guest who has not joined the memb
 "guest expert" to the member) · their story in one line — for an agent who joined
 the member, the transformation (before → after, in their stated words); for anyone else, what they do that other
 agents should hear, in the member's words, never guessed · which avatar the story lands with · consent status
-(the pipeline's Consent cell first, then `proof.md`: on file / ask). **Only when `memory/organization.md` holds at
-least one agent:** the quarterly habit from the lesson — draft the "did you hit one of these?" note to those agents
-(first deal fast · capped · attracted your first agent · turned your business around · scaled with the program)
-with the member's booking link — **draft only**, the member sends it. No agent on file → no note, and nothing is
-said about it.
+(the pipeline's Consent cell first, then `proof.md`: on file / ask).
 
 **The pick is the member's — one stop, only when they have not made it** (house rule #23). The member named the
 guest → say so in one line and build Steps 3 to 7 in the same reply. The member named nobody → the reply shows
 the candidates, one line each, and ends: *"I'd start with [first name] — [why, one line]. Say **Yes** and I'll
 write [first name]'s title, questions and invite — or tell me who you'd rather start with. **Your turn.**"*
 Nothing of Steps 3 to 7 is read, built or saved before the answer; after it they are built together in one reply
-(a chat run — an unattended run never asks, and never drafts for a guest nobody has named). **A guest the Brain
+(a chat run — an unattended run never asks, and never drafts for a guest nobody has named). **Only after the
+member's Yes to a guest, and only when `memory/organization.md` holds at least one agent:** the quarterly habit from
+the lesson — draft the "did you hit one of these?" note to those agents (first deal fast · capped · attracted your
+first agent · turned your business around · scaled with the program) with the member's calendar link — **draft
+only**, the member sends it; never printed before the pick. No agent on file → no note, and nothing is said about it. **A guest the Brain
 does not hold, named with nothing about them:** the working title is "A conversation with [first name]", the
 invite says only that the member would love to have them on, and one line says how to sharpen it — *"Tell me in
 a line what [first name] does that other agents should hear, and I'll sharpen the title."* — never a guessed
@@ -152,14 +162,14 @@ what the call line may name; the header's `Join-gated package allowed:` — the 
 `identity/voice.md` (the title, the edification lines, and the invite in their voice) · `identity/compliance.md` —
 the first line, `Status:` (a title is public; Compliance, below, applies from here — it never stops the work).
 The title carries who they are, what they built, and the mechanism: **"How [first name] [transformation] and
-used [the method]"** — e.g., "How Priya closed 6 deals in 90 days as a brand-new agent using YouTube". **A guest
+used [the method]"** — e.g., "How [first name] closed her first deal in her first year using [the method]". **A guest
 who has not joined the member** never gets "and used [the method]" — the method was not theirs to use: **"How
 [first name] [does the thing] — [the constraint]"**.
 Rules: the result is the guest's own stated milestone or deal count, or none (say "closed her first deal" rather
 than inventing a figure) — never income, commission, GCI or "six-figure", even when the guest says it; the
 mechanism names the method, never the brokerage's compensation; the title speaks to the avatar's pain or desire
-(`08-youtube/97`); three options, one recommended. Thumbnail text differs from the title (`97`) — hand the
-packaging to `yt-thumbnail` after the recording.
+(`08-youtube/97`); three options, one recommended. Thumbnail text differs from the title (`97`) — the thumbnail
+directions are PART 3 of the package, written at the booking (Step 6b).
 
 ## Step 4 — The question list, by guest type (the structure — `08-youtube/95`)
 Mike does not script questions; he knows the outcome and guides in real time. Give the member the outcome
@@ -282,8 +292,21 @@ nobody). The reply opens with the win: *"✓ [First name] said yes — your inte
    a card that still reads "A conversation with an agent — guest to be named" → the earliest such card at `Idea`
    is this guest's) and write its **Guest** and its **Recording Date** — a booked guest's date wins over the
    plan's, so the interview sits in the first open week after the guest was named; add the booking to the
-   Interview Prep document's WHEN THEY SAY YES band. Push via `attraction-brain-sync` (write → push → verify). No
+   package's PART 1 (its WHEN THEY SAY YES band). Push via `attraction-brain-sync` (write → push → verify). No
    board → the pipeline row is the record; nothing is lost.
+6. **Complete the package — parts 2 and 3, now, in the same reply** (Mike, 2026-12-01: the optimization and the
+   thumbnail are in the package, never a separate step): into the same `Video — [title]`, **PART 2 THE OPTIMIZATION**
+   by `yt-seo`'s method (the title as YOUR TITLE and two spares; the description — line 1 the call in the law's shape
+   ending `Book a call: [the calendar link]`, line 2 the free guide with its funnel URL, the body, the chapter names
+   headed "CHAPTERS — add after your edit", the disclosure block; the tags; the pinned comment thanking [guest] by
+   name; the playlist and end screen) and **PART 3 THE THUMBNAIL** by `yt-thumbnail`'s method (three directions — two
+   faces, the guest's photo uploaded only with the consent recorded in 5; the words the guest's transformation in
+   their own stated words, never a number; the backdrop to paste — and the one to make first). On the card: 🔍
+   OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT (the six steps with this video's values), under 🎙 GUEST. One line in
+   the reply: *"Your video's package is complete — the questions and the invite, your title and description, your
+   three thumbnails — under Content → Long-Form → [video]."* The two phrases, once: *"A change? Say 'edit my script:
+   [what to change]' — for an interview that is the questions or the invite."* Never a Yes asked for this; nothing
+   else is written.
 
 ## Step 7 — Write the pipeline + log, then push
 Append to `~/attraction-brain/memory/interview-pipeline.md` (this plugin owns it; create it from the shape
@@ -300,29 +323,33 @@ Then one `memory/content-log.md` row in the locked shape (Platform `YouTube` · 
 `Proof`** — the OS pillar interviews carry, never the bucket name · Topic / hook `[Interview] working title` ·
 Avatar = the type it lands with · CTA `resource: [the guide's name] · call` · Status `Idea` now; an interview has no
 script, so there is no `Scripted` step — `yt-make-video` moves this same row to Recorded and Published — never a
-second row). Save the prep
-as **`Interview Prep — [guest] — YYYY-MM-DD`** in the video's folder under `03 · Content/Long-Form/` (the
-Interview Prep skeleton in `${CLAUDE_PLUGIN_ROOT}/shared/doc-format.md`, rendered through `shared/render_doc.py`).
-When they have the board, the guest, the transformation, the question map and the three distribution sentences go
-into the card's 🎙 GUEST section (`yt-make-video` writes the card; replaced in place, never stacked). Push via
-`attraction-brain-sync` (write → push → verify). If the push fails, say it is not saved, keep the content visible,
-retry once, stop.
+second row). Save the prep as **PART 1 THE GUEST of the video's one document, `Video — [title]`**, in the video's
+folder under `03 · Content/Long-Form/` (the layout in `${CLAUDE_PLUGIN_ROOT}/skills/yt-script/references/script-format.md`
+— the interview's PART 1 holds, in order: the guest and the transformation the title promises · the outcome sentence ·
+the edification lines · the question list, the whole interview in order · the member's own opening lines and the two
+CTA lines · the invite · the consent line · the three distribution sentences · a WHEN THEY SAY YES band for the
+booking; the look from `${CLAUDE_PLUGIN_ROOT}/shared/doc-format.md`, rendered through `shared/render_doc.py`; an
+older folder's `Interview Prep` document is folded in, never deleted). Parts 2 and 3 are written at the booking (Step
+6b, item 6). When they have the board, PART 1 goes into the card's 🎙 GUEST section (replaced in place, never
+stacked; the card found by System ID → exact title → near match — a card still titled "A conversation with an agent —
+guest to be named" is this guest's). Push via `attraction-brain-sync` (write → push → verify). If the push fails, say
+it is not saved, keep the content visible, retry once, stop.
 
 ## Step 8 — What the member reads, and the hand-offs (each said when it becomes true — never listed together)
 - **The prep's reply — short** (house rule #24): it opens with the win, *"✓ You chose your guest — [first
   name]."* (a first interview: *"✓ You chose your first guest — [first name]."*); shows the three titles and the
-  invite as a copy block — the question list and the opening lines are in the Interview Prep document, never
-  repeated in the chat (no script is written, for this or any interview); and ends on the one next step: *"Send the invite. When [first name] says yes, say 'book my agent
-  interview' and I'll give you two times, a prep note to send them, and the recording step."* (Step 6b.) Nothing
-  follows it except the compliance line when one is due.
+  invite as a copy block — the question list and the opening lines are in the video's package, never repeated in
+  the chat (no script is written, for this or any interview); and ends on the one next step: *"Send the invite.
+  When [first name] says yes, say 'book my agent interview' and I'll give you two times, a prep note to send them,
+  the recording step — and finish your video's package: your title and description and your three thumbnails."*
+  (Step 6b.) Nothing follows it except the compliance line when one is due.
 - **Recording and edit — said at the booking, never hedged** (the owner, 2026-11-14 evening and 2026-11-21): the
   lines of Step 6b, item 3, word for word. The edit cleans both tracks, follows whoever is talking, adds the name
-  strips, sends back the section map and flags the guest's best 30–45 seconds; it cuts a clip only when asked —
-  *"After the edit, say 'cut reels from this' and your AI Editing Studio cuts this moment."*
-- **Packaging — when the video is made, in its own chat:** `yt-thumbnail` for the thumbnail sheet (the member makes
-  the thumbnail in Higgsfield), `yt-seo` for the description — the booking line on line 1 in the law's shape, the
-  guide's funnel URL on line 2, the compliance and contact line on line 3, thanks to the guest by name in the
-  pinned comment.
+  strips and sends back the section map. Nothing about clips is said here.
+- **The package is complete at the booking** (Step 6b, item 6) — the title and description (the calendar link on
+  line 1 in the law's shape, the free guide on line 2, thanks to the guest by name in the pinned comment) and the
+  thumbnail brief (three directions) (the member makes the thumbnail in Higgsfield), in the one document and on the card.
+  Never a separate step the member asks for.
 - **After publish, on the member's Yes:** `yt-repurpose` writes the pack — the three clip scripts the member
   films and three conversation starters (an email only when the member has a list); the scripts reach the week's
   Reels through the clip queue (never a phrase that scripts more Reels on top). For a guest who joined the member, the join-and-win rows go to `attraction-capture` for
@@ -351,4 +378,6 @@ promises the member's or the guest's time per partner.
   sends.
 - One reply, short: the win line, what was built in a few lines, the one next step — the document holds the rest.
 - The output is the question list and the invite — never a script, never a reference video, never a link to
-  another channel's interview (Mike, 2026-11-23).
+  another channel's interview (Mike, 2026-11-23) — and, at the booking, the rest of the one package (the title and
+  description, the three thumbnails) in the same `Video — [title]`; never a notes or footage section, never a clip
+  line (Mike, 2026-12-01).

@@ -12,8 +12,8 @@ Updated: [YYYY-MM-DD] · Active rows: [n]/50 · Primary type: [from avatars.md]
 |---|---|---|---|---|---|---|---|---|---|
 | | | | | | | | Identified | | |
 
-<!-- Example row (illustrative — demo): | Priya N. | experienced, low production | independent | north suburbs · IG + open houses | acquaintance | 2026-11-03 · DM | send the open-house sheet, ask about her Sunday routine | Conversation | 2026-11-06 | Source: sphere · commented on the lead-bill reel |
--->
+<!-- example — never read as real: | [Name] | [one of the six types] | [franchise · independent · cloud · team · unknown] | [area · where they show up] | [acquaintance / friend / stranger] | [YYYY-MM-DD · channel] | [the next move, one line] | [stage] | [YYYY-MM-DD] | Source: [sphere] · [how the row got here] |
+     A row inside this comment, or in brackets, is a shape, not a person: no skill names, counts, contacts, quotes or plans around it. -->
 
 ## Bench (not yet in the 50 — name · type · where · why not yet)
 

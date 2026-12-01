@@ -77,17 +77,23 @@ outranks complex and clever. Then the mechanics:
   (`/92` — the publish date proves the history).
 
 ## Description (doctrine §10 is the source of truth)
-- **Line 1 = the call** — the booking link with the kit's call line, verbatim, in the call-to-action law's shape
-  (the person · their help · free · to run this; the join register when `identity/offer.md`'s `Join-gated package
-  allowed:` is `yes` or `unknown`, the open register only on `no` — house rules #15) — above the fold, before
-  anything. Never "join [brokerage]", never a word about compensation.
+- **Line 1 = the call** — **the calendar link** (`identity/operations.md → Booking:` — the Calendly page the member
+  set up in Week 2) with the kit's call line, verbatim, in the call-to-action law's shape (the person · their help ·
+  free · to run this; the join register when `identity/offer.md`'s `Join-gated package allowed:` is `yes` or
+  `unknown`, the open register only on `no` — house rules #15), written **"Book a call: [the calendar link]"** —
+  above the fold, before anything. Never "join [brokerage]", never a word about compensation, **never "message me on
+  Instagram", "DM me" or "text me" as the call (Mike, 2026-12-01)** — a `Booking:` value that is not a link is empty,
+  and line 1 then carries the held place — `Book a call: [your calendar link]` — never a channel, never left out; the
+  chat says the one line, once: *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."*
 - **Line 2 = the guide** — the Week 2 guide's funnel URL (`memory/magnets.md → ## Current magnet`; the spoken line
   in the video may say "comment GUIDE"); only if the member skipped that session, the Starter Resource "Questions to
   Ask Before You Choose a Sponsor" that `yt-leads` builds once in Week 5 as the fallback; never the call twice.
-- **Line 3 = the compliance and contact line** — the brokerage name and license display as `compliance.md`
-  requires, then the contact line `operations.md` lists (the handles, a phone or an email — only what is on file).
-  One order in every file: line 1 the call with the booking link, line 2 the guide, line 3 the compliance and
-  contact line; the full disclosure block stays the LAST block of the description.
+- **Then the body — there is no line 3** (Mike, 2026-12-01): the description carries the disclosure block only —
+  never a contact line, a phone, an email, a social handle or "find me on …". The brokerage name and license display
+  as `compliance.md` requires live in the disclosure block, the LAST block of the description. One order in every
+  file: line 1 the call with the calendar link, line 2 the guide, the body, the chapters, the disclosure block last. **The description is part of
+  every video's package** (Mike, 2026-12-01 — the script in both forms, this optimization, the thumbnail brief in
+  ONE document); there is no default description set in Studio any more — every video pastes its own.
 - Then a **150–250 word** summary in the member's voice, written for the viewer: who it's for, what they'll get,
   the niche phrase 2–3×, secondary phrases once each, natural language. **No compensation words — no splits, caps,
   fees, rev-share tiers, stock or income. No brokerage as the pitch** — the brokerage name appears where
@@ -108,10 +114,11 @@ long-tail version · one to three secondaries (the niche phrase, the model phras
 each. Never single generic words, never a competitor's name as a tag, never misleading.
 
 ## Thumbnails (doctrine §9 is the source of truth)
-This plugin writes **thumbnail text** (3–5 words, different from the title) and the **thumbnail sheet** (via
-`yt-thumbnail` — one shape; house rules #18): for each of the three directions the image prompt to paste, which of
-the member's own photos to upload, and the words to add. The cohort's members make their thumbnails in
-**Higgsfield** (the owner, 2026-11-14) — the sheet goes there and nowhere else. The look: the member's face with a
+This plugin writes **thumbnail text** (3–5 words, different from the title) and the **thumbnail brief** — the third
+part of every video's package (Mike, 2026-12-01; `yt-thumbnail` — one shape; house rules #18): three directions for
+Higgsfield — the words on it, the expression, the backdrop — and the one to make first; for each, the image prompt to
+paste, which of the member's own photos to upload, and the words to add. The cohort's members make their thumbnails in
+**Higgsfield** (the owner, 2026-11-14) — the brief goes there and nowhere else. The look: the member's face with a
 real expression, branded
 contrasting colours, simple, visuals that support the title without repeating it. Three per video; let YouTube
 test. Interview thumbnails: both faces, the transformation in 3–5 words. Model thumbnails: the model's name is
@@ -140,8 +147,8 @@ from `yt-repurpose`: #Shorts + 2–4 niche + 1–2 timely.
   comment; `yt-leads` triages them.
 - **AI search:** Mike's point in `/91` — agents now ask AI assistants "best sponsor at [brokerage]" and
   "[brokerage] explained," and videos get cited. Accurate captions, clear on-screen text (held 1–3 s), a
-  consistent entity line (the same name + niche + organization phrasing across the channel about section, the
-  description template, and the member's profiles — the kit's chapter 6 YouTube bio, `identity/profiles.md →
+  consistent entity line (the same name + niche + organization phrasing across the channel description's first
+  sentence, every video's description, and the member's profiles — the kit's chapter 6 YouTube bio, `identity/profiles.md →
   ## YouTube`, never a new line), and consistent topical focus are
   what get a channel into those answers.
 - **The yearly remake:** model and "explained" videos get remade or re-titled every year (`/96`) — the compounding

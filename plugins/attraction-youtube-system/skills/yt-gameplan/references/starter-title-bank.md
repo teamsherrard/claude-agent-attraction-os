@@ -66,7 +66,9 @@ also has **no interview titles**; the eight interview angles below are built fro
 interview), `/93` (the hidden strategy), `06-content-framework/40` (no story too small), and `13-team-building-
 duplication/64` — they are **angles, not guests**: the guest is **anyone successful in the member's upline, downline
 or brokerage** (Mike, 2026-11-23) and comes from `interview-pipeline.md` — a person the member named, or a person the
-Brain holds in their upline, downline or brokerage (never a name the plan itself took from the Top 50); an interview
+Brain holds in their upline, downline or brokerage in a row the member entered (never a name the plan itself took from
+the Top 50; never a template's example row, "e.g." line or placeholder — Mike, 2026-12-01; a named guest always carries
+the clause saying where from, e.g. "from your organization list"); an interview
 has **no script — a question list only**; no guest named → no angle is printed and nobody is invented: the slot
 reads "A conversation with an agent — guest to be named" (`yt-gameplan` Phase 4). Lead-generation and CMA titles (M1-07, M1-09,
 M2-06) are realtor-skill teaching — they stay only where that skill sits inside the member's known-for

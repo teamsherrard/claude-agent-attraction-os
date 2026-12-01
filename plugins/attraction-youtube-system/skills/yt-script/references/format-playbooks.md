@@ -2,8 +2,10 @@
 
 Each playbook fixes the steps, the length (8 to 12 minutes, every format — Mike, 2026-11-23), the hook formulas that
 fit (doctrine §9, numbered 1–7), what to pull from the Brain, and the lines that never appear. Every format ships in
-`yt-script`'s two forms — the bullet breakdown with the scripted hook, then the full script. The page layout is `script-format.md`; the structure every
-format sits inside is doctrine §8 (hook → the guide ask → value → the call ask → payoff → next video). The vault
+`yt-script`'s two forms — the bullet breakdown with the scripted hook, then the full script — as PART 1 of the one
+video package (`Video — [title]`: the script · the optimization · the thumbnail; Mike, 2026-12-01). The page layout is
+`script-format.md`; the structure every format sits inside is doctrine §8 (hook → the guide ask → value → the call
+ask → payoff → next video). No format carries a footage list, a props list or a notes section. The vault
 does not name these four formats — the cohort plan does; their content is grounded in `08-youtube/92, 93 (draft),
 94, 96` (doctrine §12, §17).
 
@@ -127,7 +129,8 @@ search, they find you" (`/93`, draft). The Future bucket when it points at lever
 ## 5. Interview — no script (bucket: Interview · Proof — Mike, 2026-11-23)
 *An interview needs a question list, nothing scripted. `yt-interview` owns it all: the guest (anyone successful in
 the member's upline, downline or brokerage), the question list by guest type, the outcome sentence, the edification
-lines, the two CTA lines (the kit's), the invite and the consent line — in its Interview Prep document. The member
+lines, the two CTA lines (the kit's), the invite and the consent line — as PART 1 THE GUEST of the video's one
+package, `Video — [title]` (its parts 2 and 3 follow at the booking). The member
 records the intro LAST, unscripted, from the two or three moments they just heard, and closes with the thank-you and
 the casual call line. This file writes nothing for an interview; `yt-script` hands over and stops.*
 

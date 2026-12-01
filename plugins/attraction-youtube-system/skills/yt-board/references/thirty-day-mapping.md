@@ -7,9 +7,9 @@ undated card.** The 90-day backlog lives in the Game Plan doc and the Brain's ca
 anchors (cadence, cycle position) and the content log. Read by `yt-board` (Step 3), the Monday Kickoff
 (`yt-briefing`, the top-up), and `yt-make-video` (the top-up at publish).
 
-**A card is the member's own video and nothing else (Mike, 2026-11-23):** no reference video, no "watch first" link,
-no competitor video or summary, no trailer card — the member watches nobody before planning theirs. One video a week,
-drafted in full onto its card when its Monday comes (§3a).
+**A card is the member's own video and nothing else (Mike, 2026-11-23 and 2026-12-01):** no reference video, no
+"watch first" link, no competitor video or summary, no trailer card, no notes or footage section — the member watches
+nobody before planning theirs. One video a week, made complete onto its card when its Monday comes (§3a).
 
 ## 1. The source, in order
 1. **The Game Plan's dated calendar in the Brain** — `memory/content-calendar.md → ## Long-form (YouTube)`
@@ -104,43 +104,42 @@ before writing to it.
 | **Context** | `• Pillar: Authority` (the three Niche options; the why-I-joined-my-brokerage video — `Niche: Situation` — adds `· Story angle`) / `• Pillar: Proof` (Interview) / `• Pillar: Perspective` (Model) first — the spec's rule; then, **only for a video the member gave their own WORDING for (an `identity/channel.md → ## In your words` entry that is a line of theirs for this video), `• Your words: "[their sentence]"`** — a topic pick, a filming day, a name alone or a `skipped` entry is never quoted on a card; then `• Invite: [guest] — not yet confirmed` for a guest not yet booked; then `• What: …` (the title's promise in a few words) and `• Outcome: …` (what the viewer can do after it), written from the title and the "for" and "pain" of its line in the plan's TITLE NOTES — that note holds no What or Outcome of its own, and its codes are never copied onto a card; ≤12 words a bullet |
 | **Recording Date** | the calendar row's own Recording date (the plan's first-date rule: never the day the plan was built — the first video is at least three days out); a `Booked` interview → its Recording date |
 | **Publishing Date** | the calendar row's own Publish date — two days after recording by the plan's rule; never earlier than recording |
-| **Resource Assets** | the two CTAs, copied from the Week 3 Kit's chapter 7 CALLS TO ACTION table as `channel.md → ## The CTA line` holds them: the guide ask (*"… Comment GUIDE and I'll send it."* · the guide's title · its funnel URL — description line 2 and the pinned comment) · the call line in the CTA law's shape for the register (join: *"If you want my help running this — the lessons, the templates, the community — partner with me and it's free. Grab [the call]."*; open: *"I'll walk you through it, free, no strings."* · the booking link — description line 1) · the two words from `publishing.md → Keyword:`; always copied from `channel.md → ## The CTA line` (with no kit, setup built the two lines there, labeled "(from your Brain — your kit's wording replaces it)"); `identity/content-pillars.md`'s two CTAs line only when that block is empty. Never the brokerage as the reason; nothing that promises the member's time per partner |
+| **Resource Assets** | the two CTAs, copied from the Week 3 Kit's chapter 7 CALLS TO ACTION table as `channel.md → ## The CTA line` holds them: the guide ask (*"… Comment GUIDE and I'll send it."* · the guide's title · its funnel URL — description line 2 and the pinned comment) · the call line in the CTA law's shape for the register (join: *"If you want my help running this — the lessons, the templates, the community — partner with me and it's free. Book a call: [the calendar link]"*; open: *"I'll walk you through it, free, no strings. Book a call: [the calendar link]"* — the calendar link from `identity/operations.md → Booking:`, description line 1; never "message me") · the two words from `publishing.md → Keyword:`; always copied from `channel.md → ## The CTA line` (with no kit, setup built the two lines there, labeled "(from your Brain — your kit's wording replaces it)"); `identity/content-pillars.md`'s two CTAs line only when that block is empty. Never the brokerage as the reason; nothing that promises the member's time per partner |
 | **System ID** | the calendar row's own (`yt-YYYY-MM-w[n][a/b]` — the plan's week and slot, `yt-2026-11-w2a`); a fresh one only when the row has none, written back to the row; never changed after; never in the title |
-| **Script · SEO** | empty at seed — the Monday Kickoff and `yt-make-video` fill them (real links to the member's own documents only) |
+| **Script · SEO / Post Package** | empty at seed — both take the link to the video's ONE document, `Video — [title]`, when the video is made (a real link to the member's own document only) |
 No `Reference Video`, no `References` — the columns are gone from the spec (Mike, 2026-11-23); a board that still has
 them hides them (§3b).
-Card icon 🎬. **The card page at seed holds 🎯 THE HOOK and 📋 ASSETS & NOTES only** (the spec's locked long-form
-layout — 🎯 THE HOOK · 🎬 SCRIPT · 🖼 THUMBNAIL BRIEF · 🔍 SEO PACKAGE · 🧲 THE RESOURCE · 🎙 GUEST · 📋 ASSETS &
-NOTES · ✅ PUBLISH IT · 📊 AFTER IT'S OUT; the same order on every card, a section replaced in place,
-never stacked): 🎯 one working opening line from the plan's title promise, labeled *"working line — the scripted hook
-and the breakdown are written when this video is drafted"* (never a promise of the Monday Kickoff: a card is seeded
-before the member has said Yes to any workflow); 📋 the brief, in plain words — which of your four pillars it belongs
-to, by the pillar's own name (an interview or a model video says so) · who it is for · the problem it answers · why it
-is on your plan, as a sentence (`yt-board` Step 3 holds the sentences — never the note's code, never "lane", "niche",
-"bucket" or "pillar", never another channel's video) · the filming date · your two calls to action · the compliance
-line to say. The Monday Kickoff drafts the video in full (§3a); the Monthly Channel Review and the on-demand video
-reads write 📊 AFTER IT'S OUT; `yt-make-video` completes the card before filming.
+Card icon 🎬. **The card page at seed is EMPTY** (Mike, 2026-12-01: nothing on the member's page but the video's
+package — "it just gets in their way"): the Context cell is the brief (`• Pillar:` · `• What:` · `• Outcome:`; never
+the note's code, never "lane", "niche", "bucket" or "pillar", never another channel's video); the two calls to action
+sit in Resource Assets; no working opening line, no notes section, no footage list, no compliance line on the page.
+The spec's locked long-form layout — 🎬 SCRIPT (an interview: 🎙 GUEST) · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH
+IT, then 📊 AFTER IT'S OUT after publish; the same order on every card, a section replaced in place, never stacked —
+arrives whole when the video is made (§3a).
 
-### 3a. The card body when the Kickoff has drafted it — ONE video a week, in full (Mike, 2026-11-23)
+### 3a. The card body when the video is made — ONE video a week, complete (Mike, 2026-11-23 and 2026-12-01)
 When a card's Monday comes, the Monday Kickoff (`yt-briefing`) — or `yt-make-video`, for a video the member starts
-early — writes the whole package onto the card, in the locked sections. **The shape, every time:**
+early, or the setup sitting for the first video — writes the whole package onto the card, in the locked sections,
+the same three parts as the video's one document. **The shape, every time:**
 - **The title** — the card's Topic, confirmed as the video's final title (renamed in place when the draft sharpened
   it; the System ID keeps the card findable).
-- **🎯 THE HOOK** — the scripted hook, word for word, the one the member reads to camera; under it the
-  bullet-point breakdown of the video — its sections in order, one line each, the guide ask inside minute one and
-  the call ask about a third of the way in marked where they fall.
-- **🎬 SCRIPT** — the full teleprompter script, eight to twelve minutes, word for word (the hook → the guide ask
-  inside minute one → the sections → the call ask → the payoff → the next video), ready to paste into the
-  teleprompter and read.
-- **An interview card has NO 🎬 SCRIPT section** — its package is 🎙 GUEST: the guest, the transformation the
-  title promises, the question list (the whole interview, in order), their three distribution sentences. An
-  interview is never scripted.
-- **✅ PUBLISH IT — SIX STEPS IN YOUTUBE STUDIO** — laid down with its click paths as the spec writes them; the
-  video's own values arrive when `yt-make-video` writes the SEO package.
-- Status → `Scripted`. Nothing else: 🖼 THUMBNAIL BRIEF · 🔍 SEO PACKAGE · 🧲 THE RESOURCE are `yt-make-video`'s;
-  📊 AFTER IT'S OUT the review's.
+- **🎬 SCRIPT** — both forms: the scripted hook, word for word, the one the member reads to camera, with the
+  bullet-point breakdown under it (its sections in order, one line each, the guide ask inside minute one and the
+  call ask about a third of the way in marked where they fall, the payoff, the next video); then the full
+  teleprompter script, eight to twelve minutes, word for word, ready to paste into the teleprompter and read.
+- **An interview card has 🎙 GUEST in that place** — the guest, the transformation the title promises, the
+  question list (the whole interview, in order), the member's own opening lines and the two CTA lines, the invite,
+  their three distribution sentences. An interview is never scripted.
+- **🔍 OPTIMIZATION** — the title and two spares; the description (line 1 the call with the calendar link, line 2
+  the free guide with its link, then the body, the chapters, the disclosure block); the tags; the pinned comment;
+  the playlist and end screen.
+- **🖼 THUMBNAIL** — three directions for Higgsfield (the words, the expression, the backdrop) and the one to make
+  first.
+- **✅ PUBLISH IT — SIX STEPS IN YOUTUBE STUDIO** — laid down with its click paths as the spec writes them, with
+  this video's own values.
+- Status → `Scripted`. Nothing else on the page: 📊 AFTER IT'S OUT is the review's, after publish.
 Never a summary in place of the script, never a batch of several videos' summaries on one Monday, never a reference
-video, never a competitor's video or title on the card.
+video, never a competitor's video or title on the card, never an "extra footage" or notes section.
 
 ### 3b. An older board (made between 2026-11-15 and 2026-11-23)
 It carries a `Reference Video` and a `References` column and its cards may carry a `📚 REFERENCE VIDEO — WATCH THIS
@@ -192,7 +191,7 @@ card is left exactly as the member has it.
 
 ## 6. Plain words (what the member hears)
 "your next 30 days", "your content board", "the tabs at the top of your board", "the YouTube tab", "its card",
-"your filming day", "your Game Plan", "your four pillars" / "a topic video", "your blueprint", "this week's video, scripted in full" —
+"your filming day", "your Game Plan", "your four pillars" / "a topic video", "your blueprint", "this week's video, complete" —
 never "window", "System ID", "properties", "views",
 "database", "the spec"; never "lane", "niche", "bucket", "pillar" or "cadence" (say "your pace"), never "the hook"
 (say "how it opens"); never "your guests", "your interview guests" or "your agents" as a fact; never "reference

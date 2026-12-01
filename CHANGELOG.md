@@ -2,6 +2,23 @@
 
 All notable changes to the Agent Attraction OS marketplace. Versions are per plugin; the repo `VERSION` is the marketplace release.
 
+## [0.49.0] — 2026-12-01
+
+**Mike's second YouTube review, applied — and the two root causes fixed in the Brain (YouTube 0.13.0 · Brain 0.9.28 · Lead Magnet 0.12.20 · Support 0.2.27).** "Let's make sure we get it right this time."
+
+Root causes, both upstream of YouTube: the Brain template's booking line carried the fallback sentence "until then the best channel: DM me on Instagram / text me", so any Brain without a calendar link handed that to every piece; and the template's example rows ("Priya N." in the Top-50, "e.g., Priya…" in proof) were read as a real person. Now: the template's booking line is `[your calendar link — none yet]`; a reader that finds it asks for the link ONCE (a fact the Brain cannot hold) and writes it to the Brain; every example row is `[Name]` inside an "example — never read as real" comment, and the contract says so.
+
+Mike's seven, in the YouTube plugin:
+1. **The calendar link is the call in every pasteable piece** — "Book a call: [the calendar link]"; never "message me on Instagram". One line asks for it when the Brain has none; a held place marks every piece until it is pasted.
+2. **The channel description** opens with who the agent is (credibility, from the Brain), then who they help, then what the channel gives, then the guide and the call as help — value-first, not a pitch, ≤1,000 characters; a locked skeleton and one example.
+3. **Links, exactly three:** Book a call → the calendar · Free guide → the lead magnet · Instagram.
+4. **The default video description is dropped** — two pieces to paste, not three.
+5. **A person is named only from the member's own Brain rows**, with where they came from ("from your organization list"); never a template example; never a Top-50 prospect as a guest.
+6. **One complete package per video — one document, "Video — [title]":** PART 1 the script in both forms (the breakdown with the opening word for word; the full 8–12-minute teleprompter script), PART 2 the optimization (the title and two spares; the description with the calendar link on line 1 and the free guide on line 2, chapters, the disclosure block; tags, pinned comment, playlist, end screen), PART 3 the thumbnail brief for Higgsfield (three directions, the one to make first). No "extra footage to film", no "your first Short", no notes section. "edit my script: [what to change]" makes one change and re-saves; "bullets only" prints the breakdown.
+7. **The optimization and the thumbnail are in the package** — the sitting hands over the complete package for the first video; the Monday Kickoff delivers the same complete package each week; "make my attraction video: [title]" produces it for a named video in one chat. The old split ("say 'make my attraction video' for the thumbnail and title") is gone.
+
+Also: the Lead Magnet's guide close, the intake's "Reach" answer and the Week 3 kit's call line take the calendar link first (the Instagram line survives only as the labelled "no calendar link yet" branch); the board card is 🎬 SCRIPT · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT; the Game Plan and the close say when the package arrives and name the filming day in words; the first Monday's note and the month's review behave on a fresh channel. A reply-by-reply walkthrough on a fictional member found 15 seams; all fixed before release. Support: FAQ Q88–Q90 and the YouTube answers rewritten; a "What changed lately" row.
+
 ## [0.48.0] — 2026-12-01
 
 **The front doors are named for what members say, and every sitting opens with a line, not a spinner (Brain 0.9.27 · Lead Magnet 0.12.19 · Short-Form 0.10.3 · YouTube 0.12.1 · Conversion & Sales 0.2.12 · Support 0.2.26).** The owner typed "Launch Agent Attraction YouTube Plugin" and got *"yt-setup explicitly triggers on… Loading it."* and a 55-second "Listing what the setup still needs" before a word of welcome — "a horrible way of starting the plugin." Two causes, both fixed:

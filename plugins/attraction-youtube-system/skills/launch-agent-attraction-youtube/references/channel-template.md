@@ -29,8 +29,13 @@ wrote them (`exports/week3-kit-*.txt`, the "Spoken, in the video" row) — the r
 the call line is in the CTA law's shape for the member's register (`offer.md` header `Join-gated package
 allowed:` — `yes` or `unknown` → join: *"If you want my help running this — the lessons, the templates, the
 community — partner with me and it's free. Grab [the call]."*; `no` → open: *"I'll walk you through it, free, no
-strings."*). Never a line of the plugin's own; never the brokerage as the reason; nothing that promises the
-member's time per partner.
+strings."*). **The call is always the calendar link (Mike, 2026-12-01) — `operations.md → Booking:`, written "Book a
+call: [the calendar link]" in every copy-and-paste piece; a `Booking:` value that is not a link ("DM me on
+Instagram", "text me" — the Brain template's old placeholder) is EMPTY and is never copied here, spoken or pasted.**
+Never a line of the plugin's own; never the brokerage as the reason; nothing that promises the member's time per
+partner. **There is no Upload-defaults block** (Mike, 2026-12-01: the default video description is dropped — every
+video's description comes with its package); an older file's `## Upload defaults` block is dropped on the next
+rewrite.
 
 ```
 # [Member First Name] — YouTube Channel
@@ -59,15 +64,12 @@ member's time per partner.
 
 ## The CTA line (reused by every script — the kit's chapter 7 table verbatim; the call in the CTA law's shape, never the brokerage)
 - Resource (inside minute 1): "[the kit's spoken guide line — '…Comment GUIDE and I'll send it.']"  →  the guide: [its title — memory/magnets.md → ## Current magnet, built in Week 2; or, only if that session was skipped, the Starter Resource the first video's lead step builds]  ·  link: [the funnel URL — description line 2 and the pinned comment]
-- Call (a third of the way in): "[the kit's spoken call line, in the law's shape for the register]"  →  register: [join / open]  ·  booking link: [link from operations.md — description line 1]
+- Call (a third of the way in): "[the kit's spoken call line, in the law's shape for the register]"  →  register: [join / open]  ·  calendar link: [the URL from operations.md → Booking: — "Book a call: [link]" on description line 1; a value that is not a link is empty, never copied]
 - Pop-ups and end cards: [the kit's video pop-up row and end card row, verbatim]  ·  Keywords: [GUIDE · the offer's word — identity/publishing.md → Keyword:]
 
-## Upload defaults
-- Set: [YYYY-MM-DD / not yet]  ·  Default description: the call line 1 (the law's line + booking link) · the guide line 2 (title + funnel URL) · disclosure block
-- Category: [Education]  ·  Language: [ ]
-
 ## Channel page
-- Channel Page delivered: [YYYY-MM-DD]  ·  Pasted: [all / pending: the pieces not yet in — eight pieces, never a ninth]  ·  Banner: [made in Week 3 — banner-youtube.png in the Brand folder / comes with the brand kit — not made yet / live]  ·  Bio: [the kit's chapter 6 YouTube bio — stood YYYY-MM-DD / refreshed YYYY-MM-DD]
+- Channel Page delivered: [YYYY-MM-DD]  ·  Pasted: [all / pending: the pieces not yet in — six pieces: description · links · keywords · playlists · banner · spoken lines; never a seventh]  ·  Banner: [made in Week 3 — banner-youtube.png in the Brand folder / comes with the brand kit — not made yet / live]  ·  Bio: [the kit's chapter 6 YouTube bio — the description's first sentence — stood YYYY-MM-DD / refreshed YYYY-MM-DD]
+- Links: Book a call — [the calendar link]  ·  Free guide — [the guide's page]  ·  Instagram — [the Instagram link]   *(exactly three, these titles, this order — Mike, 2026-12-01; a link not on file is left out, never a bracket)*
 
 ## Baseline (as of YYYY-MM-DD)
 - Subscribers: [n]  ·  Videos: [n]  ·  Most-viewed: "[title]" (~[n])  ·  Cadence observed: [n/wk]

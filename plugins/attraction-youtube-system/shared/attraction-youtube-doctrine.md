@@ -451,7 +451,7 @@ member's Week 3 Kit (chapter 7's CALLS TO ACTION table) and are used verbatim.
 **The description is a 24/7 sales assistant (`/98`).** The booking link is the **very first line, above the
 fold** — convenience sells; nobody goes hunting for contact details. Then the resource link(s), then keywords for
 search, clean formatting, related videos (§11). In this OS the description block is written by `yt-seo`
-(`shared/seo-knowledge-base.md`), the default description is set once in upload defaults (`launch-agent-attraction-youtube`), and the
+(`shared/seo-knowledge-base.md`) into every video's package — upload defaults [retired 2026-12-01 — the description and the links are the two pieces] — and the
 pinned comment repeats the resource link.
 
 ## 11. The bingeworthy channel (`08-youtube/99`)
@@ -586,7 +586,7 @@ in the video must be real; no stock "culture."
   targets, never as benchmarks.
 - **Thumbnail design rules** beyond `/97` (layout, exact placement) belong to Mike's thumbnail swipe file (a YouTube-vault
   input, not yet in the repo). `yt-thumbnail` consumes it when it arrives — its patterns shape the prompts on the
-  thumbnail sheet the member takes to Higgsfield.
+  thumbnail brief the member takes to Higgsfield.
 - **Equipment, filming, and editing standards** are not in the YouTube vault (Mike points to the Social Agent
   Academy). The AI Editing Studio owns the edit; this doctrine only says what `/92` says: start with what
   you have, upgrade every year.
