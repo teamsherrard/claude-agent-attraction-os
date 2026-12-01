@@ -22,14 +22,10 @@ verifies they match). **Beside every document, its text goes to `~/attraction-br
 │   │   ├── YouTube Deep Dive — [Month YYYY] — YYYY-MM-DD      (yt-analytics; dated; text → exports/youtube-read-YYYY-MM-DD.txt)
 │   │   ├── Monthly Channel Review — [Month YYYY] — YYYY-MM-DD (yt-triggers' scheduled run; dated; text → exports/youtube-review-YYYY-MM-DD.txt)
 │   │   └── YYYY-MM-DD · [Video Title]/                     (created when the video is drafted or made, never before)
-│   │         ├── Kickoff Brief — [title] — YYYY-MM-DD      (the Monday Kickoff — the week's video IN FULL: the breakdown with its scripted hook and the full teleprompter script, or an interview's question list; the thumbnail sheet; the title-and-description start; the Kickoff's NOTE → exports/youtube-kickoff-YYYY-MM-DD.txt)
-│   │         ├── Script                                    (yt-script — both forms: the breakdown and the full script; setup writes the first video's here at its close)
-│   │         ├── SEO Package — [title] — YYYY-MM-DD        (yt-seo)
-│   │         ├── Thumbnail Brief — [title] — YYYY-MM-DD    (yt-thumbnail — the thumbnail sheet for Higgsfield; or the Monday Kickoff, when it drafted the week's video)
+│   │         ├── Video — [title]                            (ONE document per video — Mike, 2026-12-01 — in this order: PART 1 THE SCRIPT, both forms (the breakdown with its scripted hook, the full teleprompter script) · PART 2 THE OPTIMIZATION (the title + two spares, the description, the tags, the pinned comment) · PART 3 THE THUMBNAIL (three directions for Higgsfield, the one to make first); nothing else on the page. Written by yt-script's full mode — at setup's close for the first video, by the Monday Kickoff for each week's video (its NOTE → exports/youtube-kickoff-YYYY-MM-DD.txt), by "make my attraction video: [title]" for a named video; an interview's PART 1 is THE GUEST — the question list + the invite, no script (yt-interview writes it into this same document). "edit my script: [what to change]" re-saves it; the older separate docs — Script · SEO Package · Thumbnail Brief · Kickoff Brief · Interview Prep — are this one document now)
 │   │         ├── Repurposing Pack — [title] — YYYY-MM-DD   (yt-repurpose)
-│   │         ├── Model Breakdown — [title] — YYYY-MM-DD    (yt-model-breakdown — model videos only)
-│   │         ├── Interview Prep — [guest] — YYYY-MM-DD     (yt-interview — interviews only)
-│   │         └── the three thumbnails (1280×720)           (made by the member in Higgsfield from the thumbnail sheet; the member drops them here and says "my thumbnail is done")
+│   │         ├── Model Breakdown — [title] — YYYY-MM-DD    (yt-model-breakdown — model videos only; the member's model notes)
+│   │         └── the three thumbnails (1280×720)           (made by the member in Higgsfield from the package's thumbnail brief; the member drops them here and says "my thumbnail is done")
 │   ├── Graphics/                    ← carousels, designed posts, proof cards (the Design Studio) — never a video's thumbnails
 │   └── Guides/
 │         └── Starter Resource — YYYY-MM-DD   (yt-leads — ONCE, in Week 5, the fallback while no Week 2 guide exists; a loose dated file beside the Lead Magnet plugin's campaign folders (Week 2 onward), never inside one)
@@ -41,13 +37,14 @@ chat-driven and reads state live (the Brain, the content log, the channel, the b
 ## Naming (exact — predictable, sortable)
 - Game Plan: `🎬 [Name]'s YouTube Game Plan — YYYY-MM-DD` (demo: `… — DEMO — YYYY-MM-DD`)
 - Channel page: `Channel Page — [Name] — YYYY-MM-DD` (to the member "your Channel Page" — never a kit; its export keeps the file name `channel-kit-YYYY-MM-DD.txt`)
-- Video folder: `YYYY-MM-DD · [Video Title]` (date = the day the Kickoff Brief or the script was made, whichever came first; Title Case; no emojis or slashes)
+- Video folder: `YYYY-MM-DD · [Video Title]` (date = the day the video's package was first written; Title Case; no emojis or slashes)
 - Deep dive: `YouTube Deep Dive — [Month YYYY] — YYYY-MM-DD`
 - Monthly review (the scheduled run): `Monthly Channel Review — [Month YYYY] — YYYY-MM-DD`
 - Starter resource: `Starter Resource — YYYY-MM-DD` (`yt-leads`; `03 · Content/Guides/`; the fallback — built once, in Week 5, only while no Week 2 guide exists)
-- Docs inside a video folder — FIXED names: `Kickoff Brief — [title] — YYYY-MM-DD` · `Script` · `SEO Package — [title] — YYYY-MM-DD` ·
-  `Thumbnail Brief — [title] — YYYY-MM-DD` · `Repurposing Pack — [title] — YYYY-MM-DD` ·
-  `Interview Prep — [guest] — YYYY-MM-DD` · `Model Breakdown — [title] — YYYY-MM-DD`
+- Docs inside a video folder — FIXED names: `Video — [title]` (the ONE document a video gets — to the member "your package"; an interview's PART 1 is THE GUEST; a re-save replaces it, saving rule 3) ·
+  `Repurposing Pack — [title] — YYYY-MM-DD` · `Model Breakdown — [title] — YYYY-MM-DD`. (Retired 2026-12-01: `Kickoff
+  Brief — …`, `Script`, `SEO Package — …`, `Thumbnail Brief — …`, `Interview Prep — …` — an older folder that holds them
+  is read, never rewritten; the next package is the one document.)
 - Exports (the text beside the document, in `~/attraction-brain/exports/`): `channel-kit-YYYY-MM-DD.txt` · `youtube-game-plan-YYYY-MM-DD.txt` ·
   `youtube-kickoff-YYYY-MM-DD.txt` · `youtube-review-YYYY-MM-DD.txt` · `youtube-read-YYYY-MM-DD.txt`
 Dates are always `YYYY-MM-DD` so folders sort. Same name, same spot, every time.
@@ -68,15 +65,16 @@ Dates are always `YYYY-MM-DD` so folders sort. Same name, same spot, every time.
 - The scheduled workflows' task ids and the email answer → `config.md`'s `## YouTube (Week 5)` block only (an older
   `## YouTube (Week 4)` heading is the same block, renamed on the next write)
 - The two CTAs → the Week 3 Kit's chapter 7 CALLS TO ACTION table (`exports/week3-kit-*.txt`), mirrored into
-  `identity/channel.md → ## The CTA line`; the two keywords → `identity/publishing.md → Keyword:`
+  `identity/channel.md → ## The CTA line`; the two keywords → `identity/publishing.md → Keyword:`; the call's link →
+  `identity/operations.md → Booking:` (the calendar link — the one fact setup may write into the Brain's identity
+  files, in the locked shape, when the member pastes it at the channel step)
 
 ## Saving — resolve, never duplicate
 1. Get the workspace ID from `config.md`; find `03 · Content` → `Long-Form` by label inside it (create `Long-Form`
    only if missing — the Brain's setup normally made it).
 2. Find this video's folder by name; if missing, create it (only when the video is actually being drafted or made —
-   the Monday Kickoff creates it for the Kickoff Brief; `yt-script` reuses it).
-3. Before creating a doc, check the folder for one of that name — a re-run of an undated doc saves `Script — v2`
-   (the connector cannot overwrite) and tells the member; dated docs simply get today's date, newest is current.
+   the Monday Kickoff or `yt-script` creates it for the video's package; every later write reuses it).
+3. Before creating a doc, check the folder for one of that name; dated docs simply get today's date, newest is current.
    **A dated doc changed or re-made on the same day** (a fix after it was saved, a repair, a start-over): save the
    new copy, verify it, then move the older copy of that day to the trash (`shared/connectors.md`, hard truth 1 —
    recoverable; a session that cannot trash names the new one `… — v2`), write the new link wherever the Brain

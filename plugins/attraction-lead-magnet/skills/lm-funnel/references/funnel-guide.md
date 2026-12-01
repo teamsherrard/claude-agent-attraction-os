@@ -201,7 +201,7 @@ urgency and this is where it belongs.
 A *dedicated* proof block outranks proof sprinkled in passing — it's a top trust lever on the page. From
 `proof.md` (real only — never invent; consent on file):
 - **`Proof:` 2–4 short results** — first name or initials, the situation, what happened (*"Two years in, one
-  closing. Six months after we started working together, four under contract — Priya, Houston"*). Proof from
+  closing. Six months after we started working together, four under contract — [first name], [city]"* — a shape, never a real result). Proof from
   agents *like the reader* lands hardest (`04-value-proposition/32`).
 - **Hard numbers** only as `proof.md` states them — agents helped, organization size, years — each dated.
 - **Upline proof, labeled** — "our group has…" — only if `proof.md` holds it; never presented as the member's.
@@ -250,11 +250,14 @@ call's length, where, the slots) and `offer.md` ("what the call is"):
   Saturdays, your pipeline) · how the training and the weekly call work · what onboarding looks like · your
   90-day game plan · your questions about the model, answered on the call — never on a page · what happens
   next if it's a fit. Compensation stays "on the call."
-- **`Booking embed:`** the booking link (`operations.md` → Booking; `profile.md`). The design step embeds it
-  when it embeds (Calendly, GoHighLevel, Cal.com), else a button to it. No link on file yet → `none yet`: the button
-  reads "Email me" (the address in `profile.md`) or "Message me on Instagram" — never "reply", a page has nothing
-  to reply to — and the member hears house rules #2's one line (a free Calendly this week, then 'set up my
-  attraction operations').
+- **`Booking embed:`** the calendar link (`operations.md` → Booking; `profile.md`) — the funnel's main call to action,
+  the Calendly page the member set up in Week 2. The design step embeds it when it embeds (Calendly, GoHighLevel,
+  Cal.com), else a button to it. `Booking:` at `[your calendar link — none yet]` → the session asks for it ONCE, at the
+  start of this step, as the one fact the Brain cannot hold (*"One thing I need from you: your calendar link (the
+  Calendly page you set up) — paste it here and it goes on the page and into every piece"*) and records it in
+  `operations.md → Booking:` and `profile.md → Booking link / primary CTA`. Nothing to paste yet → `none yet`: the area
+  keeps its words and the button is HELD BACK until the link arrives ("my booking link is …") — never "Message me on
+  Instagram", never "Email me", never "reply" as the call to action.
 - **`CTA button:` "Book a call with me"** — the Book's primary CTA, the only button on the page that isn't the
   opt-in's; the member's own primary CTA phrase from the Brain wins when they set one. The KB's CTA phrase
   bank supplies the area's headline or the line above the button.
@@ -308,8 +311,8 @@ call offered under it. Write all three pieces:
 - **The direct link to the guide PDF as a big instant-download button, first.** The email is never needed to
   deliver it. **Instant download ONLY, NEVER email delivery — no "check your inbox" copy, and never ask how to
   deliver it (house rules #4).**
-- **The call, offered** — under the download, one warm, optional line + the booking link from `profile.md` /
-  `operations.md`: *"Want to talk through where you're at? Book a call — no pitch, I'll just answer your
+- **The call, offered** — under the download, one warm, optional line + the calendar link from `profile.md` /
+  `operations.md` (no link on file yet → the download alone; the call line lands the day the link is pasted): *"Want to talk through where you're at? Book a call — no pitch, I'll just answer your
   questions. If not, that's okay."* (Mike's register, `15-advanced-scaling/73`.) The design step repeats §10's
   "What we'll cover" list under it. The download never depends on it.
 - One soft "here's where to find me" line (their social handles / website from the Brain).

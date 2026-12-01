@@ -88,8 +88,12 @@ Brain** (house rules #2). Then:
 - `identity/voice.md` + `identity/voice-samples.md` — write the whole page in their real voice.
 - `identity/operations.md` — the booking link, the call's length and where (Book a Call), the follow-up
   cadence (the pop-up's honest contact line), the weekly call and onboarding steps (the Organization; How it
-  works step three), the email signature (the footer's contact lines). **Still "set in Week 2", or no booking
-  link → house rules #2's one line ("set up my attraction operations") and the no-link fallbacks below; never stop. The intake block's `Reach:` answer wins over `profile.md`.**
+  works step three), the email signature (the footer's contact lines). **The calendar link is the
+  funnel's main call to action ("Book a call → [calendar link]"). `Booking:` at `[your calendar link — none yet]` → ask for it
+  ONCE, at the start of the Book-a-call step, as the one fact the Brain cannot hold: *"One thing I need from you: your calendar
+  link (the Calendly page you set up) — paste it here and it goes on the page and into every piece."* Record it in
+  `operations.md → Booking:` and `profile.md → Booking link / primary CTA` in their locked shape. Nothing to paste yet → the
+  no-link rule in §10; never stop, and never "Message me on Instagram" or an email line as the call to action.**
 - `memory/objections.md` — the questions agents actually ask (the three questions the call answers; the FAQ).
 - `memory/content-log.md` (read only) — a logged why-join-me video or a video sales letter with its URL, if
   one exists, pre-fills the Video line.
@@ -175,8 +179,8 @@ bracket token. The floors are words of copy (labels, the footer and the appendix
     Day 1, from the Partner Offer's Day 1 sequence) · `What we'll cover:` five or six bullets (your business
     and your week · the training and the weekly call · onboarding · your 90-day game plan · your questions
     about the model, answered on the call, never on a page · what happens next if it's a fit) · `Booking
-    embed:` the booking link — or, when none is on file yet, exactly `none yet`, so the design step shows the
-    intake block's `Reach:` answer as the button ("Email me at …" or "Message me on Instagram"), the same one the guide's close carries, instead — never "reply", a page has nothing to reply to; the build notes say the button becomes the Calendly embed the day the link arrives · `CTA button: "Book a call with me"` (no link yet → "Email me and I'll send you times") (the member's own primary CTA phrase from
+    embed:` the calendar link (asked for once, above, when the Brain had none) — or, when the member has nothing to paste yet, exactly `none yet`: the design step builds the
+    area with its words and HOLDS the button back — no fallback button, never "Message me on Instagram", never "Email me", never "reply" (a page has nothing to reply to); the build notes say the button becomes the Calendly embed the day the link is pasted ("my booking link is …") · `CTA button: "Book a call with me"` → the calendar link (the member's own primary CTA phrase from
     the Brain wins when they set one; the KB's phrase bank supplies the headline or the line above the
     button). No pressure, no countdown, no "spots."
 11. **THE OPT-IN** (60+) — `Headline:` the magnet named + its promise · `Bullets:` the top 3 you'll get ·
@@ -190,8 +194,8 @@ bracket token. The floors are words of copy (labels, the footer and the appendix
       · `Submit button: "Get the Free Guide"`. Micro-copy rules: the copywriting KB.
     - **THE THANK-YOU PAGE** — `Confirmation:` warm, in the member's voice · `Download button:` the direct link
       to the guide PDF, an instant download, FIRST (never "check your inbox") · `The call, offered:` one warm line in the call-to-action law's shape (my help, free, to run this),
-      optional line + the booking link (*"Want to talk through where you're at? Book a call — no pitch, I'll
-      just answer your questions."*; the design step repeats §10's "What we'll cover" under it) · `Where to find
+      optional line + the calendar link (*"Want to talk through where you're at? Book a call — no pitch, I'll
+      just answer your questions."*; the design step repeats §10's "What we'll cover" under it; no link yet → the download alone, and the call line lands the day the link is pasted) · `Where to find
       me:` · `Footer:` the same compliance stamp as the page. The download never depends on booking.
     - **FOOTER** — `Contact:` · `Socials:` (real handles; omit if none — the socials live here and on the
       thank-you page, not in a section of their own) · `Compliance:` the stamp.

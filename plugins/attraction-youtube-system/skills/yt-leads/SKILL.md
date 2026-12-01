@@ -113,7 +113,7 @@ section already holds a magnet (the Week 2 guide — the normal case — or a bl
   `attraction-brain-sync` → verify; a failed push is said out loud, retried once, never silent.
 - **Say it plainly, once:** *"Your one-page starter is saved under Content → Guides — the questions an agent
   should ask before choosing who to join. Every video points at it until your own guide is built."* Then the
-  sharing step above; and once the link is in: *"Its link goes on line 2 of your upload defaults and in your
+  sharing step above; and once the link is in: *"Its link goes on line 2 of every video's description and in your
   pinned comment."* Run on its own (not inside a video's chat, where the proposal line has already said it), add
   once: *"Say 'launch my lead magnet plugin' and your own guide takes its place."* — and, only when no Lead Magnet
   skill is in this session's skill list, *"(install the Lead Magnet plugin first, from the same place you installed
@@ -121,7 +121,7 @@ section already holds a magnet (the Week 2 guide — the normal case — or a bl
   "including you". The link flows into this video's script CTA line and its title and description in the same
   chat.
 
-### 1b — The two CTAs (two lines in the script and on the card — never a document of their own)
+### 1b — The two CTAs (two lines in the script and in the description — never a document or a card section of their own)
 - **The resource CTA** (inside the first minute, `98`): the Week 2 guide from `## Current magnet` — or (the
   fallback) the Starter Resource — phrased for THIS video and the avatar's pain, the kit's spoken row verbatim:
   *"[what the guide holds, one clause]. Comment GUIDE and I'll send it."* The funnel URL (or the download link)
@@ -129,13 +129,15 @@ section already holds a magnet (the Week 2 guide — the normal case — or a bl
   rows. Never the call as the resource; never a resource that does not exist — 1a makes sure one does, and until
   one does there is no guide ask: the call stands alone. Said once with the pair, because nothing here sends
   anything: *"When someone comments GUIDE, answer their comment with your guide's link."*
-- **The call CTA** (a third to halfway in, and at the end): the booking link on description line 1 in the law's
-  shape by the register — join: *"If you want my help running this — the lessons, the templates, the community —
-  partner with me and it's free. Grab [the call]."*; open: *"I'll walk you through it, free, no strings. [the
-  booking line]"* — the spoken line, the pop-up (*"My help, free · [the call in three words]"*) and the end card
-  the kit's rows verbatim. The method is named every time; the brokerage is never the reason; compensation never;
-  warm, never pushy. Any older keyword of the plugin's own is retired — the two words are GUIDE and the
-  offer's word, and only those.
+- **The call CTA** (a third to halfway in, and at the end): the calendar link (`identity/operations.md → Booking:`)
+  on description line 1 in the law's shape by the register — join: *"If you want my help running this — the lessons,
+  the templates, the community — partner with me and it's free. Book a call: [the calendar link]"*; open: *"I'll walk
+  you through it, free, no strings. Book a call: [the calendar link]"* — the spoken line, the pop-up (*"My help, free
+  · [the call in three words]"*) and the end card the kit's rows verbatim. The method is named every time; the
+  brokerage is never the reason; compensation never; warm, never pushy. **The call is always the calendar link —
+  never "message me on Instagram", never "DM me"** (Mike, 2026-12-01); a Booking line that is not a link → the held
+  place `[your calendar link]` and the video chat's one line that asks for it. Any older keyword of the plugin's own
+  is retired — the two words are GUIDE and the offer's word, and only those.
 - **No Lead Map, no second resource** (the owner, 2026-11-21): the two calls to action are the booking call and
   the guide — one guide for every video. Nothing is mapped, outlined or saved per video. An older phrase ("lead
   map for my attraction video") gets the two asks above, in the chat, and nothing else.

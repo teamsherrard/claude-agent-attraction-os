@@ -4,8 +4,8 @@
 **PENDING** — when it lands, its pattern notes replace Section 2 of this file. Until then, Section 2 says so
 plainly and the scoring runs on Section 1 only. Never present a pattern as "from Mike's swipe file" that is
 not in this file, and never mention the swipe file to the member at all. Scoring is a silent working step; one
-plain line of why per direction reaches the chat; the thumbnail sheet carries only, for each direction, the image
-prompt to paste, the photo to upload and the words to add (the sheet is for Higgsfield — the owner, 2026-11-14).*
+plain line of why per direction reaches the chat; the thumbnail brief carries only, for each direction, the image
+prompt to paste, the photo to upload and the words to add (the brief is for Higgsfield — the owner, 2026-11-14).*
 
 ## 1. The rules from the lesson (confirmed, citable)
 - **Click-through rate is the gate.** A beautiful video nobody clicks gets 17 views (Mike's own line, from his

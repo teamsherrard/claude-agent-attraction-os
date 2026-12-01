@@ -30,8 +30,7 @@
 - Pop-ups and end cards: [the kit's video pop-up row and end card row, verbatim]  ·  Keywords: [GUIDE · the offer's word — identity/publishing.md → Keyword:]
 
 ## Upload defaults
-- Set: [YYYY-MM-DD / not yet]  ·  Default description: the call line 1 (the law's line + booking link) · the guide line 2 (title + funnel URL) · disclosure block
-- Category: [Education]  ·  Language: [ ]
+- [retired 2026-12-01 — never a piece to paste since YouTube 0.13.0: the two pieces are the description and the three links; each video's own description (the call with the calendar link on line 1, the free guide on line 2, the disclosure block) lives in that video's package; heading kept so older files keep their shape]
 
 ## Channel page
 - Channel Page delivered: [YYYY-MM-DD]  ·  Pasted: [all / pending: the pieces not yet in]  ·  Banner: [made in Week 3 — banner-youtube.png in the Brand folder / comes with the brand kit — not made yet / live]  ·  Bio: [the kit's chapter 6 YouTube bio — stood YYYY-MM-DD / refreshed YYYY-MM-DD]

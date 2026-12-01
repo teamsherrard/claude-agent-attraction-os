@@ -55,9 +55,18 @@ error is never "no Brain"). Then:
   then continue. The statement is the heartbeat of the offer; the kit never ships without it.
 - `## Value stack` and `## Digital product` **empty** → run **attraction-free-vs-paid** in silent mode now, then
   continue.
-- `identity/proof.md` (the only source of proof; consent per row) · `identity/operations.md` and `brain.md` quick
-  reference (the booking link) · `identity/profile.md` (name, brokerage as required, handles, email, headshot
-  location) · `identity/compliance.md` (the first line `Status:`; the stamp; the license display) ·
+- `identity/proof.md` (the only source of proof; consent per row) · `identity/operations.md` → `Booking:` and `brain.md`
+  quick reference → `Booking link:` — **the calendar link, THE call to action in every piece of the kit (Mike,
+  2026-12-01): every call line reads "Book a call → [calendar link]"; "message me on Instagram" / "DM me" is never the
+  call once the link exists. No calendar link on file** (the line reads "set in Week 2", is empty or a bracket) → it is
+  the one fact the Brain cannot hold, so ask for it once before assembling, in these words: *"One thing I need from
+  you: your calendar link (the Calendly page you set up) — paste it here and it goes into every piece."* — write it to
+  `brain.md`'s `Booking link:` and `operations.md`'s `Booking:`, push, assemble. When another skill calls this one
+  silently (Step 3) the caller has already asked this sitting; never ask twice. **The "no calendar link yet" branch
+  (the member said "later"):** every call line carries "email me at …" / "message me on Instagram @…" exactly as the
+  Brain holds it — never substituted silently — and the close adds one line: *"paste your calendar link any time with
+  'my booking link is …' and I rebuild the kit with it."* · `identity/profile.md` (name, brokerage as required, handles,
+  email, headshot location) · `identity/compliance.md` (the first line `Status:`; the stamp; the license display) ·
   `identity/brand-visual.md` (the Final kit, the Direction, the `## Design Package brief` block — normally empty
   before Week 3, which is fine) · `memory/magnets.md` → `## Current magnet` (the live guide; "none yet" is fine).
 - **The lead magnet chapters' text:** the newest `~/attraction-brain/exports/kit-magnet-*.txt` (written by the Lead
@@ -188,7 +197,7 @@ How it works:
 Proof:
    •  [consented lines, or the one honest line]
 Why me:  [the differentiator line]
-Call to action:  [the booking line — or "email me at …" / "message me on Instagram @…" exactly as the Brain holds it]
+Call to action:  Book a call → [the calendar link — brain.md's Booking link / operations.md's Booking; the "no calendar link yet" branch only: "email me at …" / "message me on Instagram @…" exactly as the Brain holds it]
 Compliance:  [the stamp]
 ──── THE OFFER STACK ────
 Stack title:  [the program name] · the product on top
@@ -229,7 +238,7 @@ Post 2 — Five problems, five fixes:  a carousel, 7 slides.
 Post 3 — My story:  a carousel, 5 slides, one line per part of the why-join-me statement.
    •  Slide 1:  [where I was — chapter 3's story-led line]
    •  Slides 2 to 4:  [what I tried · what changed · where I am now — one line each, figures as proof.md states them]
-   •  Slide 5:  [why I do this, one line] + "If any of this sounds like your year, message me."
+   •  Slide 5:  [why I do this, one line] + "If any of this sounds like your year, book a call — the link's in my bio."
    •  Caption:  [the one-breath statement] + the call ask
 Post 4 — What you get:  a single graphic, the offer stack.
    •  Title:  [the program name] · Rows:  the stack items above, free first, then included · Footer:  the free line
@@ -246,13 +255,13 @@ Two asks, everywhere. The guide: comment [GUIDE keyword] and the DM sends it. Th
 | Where it goes | Ask for the guide | Ask for the call |
 | Caption, last line | Comment [GUIDE] and I'll send you [the guide, in three words]. | Want my help running this, free? [the booking line] |
 | Comment keywords | [GUIDE] → the DM with the download link | [the offer's keyword] → the one-pager and the invitation to talk |
-| Video pop-up, mid-video | Comment [GUIDE] · free guide | My help, free · [the call in three words — "message me", "link in bio"] |
+| Video pop-up, mid-video | Comment [GUIDE] · free guide | My help, free · [the call in three words — "book a call", "link in bio"] |
 | Spoken, in the video | "[what the guide holds, one clause]. Comment [GUIDE] and I'll send it." | "If you want my help running this, free, [the booking line]." |
 | End card, last 5 seconds | [the guide's title] · Comment [GUIDE] · the stamp | [SECTION 10's headline] · [the booking line] · the stamp |
 | Story | Reply [GUIDE] and I'll send it. | Reply and I'll send you the link. |
 | Bio, the one link | Free guide: [the guide's title] ↓ | [the booking line] |
 | DM, when someone comments | [the Delivery Kit's comment reply — or "not written yet — say 'deliver my guide'"] | "Happy to. Bring [the thing they bring] and [the booking line]." |
-Every call ask follows the call-to-action law (the person · their help · free · to run this; the brokerage never the reason; at the open register "I'll walk you through it, free" replaces "partner with me").
+Every call ask follows the call-to-action law (the person · their help · free · to run this; the brokerage never the reason; at the open register "I'll walk you through it, free" replaces "partner with me"). [The booking line] is always "Book a call → [calendar link]" — the Instagram or email line only on the no-calendar-link branch named in Step 0.
 Pop-up rules:  six words or fewer, two lines at most, on screen for three seconds · never over the face, never in the lower quarter of a vertical video where captions sit · the name card, [First Last · Brokerage · City], in the first three seconds of every video · the stamp on every end card · [at the open register: no public line says "join me"] · no public line says what the model pays, ever.
 ──── DESIGN BRIEF — [PROGRAM NAME] OFFER KIT ────
 What to build:  the Join My Team one-pager (letter or A4, portrait, phone-readable) · the offer stack graphic (every item in the order above, every label verbatim, the product on top) · the product mockup (the cover line, the subtitle, the three promises; a flat cover first, a 3D mockup if the tool exports pictures) · the six social posts (every slide and caption verbatim, 1080 by 1350; the story at 1080 by 1920) · the video pop-up set as PNGs with transparent backgrounds, at 1080 by 1920 and 1920 by 1080: the name card, the guide pop-up, the call pop-up and the two end cards, text verbatim from the calls to action · the call deck, one slide per line, slide 9 with no figure · the welcome pack as one PDF · square and 9:16 crops of the one-pager's headline and the stack.

@@ -27,8 +27,13 @@ step-up).
 - **No channel trailer** anywhere. **No reference videos** anywhere. **No competition analysis** in the document —
   research reads other channels under the hood for the titles and the blueprint's topic and prints the topic and
   the title only.
-- **One video a week, fully:** the sitting scripts the first video in full and the Monday Kickoff drafts one a week
-  in full — the bullet breakdown with the hook scripted word for word AND the full 8–12-minute teleprompter script.
+- **One video a week, fully:** the sitting hands over the first video's complete package and the Monday Kickoff
+  delivers one a week the same way — ONE document: the bullet breakdown with the hook scripted word for word AND the
+  full 8–12-minute teleprompter script, the title and description, the thumbnail brief (Mike, 2026-12-01).
+- **Names (Mike, 2026-12-01):** a person is named only from the member's own Brain rows — never a template's example
+  row, "e.g." line or placeholder — and every named person carries the clause saying where from ("from your
+  organization list" · "from your wins on file" · "the guest you saved"); otherwise "an agent you'll name" / "guest
+  to be named". **The call is the calendar link** — "Book a call: [the calendar link]"; never a social channel.
 
 ---
 
@@ -53,10 +58,12 @@ None of the system's words in the document: no "SIGNAL", "FOR · PAIN · SIGNAL"
    line instead: some titles are not yet checked against search · the titles are a starting set · the two calls to
    action are written from the offer for now.
 3. **YOUR NEXT 7 DAYS** — its own block, right after Read this first: exactly three numbered lines — the first
-   video, the blueprint, by exact title (where its full script is — written at setup's close, or by "make my
-   attraction video"; its filming day in words, which may be more than seven days out) · the interview — the third
-   video — and the guest to invite (nobody on file → the skeleton's line: anyone successful in your upline,
-   downline or brokerage; never a prospect the member did not name) · the one channel fix, or "nothing to fix this
+   video, the blueprint, by exact title (where its complete package is — the script in both forms, the title and
+   description, the thumbnail brief — written at setup's close, or by "make my attraction video: [title]"; its
+   filming day in words, which may be more than seven days out) · the interview — the third
+   video — and the guest to invite, with where they come from (nobody on file → the skeleton's line: someone
+   successful in your upline, downline or brokerage — you name them; never a prospect the member did not name, never
+   a template's example) · the one channel fix, or "nothing to fix this
    week" when that is true. Never a fourth line.
 4. **Your channel today** — the audit, scaled (below). The first-impression read included.
 5. **Your positioning** — for whom · known for · the one line ("[Name] helps [the type of agent] [outcome] through
@@ -64,7 +71,8 @@ None of the system's words in the document: no "SIGNAL", "FOR · PAIN · SIGNAL"
    One line) as hook material; otherwise built from `strategy.md` + `avatars.md` and labeled "draft until Week 2")
    · **the two calls to action** — the guide (the kit's spoken resource line; the funnel URL on description line 2
    and in the pinned comment) and the call (the kit's spoken call line in the law's shape for the register; the
-   booking link on description line 1), both verbatim from the Week 3 Kit's chapter 7 CALLS TO ACTION table · **the
+   calendar link on description line 1 — "Book a call: [the calendar link]", never a social channel), both verbatim
+   from the Week 3 Kit's chapter 7 CALLS TO ACTION table · **the
    WHY, three statements in the member's voice** — why I'm building this · what's missing for the agents I want to
    attract and how I bridge it (never a word against another team or brokerage — `03-model-positioning/13`) · why me, for a
    new agent and for a seasoned one — read from `journey.md` (`## The WHY`, `## The leader moment`, `## Why join
@@ -153,8 +161,12 @@ Phase 2 and anchored in `channel.md`); never rename a content pillar, never prin
 them, an agent they brought in, an agent at their brokerage they admire; someone who won with the member's own
 value proposition is great, but never required. **An interview has no script — a question list only** (`yt-interview`
 writes it the day a guest is named). Sources for a NAMED guest, in order: the people the member named
-(`memory/ideas.md` tag `interview`, a pipeline row their own words created), `memory/organization.md` (people in
-the upline or downline with a result — first deal, cap, turnaround), `proof.md`. **A name from the Top 50 is never
+(`memory/ideas.md` tag `interview`, a pipeline row their own words created — "the guest you saved"), `memory/organization.md` (people in
+the upline or downline with a result — first deal, cap, turnaround — "from your organization list"), `proof.md` ("from
+your wins on file"). **Only rows the member entered count (Mike, 2026-12-01):** a row inside an HTML comment, an
+"e.g." line, a bracketed placeholder or any name the Brain template shipped is never a person — a file holding only
+such lines holds nobody. **Every named guest carries its source clause** wherever the name appears (the document's
+"Where they come from" column, the reply, the row, the card). **A name from the Top 50 is never
 put on the plan as a guest by the plan itself** — in the document, on the calendar or on a card; the member adds one
 by saying "set up an agent interview". Each candidate gets: the transformation (the title hook — "How [guest]
 [outcome] [constraint]"), the type, the pain their story answers, the avatar it will land with. Sequence by

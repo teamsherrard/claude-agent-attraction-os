@@ -310,12 +310,17 @@ you before the next**. Type your answer or tap the microphone and just talk; say
 chose. (Had to stop part-way? Say `continue my attraction YouTube setup`.)
 
 1. **Your channel, optimized for the agents you want to attract.** Your whole Channel Page is saved as a document: your
-   description, about section, links, keywords, playlists, upload defaults and the two lines you say in every video,
-   each with the click path above it. In the chat you get only **the three to paste today** (your description and
-   about section, your links, your upload defaults). Say `walk me through my channel page` for the rest, one at a
-   time. Your banner is the one your brand kit made in Week 3 — it is already in your Brand folder.
-   Your YouTube bio comes from chapter 6 of your kit; the links are your booking line first and your guide second; the
-   spoken lines are your kit's calls to action, in Mike's shape (partner with me and get my help, free, to run this).
+   description, links, keywords, playlists and the two lines you say in every video, each with the click path above
+   it. In the chat you get only **the two to paste today**: your channel description — it opens with who you are
+   (your years, your market, what you have built), then who you help, then what the channel gives them (the four
+   pillars in one natural sentence); value first, under 1,000 characters — and your links, exactly three, in this
+   order: **Book a call** (your calendar link) · **Free guide** (your guide's page) · **Instagram**. Say `walk me
+   through my channel page` for the rest, one at a time. Your banner is the one your brand kit made in Week 3 — it is
+   already in your Brand folder. **Your calendar link is the call in every piece** ("Book a call → [your calendar
+   link]" — never "message me on Instagram"); if your Brain has no calendar link yet, this step asks you for it once
+   — *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here and it goes into
+   every piece"* — and it goes into your Brain. The spoken lines are your kit's calls to action, in Mike's shape
+   (partner with me and get my help, free, to run this).
 2. **Your YouTube Game Plan.** First the one question: your filming day. Then it shows you your first three videos, in Mike's order — your
    blueprint (the topic agents search for most that fits your value proposition; it tells you why, and "start with [topic]
    instead" changes the topic), why you joined your brokerage, and an interview (with anyone successful in your upline,
@@ -327,14 +332,14 @@ chose. (Had to stop part-way? Say `continue my attraction YouTube setup`.)
    nobody to interview yet, that week takes the next video from your three topics — no week is ever empty. The
    document lands in Content → Long-Form.
 3. **Your videos on your board.** The same Notion board as your Reels gets a YouTube tab with your next 30 days as dated
-   cards — four or five at one a week (three or four on day one), never the whole plan. Every card opens to the same page: the scripted hook with its breakdown, the full script,
-   your thumbnail sheet, your title and description, the resource, the guest, notes, your publish checklist,
-   how it did. If Notion is not connected yet, your 30 days stay safe in your Game Plan; connect Notion any day and say
+   cards — four or five at one a week (three or four on day one), never the whole plan. Every card opens to the same page — the video's complete package (item 5),
+   then your publish checklist and how it did. If Notion is not connected yet, your 30 days stay safe in your Game Plan; connect Notion any day and say
    `put my attraction plan in Notion`, and the board is built.
-   **One video a week, in full, on its card.** When a video's Monday comes, your Monday Kickoff writes the whole thing
-   onto its card: the title, the scripted hook with its bullet-point breakdown, and the full script — eight to twelve
-   minutes — you read off the teleprompter. An interview week gets the question list instead; interviews are never
-   scripted. Nothing else is on the card: no video to watch first, nobody else's video.
+   **One video a week, complete, on its card.** When a video's Monday comes, your Monday Kickoff delivers the whole
+   package — one document and the card: the script in both forms, the optimization and the thumbnail brief (item 5).
+   An interview week gets the question list and the invite instead of a script, with its optimization and thumbnail
+   brief; interviews are never scripted. Nothing else is on the card: no video to watch first, nobody else's video, no
+   list of extra footage to film, no first Short.
    **Your publish checklist, on every card.** Six tick boxes for YouTube Studio — title, description, thumbnail,
    playlist, end screen, pinned comment — each with where to click and exactly what to paste. When all six are
    ticked, say `my video is published` and the card moves to Published. It then waits for your Yes before it writes your
@@ -342,14 +347,18 @@ chose. (Had to stop part-way? Say `continue my attraction YouTube setup`.)
 4. **Your workflow, switched on for you.** One, with your Yes on that one card: your Monday Kickoff — every Monday, this week's video scripted in full onto its card; on the first Monday of the month, last month reviewed too (your month in one line and the one next step — short while nothing is published yet). Any day, `run my monthly channel review` runs that review
    on demand. When your mail is connected, it emails you a short note at your own address when something is ready — the same
    as your short-form notes; otherwise the note waits for you in Cowork. Nothing posts or sends on its own.
-5. **Your first video.** Your blueprint — the first title on your plan — handed over as a phrase: `make my attraction video: [title]`.
-   Open a fresh chat for it. It goes in three short steps and waits for you after the first two: the direction for your
-   video, then your script in your voice (its filming line names Instagram's free Edits app — a teleprompter is built in: paste
-   the script, press record, read), then the rest — your thumbnail sheet for Higgsfield (where you make your
-   thumbnails: the prompt, which photo to upload, the words), your title and description, and its card filled.
+5. **Your first video, complete.** Your blueprint — the first title on your plan — handed over as ONE document and
+   its card, in this order: **the script**, in both forms — the bullet breakdown with your scripted hook word for
+   word, and the full eight-to-twelve-minute teleprompter script in your voice (its filming line names Instagram's
+   free Edits app — a teleprompter is built in: paste the script, press record, read); **the optimization** — your
+   title and two spares, your description (line 1 the call with your calendar link, line 2 the free guide with its
+   link, then the body, chapters and the disclosure block), your tags, your pinned comment; **the thumbnail** — three
+   directions for Higgsfield (the words on it, the expression, the backdrop) and the one to make first. Nothing else
+   is on your page. Two phrases are yours: `edit my script: [what to change]` changes that one thing and re-saves the
+   document; `bullets only` gives you the breakdown alone.
    When it's filmed, open a new chat and say `edit my YouTube video` (or `edit my interview`) — your AI Editing Studio edits it.
-   **Want to film ahead?** Every video is on your plan by title, so `make my attraction video: [title]` writes the next
-   one in full any day; each still goes out on its own week. An interview is booked separately (`set up an agent
+   **Want to film ahead?** Every video is on your plan by title, so `make my attraction video: [title]` makes the
+   next one complete, in one chat, any day; each still goes out on its own week. An interview is booked separately (`set up an agent
    interview`) and gets a question list, never a script.
 
 The close hands you your Brain Board and your Brain Book with their links: the YouTube dot turns green and its page
@@ -419,8 +428,8 @@ owns them and created only with your yes; every one is draft-only.
 | 4 | **Plugin 5 · AI Editing Studio (Riverside)** — your own Riverside account; install once, even if you have the realtor marketplace; it reads the Video Brand Kit you designed in Week 3 | `set up riverside`, then `edit my video` or `make me a reel` | — |
 | 3 | **Design Studio video kit** — one Claude Design skill (zip 08): the overlays your editor lays over every video (name card, the guide and call pop-ups, end cards, call-to-action banners in your words) and the spec your editor reads; registered with your editor in Week 4 (`register my video brand kit`) | `design my pop-ups` · `design my video kit` | — |
 | 4 | **ManyChat sequence templates** — required for your two keywords: install ManyChat yourself (the free plan starts you), import Mike's templates into your own account, then say the phrase and your short-form plugin writes out the steps. You never connect ManyChat to Claude | `set up my ManyChat` | — |
-| **5** (date to be confirmed) | **Plugin 6 · YouTube** — one phrase is the whole Week 5 sitting (section 7): your channel optimized for the agents you want to attract, your YouTube Game Plan (the four pillars; one video a week, scripted in full), your next 30 days on the YouTube tab of your board, your Monday Kickoff and its short email note, your first video | `set up my YouTube for agents` | Monday Kickoff (Mondays; on the first Monday of the month it reviews last month too) — switched on with your one yes; a short email to your own address when something is ready and your mail is connected |
-| 5 | **No new upload.** Your YouTube plugin writes each thumbnail sheet; you make the thumbnail in Higgsfield with it (the prompt to paste, which photo to upload, the words). Your banner is the one your brand kit made in Week 3 | `thumbnail brief for my attraction video` | — |
+| **5** (date to be confirmed) | **Plugin 6 · YouTube** — one phrase is the whole Week 5 sitting (section 7): your channel optimized for the agents you want to attract (two pieces to paste: the description and your three links — Book a call, your calendar link, is the call in every piece), your YouTube Game Plan (the four pillars; one video a week), your next 30 days on the YouTube tab of your board, your Monday Kickoff and its short email note, your first video complete — the script in both forms, the optimization, the thumbnail brief, in one document | `set up my YouTube for agents` | Monday Kickoff (Mondays; on the first Monday of the month it reviews last month too) — switched on with your one yes; a short email to your own address when something is ready and your mail is connected |
+| 5 | **No new upload.** Every video's document ends with its thumbnail brief; you make the thumbnail in Higgsfield with it (three directions — the words on it, the expression, the backdrop — and the one to make first). Your banner is the one your brand kit made in Week 3 | `make my attraction video: [title]` (the brief is the third part of the package) | — |
 | **6** | **Plugin 7 · Conversion & Sales** | `launch my conversion system` — one sitting: your enrollment call script, your presentation, your objection playbook, your Morning Call Prep, then two project steps (Context → Add Stacy's card; Instructions → Edit, paste the Stacy block under your seatbelt) and a new chat: tap the sound-wave icon and say `Stacy, train me` — the Sales Trainer plays the agent, scores you and makes you say it again, out loud, in your project; typed, `Launch Stacy, my sales trainer`. Then `train me` any day; `prep my call` before every partner call; `debrief my call` after | Morning Call Prep (daily; Mondays adds your follow-ups, the 1st adds anyone who went quiet) — ONE workflow |
 | 6 | **Plugin 8 · AI Admin** — one phrase, two messages: your first Morning Brief built from your Brain, calendar and inbox (today's calls with prep, inquiries with reply drafts, follow-ups drafted in your voice, content due, the week so far, three moves, one coaching note) and your pipeline at a glance — then one yes. Nothing is asked that your Brain already knows | `set up my attraction admin` | from one consent card: Morning Brief (extends your Debrief) · Daily Follow-Up Queue right after it · your Daily Debrief, if it isn't on yet |
 | **7** (bonus week, date to be confirmed) | **Plugin 9 · Events & Workshops** | `plan my workshop` | Post-Event Follow-Up |
@@ -512,6 +521,6 @@ revenue-share marketing rules.
 - [ ] The sitting closed short: four "You…" lines, your Brain Board and your Brain Book with their links (the Short-Form dot green with your keywords, this week's three posts and your Monday Week Plan), and this week's three moves — film your two Reels on your day, post your carousel, `edit my reel` when filmed. Nothing after that.
 - [ ] **This week:** two Reels filmed in one block on your filming day, one carousel posted.
 - [ ] `set up riverside` (it reads your Week 3 Video Brand Kit), then `edit my video` or `make me a reel` when you have a recording.
-- [ ] **Week 5 (date to be confirmed):** Plugin 6 installed; `set up my YouTube for agents` — your Channel Page (three pieces to paste today), your YouTube Game Plan (the four pillars; one video a week, scripted in full), the YouTube tab on your board (each week's video in full on its card, with a six-step publish checklist), your Monday Kickoff switched on with your one yes (your monthly review runs inside it on the first Monday), your first video handed over by title; your Brain Board shows the YouTube dot green.
+- [ ] **Week 5 (date to be confirmed):** Plugin 6 installed; `set up my YouTube for agents` — your Channel Page (two pieces to paste today: the description and your three links, Book a call → your calendar link first), your YouTube Game Plan (the four pillars; one video a week), the YouTube tab on your board (each week's video complete on its card — script, optimization, thumbnail brief — with a six-step publish checklist), your Monday Kickoff switched on with your one yes (your monthly review runs inside it on the first Monday), your first video handed over complete in one document; your Brain Board shows the YouTube dot green.
 - [ ] Metricool connected — `connect my posting tool` any time it is not (one click from the Connect button; posts wait for your approval inside Metricool). Already running GoHighLevel? Say so for those steps (your own token, pasted into the connector's settings yourself, never into the chat).
 - [ ] ManyChat set up in your own account when you are ready (`set up my ManyChat` writes out the steps) — never connected to Claude, never part of the sitting.

@@ -80,7 +80,7 @@ plan (default 3–4 — a month at one a week):
   fixed words — never a list of empty slots.
 - Produce the filming order — to the member, "the order of your filming day": same setup groupings, the intros and
   the two calls to action (the kit's lines) recorded together, an interview's intro recorded AFTER the interview
-  (`95`), a shot checklist per video, the expression each thumbnail sheet asked for.
+  (`95`), the expression each thumbnail brief asked for.
 - Close with the filming day and the phrase that puts it on their calendar — stated, never offered: *"Your
   filming day is [day]. Say 'block my attraction filming day' and it goes on your calendar."* The "Filming Day"
   block is created only when the member says that phrase (their explicit yes), with the storage provider's

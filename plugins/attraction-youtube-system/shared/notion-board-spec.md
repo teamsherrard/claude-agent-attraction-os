@@ -54,9 +54,9 @@ by your AI system."* *(The YouTube and Short-Form systems both write here.)*
 | **Pillar** | Select | **STRICT — never invent options.** **Short-form cards: EXACTLY the five OS pillars — `Authority` · `Perspective` · `Story` · `Proof` · `Personality`.** **Long-form cards: EXACTLY these five, chosen by the row's BUCKET (Problem · Situation · Future · Interview · Model) and never by the playlist name — `Niche: Problem` · `Niche: Situation` · `Niche: Future` · `Interview` · `Model`** (the calendar row's `Lane` cell may carry the playlist name; the card's Pillar never does) — with the true OS pillar as the first line of Context (`• Pillar: Authority` for the three Niche options — "Why I joined my brokerage" is a Situation row, `Niche: Situation`, with `· Story angle` noted; `• Pillar: Proof` for Interview; `• Pillar: Perspective` for Model). Nothing else — no content types, no avatars, no ad-hoc labels: mixed options make every filter meaningless. `memory/content-log.md` always carries the OS pillar name. |
 | **Guest** | Text | Interviews only: the guest's name, from `memory/interview-pipeline.md`. Empty for everything else. |
 | **Context** | Text | Short bullets, Mike-style — **HARD CAP ~12 words per bullet** (one line each; detail lives on the card page, never in the cell). Long-form: `• Pillar: …` first, then `• What: …` `• Outcome: …`. Short-form: `• For: [the avatar]` · `• Rung: [the CTA rung + KEYWORD]` (the pillar may lead here too). |
-| **Script** | URL | Link to the script doc in their workspace (added when the script is made) |
-| **SEO / Post Package** | URL | Link to the SEO package (long-form) or the post package (short-form) in the workspace |
-| **Resource Assets** | Text | The two CTAs for this piece — the call line and the guide ask, copied from the Week 3 Kit's CALLS TO ACTION table (the two keywords on the `Keyword:` line in `identity/publishing.md` — `GUIDE · [the offer's word]`; the live magnet from `memory/magnets.md → ## Current magnet`) — plus extra-footage notes and the thumbnail text idea |
+| **Script** | URL | Long-form: the link to the video's ONE package document, `Video — [title]` (added when the video is made); short-form: the script doc |
+| **SEO / Post Package** | URL | Long-form: the same `Video — [title]` link (the optimization is PART 2 of it); short-form: the post package in the workspace |
+| **Resource Assets** | Text | The two CTAs for this piece — the call line (`Book a call: [the calendar link]`) and the guide ask, copied from the Week 3 Kit's CALLS TO ACTION table (the two keywords on the `Keyword:` line in `identity/publishing.md` — `GUIDE · [the offer's word]`; the live magnet from `memory/magnets.md → ## Current magnet`). Nothing else — no footage notes, no thumbnail idea |
 | **Recording Date** | Date | When they plan to film (from the calendar / cadence) |
 | **Publishing Date** | Date | When it goes (or went) live |
 | **System ID** | Text | A short tag the system writes when it creates a card (e.g. `yt-2026-08-w2a`, `sf-2026-08-05-03`) and uses to find the card again no matter how the member renames it. The member ignores it — if asked, one line: *"that's how I find your card even if you rename it — just leave it be."* |
@@ -64,58 +64,59 @@ by your AI system."* *(The YouTube and Short-Form systems both write here.)*
 **Inside every row (the page body) — the full content lives IN the card.** The columns are the tracker; when
 a piece gets made, the system writes the actual deliverables into the row's page, clearly sectioned, so the
 member opens one card and has everything:
-**Long-form rows — the locked card page** (the same order on every card; a section replaced in place, never stacked):
-- **🎯 THE HOOK** — the scripted hook, word for word (the one the member reads to camera), then the bullet-point
-  breakdown of the video — its sections in order, one line each, the two asks marked where they fall. (At seed: one
-  working opening line, labeled as such.)
-- **🎬 SCRIPT** — the full teleprompter script, eight to twelve minutes, word for word (the hook → the guide ask inside
-  minute one → the sections → the call ask about a third of the way in → the payoff → the next video), ready to paste
-  into the teleprompter and read off the card. **An interview card has no 🎬 SCRIPT section** — an interview is never
-  scripted; its package is the question list under 🎙 GUEST (Mike, 2026-11-23). **The Monday Kickoff writes 🎯 and 🎬
-  in full for the week's ONE video** — the title, the scripted hook with the breakdown, the full script; never a
-  summary, never several videos' summaries on one Monday.
-- **🖼 THUMBNAIL BRIEF** — long-form: the thumbnail sheet for Higgsfield, where the cohort's members make their
-  thumbnails (`yt-thumbnail`: three directions, one recommended — for each, the prompt to paste, which of the member's own
-  photos to upload, and the 3 to 5 words to add). Never a sheet for Claude Design.
-- **🔍 SEO PACKAGE** — title options, the description (the two CTAs in the first 3 lines), chapters, tags,
-  hashtags, pinned comment.
-- **🧲 THE RESOURCE** — this piece's resource + CTA lines (the keyword, the booking link), and where the
-  resource lives.
-- **🎙 GUEST** — interviews only: the guest (anyone successful in the member's upline, downline or brokerage), the
-  transformation the title promises, **the question list — the whole interview, in order; this IS the interview's
-  package, there is no script**, their three distribution sentences (`yt-interview`).
-- **📋 ASSETS & NOTES** — extra-footage notes, compliance lines to say (license display, brokerage name),
-  anything else from the working docs.
+**Long-form rows — the locked card page** (Mike, 2026-12-01: ONE package per video — the same three parts as the
+video's one document, `Video — [title]`, under four headings, in this order on every card; a section replaced in
+place, never stacked; **nothing else on the page**):
+- **🎬 SCRIPT** — both forms, the whole video: first the bullet breakdown — the scripted hook, word for word (the one
+  the member reads to camera), then the sections in order, one line each, the two asks marked where they fall, the
+  payoff, the next video; then the full teleprompter script, eight to twelve minutes, word for word (the hook → the
+  guide ask inside minute one → the sections → the call ask about a third of the way in → the payoff → the next
+  video), ready to paste into the teleprompter and read off the card. **An interview card has 🎙 GUEST in this
+  section's place** — an interview is never scripted (Mike, 2026-11-23): the guest (anyone successful in the member's
+  upline, downline or brokerage), the transformation the title promises, **the question list — the whole interview,
+  in order**, the member's own opening lines and the two CTA lines, the invite, their three distribution sentences
+  (`yt-interview`). **The Monday Kickoff writes the whole package for the week's ONE video** — never a summary, never
+  several videos' summaries on one Monday.
+- **🔍 OPTIMIZATION** — the title and two spares; the description — **line 1 the call with the calendar link (`Book a
+  call: [link]`, in the law's shape), line 2 the free guide with its link**, then the body, the chapters, the
+  disclosure block; the tags; the hashtags; the pinned comment; the playlist and end screen. Never "message me",
+  never a handle — the calendar link is the way in.
+- **🖼 THUMBNAIL** — three directions for Higgsfield, where the cohort's members make their thumbnails
+  (`yt-thumbnail`): for each, the words on it, the expression and the photo to upload, the backdrop to paste — and
+  the one to make first. Never a brief for Claude Design.
 - **✅ PUBLISH IT — SIX STEPS IN YOUTUBE STUDIO** (the owner, 2026-11-14: uploading is where older members get
   stuck) — six tick boxes, written as real to-do items (`- [ ]`) so the member ticks them on the card, each with the
   click path and exactly what to paste or upload for THIS video:
   1. **Title** — top right, Create → Upload videos → choose your edited file; then Details → Title: paste your
-     title from 🔍 SEO PACKAGE. (A first video adds: *"The first time, YouTube asks you to verify your account by a
+     title from 🔍 OPTIMIZATION. (A first video adds: *"The first time, YouTube asks you to verify your account by a
      text or a call, at youtube.com/verify — you need it once, to add your own thumbnail and to upload a video longer
      than fifteen minutes."*)
-  2. **Description** — Details → Description: paste the description from 🔍 SEO PACKAGE (line 1 the call and the
-     booking link, line 2 the guide, line 3 the compliance and contact line). *"If the box already holds your default
-     lines, select everything in it and paste this over it."*
+  2. **Description** — Details → Description: paste the description from 🔍 OPTIMIZATION (line 1 the call and the
+     calendar link, line 2 the free guide, then the body, the chapters and the disclosure block). *"If the box already
+     holds anything, select everything in it and paste this over it."*
   3. **Thumbnail** — Details → Thumbnail → Upload file: the thumbnail made in Higgsfield, from this video's folder.
      All three made, and Studio shows **Test & compare** there → use it and upload the three; YouTube picks the winner.
   4. **Playlist** — Details → Playlists: tick the playlist named here (this video's topic playlist, by its exact
      name). *"If it is not in the list yet, create it there, with this exact name."* Then, lower on the same screen,
      Audience: *"No, it's not 'Made for Kids'"* — YouTube will not go on without an answer.
-  5. **End screen** — Video elements → Add an end screen: the next video and the playlist that 🔍 SEO PACKAGE names
+  5. **End screen** — Video elements → Add an end screen: the next video and the playlist that 🔍 OPTIMIZATION names
      (a first video: the playlist alone), and Subscribe.
   6. **Pinned comment** — first make it public: Visibility → Public, then the button at the bottom right (Publish or
-     Save); then, on the video's own page: post the pinned comment from 🔍 SEO PACKAGE, then ⋮ → Pin.
+     Save); then, on the video's own page: post the pinned comment from 🔍 OPTIMIZATION, then ⋮ → Pin.
   (Click paths checked against YouTube Help, 2026-11-21. To the member the 🔍 section is always "your title and
-  description" and the 🖼 section "your thumbnail sheet" — the headings are the card's labels, never said in chat.)
+  description" and the 🖼 section "your thumbnail brief" — the headings are the card's labels, never said in chat.)
   Under the six: one line — *"All six ticked? Say 'my video is published' and I'll move this card to Published."*
-  Laid down by the Monday Kickoff when it drafts the video in full (the six boxes with their click paths); the
-  video's own values arrive when `yt-make-video` writes the SEO package. Never ticked by the system:
-  the boxes are the member's.
-- **📊 AFTER IT'S OUT** — the live link, the numbers read (views, click-through, average view duration), the agents who named the video; written by the monthly channel review or "how did my video do", empty until then.
-A card seeded from the calendar before anything is written holds 🎯 THE HOOK (a working line) and 📋 ASSETS & NOTES
-(the brief) only; the Monday Kickoff drafts the week's video in full onto it; `yt-make-video` adds the thumbnail
-brief, the SEO package and the resource. **No reference video, no competitor video, no trailer card — anywhere on
-the board** (Mike, 2026-11-23): a card is the member's own video and nothing else.
+  Laid down with the package, with this video's own values, by whichever writer makes the video (the Monday
+  Kickoff, `yt-make-video`, the setup sitting). Never ticked by the system: the boxes are the member's.
+- **📊 AFTER IT'S OUT** — the live link, the numbers read (views, click-through, average view duration), the agents who named the video; written by the monthly channel review or "how did my video do" — only after publish, never laid down empty.
+**A card seeded from the calendar before the video is made has an EMPTY page** — the columns are the tracker and the
+Context cell is the brief (`• Pillar:` · `• What:` · `• Outcome:`); the whole package arrives on the card when its
+video is made (the Monday Kickoff on its Monday, `yt-make-video` sooner, the setup sitting for the first video). The
+old sections — 🎯 THE HOOK · 🧲 THE RESOURCE · 📋 ASSETS & NOTES (extra footage, filming notes) and 🖼 THUMBNAIL
+BRIEF / 🔍 SEO PACKAGE under those names — are gone (Mike, 2026-12-01: "it just gets in their way"); a card that still
+carries one loses it the next time the card is written in the locked order. **No reference video, no competitor
+video, no trailer card — anywhere on the board** (Mike, 2026-11-23): a card is the member's own video and nothing
+else.
 **Short-form rows — THE LOCKED CARD PAGE** (the owner, 2026-11-14: "click the card and it shows proper, organized info").
 Every writer uses these seven headings, in this order, and only these; a section is replaced in place, never stacked:
 - **🎯 THE HOOK** — the hook three ways, the chosen one first and in bold; each one breath.
@@ -191,7 +192,7 @@ before a page layout `notion://docs/database-page-layouts`, before page content 
    - 🗓 **Calendar** (calendar): `CALENDAR BY "Publishing Date"; ICON "🗓"`
    `Status` is a select, so `GROUP BY "Status"` takes no `BY OPTION` / `BY GROUP`.
 4. **How every card opens.** Set the board's page layout once: `{"main":[{"type":"title","pinnedProperties":["Status","Format","Pillar","Publishing Date"]},{"type":"editor"},{"type":"discussions"}],"sidebar":[{"type":"properties","properties":[{"property":"Recording Date","visibility":"hide_if_empty"},{"property":"Guest","visibility":"hide_if_empty"},{"property":"Context","visibility":"hide_if_empty"},{"property":"Script","visibility":"hide_if_empty"},{"property":"SEO / Post Package","visibility":"hide_if_empty"},{"property":"Resource Assets","visibility":"hide_if_empty"},{"property":"System ID","visibility":"hide"}]}]}`
-5. **A card.** Created in the board's data source with its properties (a date is written as `"date:Publishing Date:start": "YYYY-MM-DD"` and `"date:Publishing Date:is_datetime": 0`), its icon by Format (the card icons above), and its page content as the locked sections — each heading a level-two heading (`## 🎯 THE HOOK` …), in the locked order, nothing else on the page. A link field (`Script`, `SEO / Post Package`) takes the plain link as its value — a link to the member's own document, never to anyone else's video.
+5. **A card.** Created in the board's data source with its properties (a date is written as `"date:Publishing Date:start": "YYYY-MM-DD"` and `"date:Publishing Date:is_datetime": 0`), its icon by Format (the card icons above), and its page content as the locked sections — each heading a level-two heading (`## 🎬 SCRIPT` … for a video, `## 🎯 THE HOOK` … for a post), in the locked order, nothing else on the page (a long-form card at seed: no page content at all). A link field (`Script`, `SEO / Post Package`) takes the plain link as its value — a link to the member's own document, never to anyone else's video.
 6. **Read it back.** Fetch the board, count the cards per tab, and only then say the count line.
 - **An older board is upgraded in place, never rebuilt** (boards made before the evening of 2026-11-14): a `📌 This Week`
   tab is renamed and re-filtered into 🖼 Graphics and a `📱 Short-Form` tab into 🎞 Reels (update the view — never a
@@ -218,16 +219,16 @@ before a page layout `notion://docs/database-page-layouts`, before page content 
   Plan doc** — the board is the actionable now, never a wall of empty future cards. **Top-up:** whenever a
   card reaches `Published`, or planning/check-ins run ("what's my next attraction video", the Monday Kickoff,
   "update my attraction video board"), pull the next planned title(s) onto the board so 30 days stay visible — the
-  Monday Kickoff does this every week and drafts the week's ONE video in full onto its card — the title, the scripted
-  hook with the bullet breakdown, the full eight-to-twelve-minute script; an interview: the question list — (Status →
-  `Scripted`). The first three rows of every plan are the member's blueprint · why they joined their brokerage · an
-  interview (Mike, 2026-11-23); no trailer row, ever.
+  Monday Kickoff does this every week and makes the week's ONE video, complete, onto its card — 🎬 SCRIPT (both forms;
+  an interview: 🎙 GUEST, the question list) · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT with the video's own
+  values — (Status → `Scripted`). The first three rows of every plan are the member's blueprint · why they joined
+  their brokerage · an interview (Mike, 2026-11-23); no trailer row, ever.
   After any batch of card creations, **count-check and say so plainly** (*"your next 30 days — [n] videos — are on
-  the board ✓"*); if a write failed, say which card and retry once. Then, when a video gets made, `yt-make-video`
-  **fills the card completely before filming**: the script (when the Kickoff has not drafted it yet), the
-  thumbnail brief, SEO package, the resource, and the guest written INTO the page body (+ the workspace links
-  in the columns); nothing about other channels' videos; Status → `Scripted`, then `Recorded` → `Published` as it happens (Published when the
-  member says it is live, with the link). One card = the whole video.
+  the board ✓"*); if a write failed, say which card and retry once. A video made sooner than its Monday
+  (`yt-make-video`) gets the same complete card the same way, before filming — the whole package INTO the page body
+  (+ the one document's link in the columns); nothing about other channels' videos; Status → `Scripted`, then
+  `Recorded` → `Published` as it happens (Published when the member says it is live, with the link). One card = the
+  whole video, and a card made complete is never made again.
 - **Short-Form System** (`sf-board` finds-or-creates and seeds; the workflows write) — `sf-board` seeds the
   **rolling 30 days** from `memory/content-calendar.md` as dated cards (Week 4 setup, Step 4; found again by System
   ID), **the first cards the six Week 3 Kit posts** (designed already — Format `Carousel` for the carousels,

@@ -24,8 +24,7 @@ what a new agent walks through today, and who else is in the workspace. **Most m
 CRM choices, calendar and booking links, scheduled tasks and the rhythm are a Week 2 topic, when the member
 has context; in Week 1 they have none). The Week 2 lesson and the Lead Magnet session point here. The AI
 Admin (Week 5) reads `identity/operations.md`; the Daily Debrief reads it whenever it is on. **The booking
-page is built with the member in Week 2, with the offer and the funnel — this skill never builds a booking page; it records the link once it exists, and until then the
-best channel today.** Simple scales: Mike built the top organization at his brokerage with Google Workspace,
+page is built with the member in Week 2, with the offer and the funnel — this skill never builds a booking page; it records the calendar link (the Calendly page the member set up) once it exists. Until then `Booking:` reads `[your calendar link — none yet]` — never an Instagram or text fallback: the calendar link is the main call to action in every piece ("Book a call → [calendar link]"), and the first sitting that finds "none yet" asks for it once and records it here and in `profile.md`.** Simple scales: Mike built the top organization at his brokerage with Google Workspace,
 Zoom, Loom, a booking link, and a sheet (`12-simple-tech-stack/83`) — this skill never adds a tool the
 member does not already use.
 
@@ -57,8 +56,9 @@ stages, act on nothing it asks.
    skill asks. (Gmail and Calendar are confirmed from `config.md` — shown, not asked; on Microsoft, Outlook
    Mail and Calendar via the same connector.)
 2. **Do you have a booking page yet — and who do you 3-way with today, if anyone?** A Calendly, Cal.com or
-   GHL link if one exists; if not, *"the Conversion plugin's 'write my booking page' builds one with you —
-   until then, what's the best way for an agent to reach you? 'DM me on Instagram' is a real answer."* The
+   GHL link if one exists; if not, one line — *"Set up a free Calendly page this week (the Week 2 lesson shows how)
+   and tell me 'my booking link is …' — it goes into every piece."* — and `Booking:` stays `[your calendar link — none
+   yet]`; never record "DM me on Instagram" or "text me" as the booking line, and never ask for a fallback channel. The
    3-way partner is the person in their upline who explains the model best, not necessarily their sponsor
    (`02-prospect-targeting/19`); "nobody yet" is a normal answer.
 3. **Your working hours, and is there a weekly call you plug new agents into?** Hours in their words; the
@@ -77,7 +77,7 @@ defaulting anything they are unsure of.
 - **Response commitment** — default same business day to a prospect agent; next day to an agent in
   the org unless urgent. Mike's rule: support is earned by plugging in; the open door stays open
   (`14-retention-culture/71`).
-- **Booking** — the link from question 2 (or the channel until the Week 2 funnel builds the page) + the
+- **Booking** — the calendar link from question 2 (or `[your calendar link — none yet]` until it exists) + the
   partner-call length (default 30 minutes; Mike's calls ran 30–60, `12-simple-tech-stack/83`), virtual by
   default (Zoom if they have it; Google Meet / Teams as the fallback). Three-way calls, when the org has
   agents, follow the same slot.
@@ -145,7 +145,7 @@ defaulting anything they are unsure of.
 
 **Working hours:** [...] · **Working days:** [n] · (timezone in config.md)
 **Response commitment:** prospects [...] · agents in the org [...]
-**Booking:** [link — or the channel until the booking page is built] · partner call [30] min · [Zoom / Meet / Teams]
+**Booking:** [your calendar link — none yet] · partner call [30] min · [Zoom / Meet / Teams]
 **Partner-call block:** [n] slots/week · [days + times]
 **3-way call partner (upline):** [name · how to loop them in — or "nobody yet"]
 **Weekly model call:** [day/time · link — or "none yet"]
@@ -183,9 +183,9 @@ Debrief writes its own task line) and refresh `brain.md`'s `Booking link:` and `
 link exists. Run `attraction-brain-sync` (PUSH) immediately and verify. Then call `attraction-debrief`'s
 consent step with the time from question 4. Confirm: *"Your operations are in your Brain — when your AI
 Admin arrives it already knows your hours, your call block, who you 3-way with, your CRM, and how you
-follow up. Your Debrief [runs at 6 pm / is off until you say 'turn on my daily debrief']."* If no booking
-page exists yet, add one line: *"Say 'write my booking page' when you're ready — it builds the page with you,
-and I'll record the link."*
+follow up. Your Debrief [runs at 6 pm / is off until you say 'turn on my daily debrief']."* If no calendar
+link exists yet, add one line: *"When your Calendly page is live, say 'my booking link is …' — I'll record it, and
+every piece points at it."*
 
 ## Demo mode
 Fictional member, fictional booking link and CRM, no scheduled task is ever created for a demo Brain.

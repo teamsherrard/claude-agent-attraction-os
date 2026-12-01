@@ -18,7 +18,7 @@ partner; his doctrine is the source of truth, and §0 is its newest page).
 
 ## 0. Mike's rulings, 2026-11-23 (they win over every line below and over any older line anywhere in this plugin)
 1. **No channel trailer. Anywhere.** Not in the first videos, not on the board, not in the Game Plan, not on the
-   Channel Page (eight pieces, never a ninth), not in setup's close. ("You may not even be able to add one until you
+   Channel Page (six pieces since 2026-12-01, never a seventh), not in setup's close. ("You may not even be able to add one until you
    have 12 videos.") Every older "trailer" line, row, card, piece or phrase is retired; `yt-make-video: my channel
    trailer` is never said.
 2. **The first three videos, exactly — never three announced and four listed:** (1) **THE BLUEPRINT** — the
@@ -58,6 +58,55 @@ partner; his doctrine is the source of truth, and §0 is its newest page).
    never a channel; the progress line says "what agents search for", never "which channels work"). `yt-research` and
    `yt-outliers` keep their under-the-hood read for the titles and the blueprint's topic, printed as the topic and
    the title only.
+8. **Mike's second review, 2026-12-01 ("let's get it right this time") — five rulings, binding like the seven above:**
+   - **The calendar link is the call, everywhere.** "We've already shown them how to set it up in Calendly." Every
+     copy-and-paste piece says **"Book a call: [the calendar link]"** — the channel description, the links, every
+     video's description line 1, every pinned comment, every spoken call line points at it. **"Message me on
+     Instagram", "DM me" and "text me" NEVER appear as a call to action** — a `Booking:` value in the Brain that is a
+     channel instead of a link (the Brain template's old placeholder) is read as EMPTY, never copied, spoken or pasted.
+     A Brain with no calendar link → **the ONE allowed extra line**, stated at the start of setup's channel step, the
+     only exception to the one-question rule (a fact the Brain cannot hold): *"One thing I need from you: your
+     calendar link (the Calendly page you set up) — paste it here and it goes into every piece."* The answer is written
+     to `identity/operations.md → Booking:` and `identity/profile.md → Booking link / primary CTA:` (and `brain.md`'s
+     Quick reference) through the Brain's operations skill or directly in their locked shape, pushed, and the step
+     continues. No link after the line → the call is left out, never a channel in its place.
+   - **The channel description in Mike's shape, ≤ 1,000 characters (YouTube's limit), ONE box:** an introduction to
+     the agent first (credibility, edification — who they are, years, market, what they have built, from `profile.md`
+     · `journey.md` · `proof.md`), THEN who they help (the agents, in plain words), THEN what the channel gives (the
+     four pillars in one natural sentence), THEN the guide and the call at the end as help, not a pitch — natural,
+     interesting, value-first, "less of a sales pitch", not all about the niche. The locked skeleton and the one
+     example live in `launch-agent-attraction-youtube` Step 4 and `shared/doc-format.md`'s Channel Page band.
+   - **Links — exactly three, this order, these titles:** "Book a call" → the calendar link · "Free guide" → the
+     lead magnet's page · "Instagram" → the Instagram link. Never reworded, never a fourth.
+   - **The default video description is DROPPED.** The Upload-defaults piece is removed everywhere (setup, the
+     Channel Page document, Support); the Channel Page's "to paste today" is **TWO pieces** — the description, the
+     links; every video's description comes with its own package. The Channel Page holds six pieces (the
+     description · the links · the keywords · the four playlists · the banner · the spoken lines).
+   - **Names:** a person is named only from the member's OWN Brain rows (`organization.md`, `proof.md`, an idea or
+     pipeline row the member entered) — **never a template example**: a row inside an HTML comment, an "e.g." line, a
+     bracketed placeholder or any name the Brain template shipped is not a person (the Game Plan once named the
+     template's example row as a real guest). When named, **one clause says where from** ("from your organization
+     list" · "from your wins on file" · "the guest you saved"); otherwise "an agent you'll name" in prose and the slot
+     title "A conversation with an agent — guest to be named". A Top-50 prospect is still never put on the plan by
+     the plan itself.
+   - **The video package — ONE document per video, and the card**, in this order: **(a) THE SCRIPT** in both forms
+     (the bullet breakdown with the scripted hook word for word, the full 8–12-minute teleprompter script) · **(b) THE
+     OPTIMIZATION** (the title + two spares; the description — line 1 the call with the calendar link, line 2 the free
+     guide with its link, then the body, the chapters, the disclosure block; the tags; the pinned comment) · **(c) THE
+     THUMBNAIL** (three directions for Higgsfield — the words on it, the expression, the backdrop — and the one to
+     make first). **NOTHING ELSE on the member's page:** no "ASSETS & NOTES — extra footage to film" (no door hangers,
+     no B-roll shopping list — "it just gets in their way"), no "your first Short / clip it from the video"; filming
+     notes = one line at most (where, what to wear), only when the Brain holds a filming window. **Optimization and
+     thumbnail are IN the package — never a separate step the member has to ask for.** The sitting hands over the
+     first video's COMPLETE package; the Monday Kickoff delivers the complete package for each week's video; "make my
+     attraction video: [title]" produces the complete package for a named video in one chat. The member can say
+     **"edit my script: [what to change]"** (one targeted change, the document re-saved) and **"bullets only"** (the
+     breakdown alone) — both named once, in setup's close. The old split (the script here, "say 'make my attraction
+     video' for the thumbnail and the title") is gone. An interview week's package = the same document, its PART 1
+     THE GUEST: the question list + the invite (no script), then the optimization and the thumbnail brief. **The
+     card carries the same three parts and nothing else** — 🎬 SCRIPT (🎙 GUEST for an interview) · 🔍 OPTIMIZATION ·
+     🖼 THUMBNAIL · ✅ PUBLISH IT; the old 🎯 THE HOOK, 🧲 THE RESOURCE and 📋 ASSETS & NOTES sections are gone, and a
+     card is EMPTY at seed.
 Interpretations the coordinator flagged to the owner: one upload a week on the 8-video cycle — the tactical videos
 fully scripted, the interview when there is a guest; "competition analysis" = the member-facing section, not the
 research itself. The 0.43.0 rulings stand (one workflow — the Monday Kickoff with the month's review inside it on
@@ -91,7 +140,8 @@ skill carries:
 - **The video structure:** hook in the first 10 seconds → the resource CTA inside minute one → value → the call
   CTA a third to halfway in → payoff → the next video (§8).
 - **The two CTAs — the guide and the call — in the call-to-action law's shape** (§10; rules #14 and #15), never the
-  brokerage name. The call line first in the description, the guide's funnel URL second.
+  brokerage name. The call line first in the description — "Book a call: [the calendar link]" (§0.8) — the guide's
+  funnel URL second.
 - **Titles from the formulas, thumbnails bold and simple, 3–5 words that differ from the title** (§9).
 - **Playlists per lane (one per bucket), always point to the next video** (§11).
 - **Correct drift kindly:** waiting for perfect, all-brokerage channels, no CTA, "join me at [brokerage]" as the
@@ -123,7 +173,7 @@ Every public skill reads that first line; the fields below it are opened only wh
   member is never told to paste a block that still holds that bracket — the three channel pieces are shown to
   READ, not to paste — and the one line is the close's first win, in place of a separate compliance line: *"**Your
   first win this week:** say 'paste my compliance link' — two minutes — then 'repair my channel for agents', and I
-  put your brokerage's wording into your three pieces for you to paste."* A skill running inside another skill's
+  put your brokerage's wording into your two pieces for you to paste."* A skill running inside another skill's
   sitting stays silent — that sitting's close says the one line. Never a hand-off to the compliance skill in the
   middle of a flow, never "before I write anything…", never the line twice.
 - **`set`** → apply every rule; remind once, at the close, in fixed words: *"One thing: check this wording with
@@ -143,9 +193,10 @@ What "apply" means here (the Brain plugin's compliance doctrine is the source; i
   Testimonial and interview-guest consent on file. The Meta "Employment" note on anything that becomes an ad.
 - Former brokerages never named in the member's story. Targeting never by a protected characteristic.
 - Append the compliance stamp (section 9 of the Brain plugin's compliance doctrine) to every public-facing package.
-  **A description's first three lines are always: line 1 the call with the booking link, line 2 the guide, line 3
-  the compliance and contact line** (the brokerage name and license display, then the contact line); the full
-  disclosure block is always the LAST block of a description.
+  **A description's first two lines are always: line 1 the call with the calendar link ("Book a call: [the
+  calendar link]"), line 2 the guide** — then the body; no contact line, no phone, no email, no social handle, no
+  "find me on …" (Mike, 2026-12-01); the full disclosure block (the brokerage name and license display) is always
+  the LAST block of a description and the only place the brokerage appears.
 If something is risky, rewrite or flag it — never ship it.
 
 ## 4. How we speak to the member (plain, warm, never technical)
@@ -164,8 +215,11 @@ note and document):** "your Game Plan" ("your YouTube Game Plan" the first time;
 name) · "your Channel Page" (never a kit) · "your four pillars" (Mike's word, §0.3 — never "your three topics") and
 "a topic video" (a video from the niche or the struggling-and-new-agents pillar) · "your blueprint" (the first
 video) · "your interviews" · "your model videos" · "your eight-video plan" · "your pace" · "your filming day" · "your
-hook, scripted word for word", "your breakdown", "your full script" (§0.6 — the two forms of one video) · "your title
-and description" · "your thumbnail sheet" (made into a thumbnail in Higgsfield) · "your content board" and "its
+hook, scripted word for word", "your breakdown", "your full script" (§0.6 — the two forms of one video) · "your
+package" (§0.8 — the ONE document a video gets: the script in both forms, the title and description, the thumbnail
+brief) · "your title and description" · "your thumbnail brief" (three directions, made into a thumbnail in Higgsfield;
+"your thumbnail sheet" was retired on 2026-12-01 — one name, and it is the file's own) · "your calendar link" (the
+call — the Brain's field is `Booking:`) · "your content board" and "its
 card" · "your month by pillar" · "your Monday Kickoff", "your Monthly Channel Review" (it runs inside the Kickoff on
 the first Monday) — never "your two workflows" · "your AI Editing Studio" (rule #22).
 **Never in front of the member:** lane, bucket, a content pillar's name (Authority · Perspective · Story · Proof ·
@@ -273,12 +327,16 @@ empty — never "Book your next agent interview", never a to-do in place of a ti
 its calendar row's own dates, mapped from the Game Plan calendar
 (`${CLAUDE_PLUGIN_ROOT}/skills/yt-board/references/thirty-day-mapping.md`) and kept full by the Monday Kickoff; the
 90-day backlog stays in the plan; nothing is carded without a date. **Every long-form card page follows the spec's
-locked layout, in this order, a section replaced in place and never stacked:** 🎯 THE HOOK · 🎬 SCRIPT · 🖼 THUMBNAIL
-BRIEF · 🔍 SEO PACKAGE · 🧲 THE RESOURCE · 🎙 GUEST · 📋 ASSETS & NOTES · ✅ PUBLISH IT · 📊 AFTER IT'S OUT (the headings
+locked layout, in this order, a section replaced in place and never stacked (Mike, 2026-12-01 — the card carries
+the package and nothing else):** 🎬 SCRIPT (an interview card: 🎙 GUEST in its place — the question list and the
+invite) · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT — SIX STEPS IN YOUTUBE STUDIO · 📊 AFTER IT'S OUT (the headings
 are the shared spec's labels on the card; in chat, in a note and in a document the member's words are used — rule
-#24). A card seeded from the calendar holds 🎯 THE HOOK and 📋 ASSETS & NOTES (the brief) only; the Monday Kickoff
-fills the rest — 🎬 SCRIPT with the video IN FULL, both forms (§0.6) — and lays down the six publish boxes;
-`yt-make-video` fills them with the video's own values, and "my video is published" moves the card to `Published`.
+#24). The old 🎯 THE HOOK, 🧲 THE RESOURCE and 📋 ASSETS & NOTES sections are gone ("it just gets in their way"), and
+🖼 THUMBNAIL BRIEF / 🔍 SEO PACKAGE are renamed; an older card's old sections are left alone and never refreshed. **A
+card seeded from the calendar is EMPTY** — its two dates and its title, nothing on the page; the Monday Kickoff (or
+setup's close, "make my attraction video") fills the three sections with the video's one document, `Video — [title]`
+— PART 1 → 🎬 SCRIPT, PART 2 → 🔍 OPTIMIZATION, PART 3 → 🖼 THUMBNAIL — and lays down the six publish boxes with the
+video's own values; "my video is published" moves the card to `Published`.
 **No reference videos (Mike, 2026-11-23 — §0.5):** the owner's 2026-11-15 reference-video rule is reversed — no card
 carries another channel's video, no `Reference Video` section or column is written, no search is run for one; an
 older card's reference section is left alone and never refreshed, and never mentioned. **The publish checklist (the owner, 2026-11-14):** ✅ PUBLISH IT is
@@ -308,17 +366,20 @@ two steps in one reply.
 **The welcome** names Week 5 and the five steps — and only the files that are really on file (the offer · the guide
 · the bios; a missing one is never claimed); the usage tip, in a fresh session, in plain words ("leave the effort
 setting on Medium — the picker beside the model name"). Then:
-1. **The channel page** — the document "Channel Page — [Name]" (to the member "your Channel Page", never a kit): eight
-   pieces in Studio's order (no trailer piece — §0.1), saved first; **the chat shows only THE THREE TO PASTE TODAY**
-   (the description with the about section · the links · the upload defaults) and one line about the rest ("walk me
+1. **The channel page** — **first, the calendar link when the Brain holds none (§0.8)**: the one extra line, the
+   answer written to the Brain, then the step. The document "Channel Page — [Name]" (to the member "your Channel
+   Page", never a kit): six
+   pieces in Studio's order (no trailer piece — §0.1; no upload-defaults piece — §0.8), saved first; **the chat shows
+   only THE TWO TO PASTE TODAY** (the channel description, one box, ≤ 1,000 characters in Mike's shape · the links —
+   exactly three: Book a call · Free guide · Instagram) and one line about the rest ("walk me
    through my channel page" takes them one at a time). The playlists are the four pillars' (§0.3). **Where each
    piece goes is YouTube Studio's own path, checked 2026-11-21, the same in every file:** the description, the links,
-   the banner and the picture under Customization → Profile, saved with Publish (top right); the default
-   description under Settings → Upload defaults, saved with Save (YouTube applies it only to videos uploaded from a
-   computer's browser). **Compliance
-   `unset` → the three are shown to READ, not to paste** (rule #3). The about section opens with the kit's chapter 6 YouTube bio (confirm; refresh only
+   the banner and the picture under Customization → Profile, saved with Publish (top right); the keywords under
+   Settings → Channel, saved with Save. **Compliance
+   `unset` → the two are shown to READ, not to paste** (rule #3). The description opens with the kit's chapter 6 YouTube bio as its first sentence (confirm; refresh only
    when the offer, the proof or the funnel URL changed; write back inside `identity/profiles.md → ## YouTube` only);
-   the links are the booking line first, the guide's funnel URL second, one social; the spoken lines are the kit's
+   the links are "Book a call" → the calendar link, "Free guide" → the guide's page, "Instagram" → the Instagram
+   link; the spoken lines are the kit's
    CALLS TO ACTION table verbatim (rule #17); **the banner is the Week 3 brand kit's** (`banner-youtube.png` in the
    Brand folder — found → one line; not found → one line naming "make my brand kit", plus the short words; never a
    new brief — rule #18). A member starting fresh is told, in one stated line, how to create the channel. No Starter
@@ -344,27 +405,31 @@ setting on Medium — the picker beside the model name"). Then:
    "Say Yes" (rule #21); provision the Kickoff on the Yes (the month's review rides inside it — `Monthly review
    task: inside kickoff`); record every line in the config block; never claim a schedule that did not save; never a
    menu, never created without a Yes; anything else but a Yes → `Monday Kickoff task: later` and the journey carries on.
-5. **The first video — SCRIPTED IN FULL, then said as "Step 5 of 5"** (§0.6): the blueprint — the first row of the
-   plan for every member (no trailer, §0.1) — written by `yt-script`'s full mode inside the close, both forms (the
-   breakdown with the hook word for word, the full 8–12-minute teleprompter script), saved in the video's folder
-   and on its card; handed over with its exact title, the script's link, its recording and publishing days, the
-   phrase for the thumbnail sheet and the title and description ("make my attraction video: [title]" — the script is
-   already written, so it adds only those), the Monday the Kickoff starts drafting — **said only when the Kickoff was
+5. **The first video — the COMPLETE package, then said as "Step 5 of 5"** (§0.6, §0.8): the blueprint — the first
+   row of the plan for every member (no trailer, §0.1) — written by `yt-script`'s full mode inside the close, which
+   produces all three parts in ONE document (the script in both forms — the breakdown with the hook word for word,
+   the full 8–12-minute teleprompter script; the title and description; the thumbnail brief for Higgsfield), saved in
+   the video's folder and on its card; handed over with its exact title, the package's link, its recording and
+   publishing days, the two phrases in one line ("edit my script: [what to change]" · "bullets only"), the Monday
+   the Kickoff starts delivering each week's package — **said only when the Kickoff was
    switched on** (its task line holds a task id; never on a demo Brain, never when the card got no Yes — rule #21)
-   — and the editing next step in its fixed words, stated, never hedged (rule #22).
+   — and the editing next step in its fixed words, stated, never hedged (rule #22). Never the old split ("say 'make
+   my attraction video' for the thumbnail and the title and description") — they are in the package.
 **Each reply is one step and short — about 120 words outside the copy blocks for the question, proposal, hand-over and board replies; the welcome, the Channel Page message and the close run as printed — with at most ONE caveat line in the whole sitting** (rule
 #24). **The close** is a fixed, visible step, in this order (2026-11-21): the win line for Step 4 of 5 (only when
 the workflows got their Yes) · the first video as Step 5 of 5 · **what you did today** (the member's own decisions,
 each line beginning "You") · the Board-and-Book line from the sitting's closing push, both links handed over —
 "here they are" (rule #20) · at most three short numbered next steps — **first, always, THIS WEEK: the ONE video to
-film** (§0.6 — *"**This week:** film '[title]' — on your phone, in Instagram's free Edits app: it has a teleprompter —
-paste the full script, press record, read."*; never a batch, never "script my first three videos"), then **the
+film** (§0.6, §0.8 — *"**This week:** film '[title]' — on your phone, in Instagram's free Edits app: it has a
+teleprompter — paste the full script, press record, read. Your title and description are in your package; make your
+thumbnail in Higgsfield from the brief."*; never a batch, never "script my first three videos"), then **the
 channel win** only when one is due (compliance `unset` → rule #3's line; the channel not created → create it and
-bring the link; the three pieces not pasted → paste them; nothing due → no second step), then **the interview** —
-the third video (*"your third video is an interview with [first name] — say 'set up an agent interview' and I write
-your question list."* only when the plan named a guest from the Brain; nobody on file → *"…an interview with anyone
-successful in your upline, downline or brokerage — name them and say 'set up an agent interview'; I write your
-question list, no script."* — §0.4) · one plain line for later —
+bring the link; the two pieces not pasted → paste them; nothing due → no second step), then **the interview** —
+the third video (*"your third video is an interview with [first name] — from your organization list — say 'set up an
+agent interview' and I write your question list."* only when the plan named a guest from the member's own Brain rows,
+with its source clause (§0.8); nobody on file → *"…an interview with someone successful in your upline, downline or
+brokerage — you name them: say 'set up an agent interview' and I write your question list, no script."* — §0.4) ·
+one plain line for later —
 "connect my YouTube numbers", never a fourth step (rule #25) · the compliance line, once, only when the status is
 `set` (on `unset` it IS the first win above and is never said a second time) — and nothing after it. A member who leaves resumes at the next step from
 the `Setup:` stamp in `identity/channel.md`; "start over" runs the whole journey again — it keeps and STATES what the member already decided (the channel, or
@@ -393,7 +458,8 @@ Every ask this plugin writes uses one of exactly two comment keywords, both set 
 `PARTNER`, `SCALE`, `GROWTH` and every other default or invented keyword are **retired** (2026-11-14) — never
 proposed, never written, never a third variant; this sentence is the only place they are named.
 **Every video carries two CTAs and only two:** the **resource** = the Week 2 guide (inside minute one), and the
-**call** = the booking link, on description line 1, in the call-to-action law's shape (rule #15). Every title,
+**call** = the calendar link (`identity/operations.md → Booking:` — "Book a call: [the calendar link]", §0.8; never
+a social channel, never "DM me"), on description line 1, in the call-to-action law's shape (rule #15). Every title,
 description, pinned comment and script CTA reads the register first (rule #15). When `offer.md` holds no `Comment
 keyword:` (the member skipped the Week 2 sitting), the ask is GUIDE alone and one warm line names "build my partner
 offer"; when there is no guide either, the call alone — until the Starter Resource exists, which `yt-leads` builds
@@ -423,7 +489,10 @@ words, never the structure:
   (§10) are adapted into this shape, in the member's voice — never pasted; the member's own primary CTA from the Brain
   wins when it already carries the shape.
 The spoken call line, the pop-up and the end card are the kit's CALLS TO ACTION table's, verbatim (rule #17) — the same
-words on every video; the guide is the early ask on every video (rule #14).
+words on every video; the guide is the early ask on every video (rule #14). **"[the call]" is always the calendar
+link (§0.8):** in a pasted piece it is written "Book a call: [the calendar link]"; spoken, it points at the link in
+the description. "Message me on Instagram", "DM me" and "text me" are never the call — a kit line that says so is
+rewritten to the calendar link and the member is told in one line why.
 
 ## 16. Scalable by design (the Brain doctrine §10e — Mike, 2026-11-10)
 
@@ -464,17 +533,19 @@ the YouTube one included. So:
 
 ## 18. Thumbnails are made in Higgsfield; the banner comes with the brand kit (the owner, 2026-11-14)
 
-**Thumbnails.** The cohort's members make their thumbnails in **Higgsfield**. `yt-thumbnail` writes ONE sheet, in
-ONE shape (`shared/doc-format.md`, the Thumbnail Sheet skeleton — the same block in the skill, in the Kickoff Brief
-and on the card): for each of the three directions, **the image prompt to paste** (the scene, the member's
+**Thumbnails.** The cohort's members make their thumbnails in **Higgsfield**. `yt-thumbnail` writes ONE brief, in
+ONE shape — **THE THUMBNAIL, the third part of every video's package (§0.8)** — the same block in the package's
+document and on the card: three directions — the words on it, the expression, the backdrop — and the one to make
+first; for each, **the image prompt to paste** (the scene, the member's
 expression, the background, the brand's colours in plain words, a 16:9 frame at 1280×720 with clear space where the
 words go), **which of the member's own photos to upload**, and **the 3 to 5 words to add**. One line of why for
 each direction stays in the chat; the scoring is silent — a member never reads a score, a criterion or a rubric,
-and none of it goes on the sheet. The member-facing line: *"Take this to
+and none of it goes on the brief. The member-facing line: *"Take this to
 Higgsfield, where you make your thumbnails: upload your photo, paste the prompt, add the words. Drop the finished
-thumbnail into this video's folder and say 'my thumbnail is done'."* **A thumbnail sheet is never pasted anywhere
+thumbnail into this video's folder and say 'my thumbnail is done'."* **A thumbnail brief is never pasted anywhere
 else** — no design project, no design canvas. This plugin writes words and prompts, never images; finished
-thumbnails land in the video's own folder next to the sheet.
+thumbnails land in the video's own folder next to the package. (To the member "your thumbnail brief" — "your
+thumbnail sheet" was retired on 2026-12-01.)
 
 **The banner.** The channel banner is NOT written here and gets no new brief: the Week 3 brand kit already made it
 (the canonical file `banner-youtube.png` in the member's Brand folder; `identity/brand-visual.md → ## Final kit`
@@ -508,8 +579,9 @@ the sitting** (`channel.md → Filming day:` comes first — the member's filmin
 setup, or their answer to its one question; then `identity/operations.md`'s filming window or batch day; none on
 file → the Saturday after next), **its
 Publishing Date two days after that, and every later row follows from it** — a card never says "record today". Week
-1's video is made by the phrase setup hands over ("make my attraction video: [title]"); the Monday Kickoff starts
-drafting at its own next run — the Monday after the sitting — with the next video on the plan that is not made yet.
+1's video is handed over COMPLETE at setup's close (§0.8 — its package: the script in both forms, the title and
+description, the thumbnail brief); the Monday Kickoff starts at its own next run — the Monday after the sitting — and
+delivers the next video on the plan that is not made yet as the same complete package.
 **To the member it is "your pace"** — every member line says "pace", never "cadence" (2026-11-21); the one phrase that changes it, the same in every file, is "change my YouTube pace" ("go to two videos a week" does the same). The cadence is anchored once as `Cadence:` in `identity/channel.md → ## Game Plan anchors` and read
 there — never assumed; the short-form cadence line (`identity/publishing.md`, `identity/content-pillars.md`) is never
 read as the YouTube cadence. The board carries four or five cards at one a week, eight or nine at two (rule #11).
@@ -558,7 +630,7 @@ Monday Kickoff" (its first-Monday review "your month reviewed") and never "your 
 
 | Workflow | Task id | Owner | Switched on | When |
 |---|---|---|---|---|
-| Monday Kickoff — this week's video drafted in full onto its card — the whole video, both forms: the breakdown with the scripted hook and the full teleprompter script (an interview: the question list) — with the brief, the thumbnail sheet and the title and description, into the Brain and the video's folder; the board topped up to 30 days; on the first Monday of the month the Monthly Channel Review inside the same run (`yt-triggers`'s prompt: what went out in the month, which videos brought agent conversations, the one next step, the move to two a week when due; a member with nothing published gets the short review; the month's Studio screenshots used when on record; each published card's 📊 AFTER IT'S OUT; a dated YouTube block in the Brain's performance ledger — `Monthly review task:` = `inside kickoff` or `paused`); a note of at most seven lines | `attraction-monday-kickoff` | `yt-briefing` | at setup, with the member's Yes on the workflows card | Mondays, the member's hour (default 9:00 am) |
+| Monday Kickoff — this week's video delivered as its COMPLETE package (§0.8) onto its card and into the video's folder as ONE document: the script in both forms (the breakdown with the scripted hook and the full teleprompter script; an interview: the question list and the invite, no script), the optimization (the title and two spares, the description with the calendar link on line 1 and the guide on line 2, the tags, the pinned comment) and the thumbnail brief for Higgsfield — nothing else on the page; the content-log row at `Scripted`; the board topped up to 30 days; on the first Monday of the month the Monthly Channel Review inside the same run (`yt-triggers`'s prompt: what went out in the month, which videos brought agent conversations, the one next step, the move to two a week when due; a member with nothing published gets the short review; the month's Studio screenshots used when on record; each published card's 📊 AFTER IT'S OUT; a dated YouTube block in the Brain's performance ledger — `Monthly review task:` = `inside kickoff` or `paused`); a note of at most seven lines | `attraction-monday-kickoff` | `yt-briefing` | at setup, with the member's Yes on the workflows card | Mondays, the member's hour (default 9:00 am) |
 
 The weekly numbers are the member's on demand ("how did my video do", "which videos brought me agents" —
 `yt-analytics`), never a scheduled report. The rules every task obeys:
@@ -735,7 +807,7 @@ or "select all that apply", this rule wins.
 The simulated Week 5 sitting printed about 2,300 words before the Yes, five bullets of caveats, dates that made no
 sense and three different "kits". So, in every skill of this plugin:
 - **Short on screen; the documents hold the detail.** Inside setup each reply is ONE step, about 120 words outside
-  the three paste-today blocks (the only copy blocks — never cut, never counted) — the welcome, the Channel Page
+  the two paste-today blocks (the only copy blocks — never cut, never counted) — the welcome, the Channel Page
   message and the close are the exceptions and run as printed: the Game Plan hand-over is two
   lines pointing at the document, the board is three short lines, the card is its own message — and every
   step ends on its stop line (rule #23). Everywhere
@@ -762,12 +834,17 @@ sense and three different "kits". So, in every skill of this plugin:
   Its export keeps the file name `channel-kit-YYYY-MM-DD.txt` and the `Setup:` stamp keeps the value `kit done`;
   neither is ever shown to the member.
 - **The member's words, in every sentence they read or hear** — rule #4 has the list and the words that are never
-  said; also "your eight-video plan" (never "the 3-1-4 cycle"), "your month by topic" (never "month by lane") and
-  "your thumbnail sheet" (never "thumbnail brief"). **Machine names stay as they are until they are renamed in
-  every file at once:** the card headings on the board (🎯 THE HOOK · 🖼 THUMBNAIL BRIEF · 🔍 SEO PACKAGE …) are the
-  shared spec's, the saved documents keep their file names (`Thumbnail Brief — …`, `SEO Package — …`), and the
-  Brain's fields keep theirs (`Cadence:`, `Bucket`, `Lane`); the sentences around them — in chat, in a note and in
-  the printed text of a document — use the member's words. **"Lane" is never printed, the Game Plan document
+  said; also "your eight-video plan" (never "the 3-1-4 cycle"), "your month by topic" (never "month by lane"),
+  "your package" (the one document a video gets — §0.8) and "your thumbnail brief" ("your thumbnail sheet" was
+  retired on 2026-12-01, when the brief became the third part of the package). **Machine names stay as they are until
+  they are renamed in every file at once:** the card headings on the board (🎬 SCRIPT · 🔍 OPTIMIZATION · 🖼 THUMBNAIL ·
+  ✅ PUBLISH IT — renamed with the package on 2026-12-01) are the shared spec's, the video's one saved document is
+  `Video — [title]`
+  (`launch-agent-attraction-youtube/references/drive-structure.md`; the older `Script`, `SEO Package — …`, `Thumbnail
+  Brief — …`, `Interview Prep — …` and `Kickoff Brief — …` are retired — an older folder that holds them is read, never
+  rewritten), and the
+  Brain's fields keep theirs (`Cadence:`, `Bucket`, `Lane`, `Booking:`); the sentences around them — in chat, in a
+  note and in the printed text of a document — use the member's words. **"Lane" is never printed, the Game Plan document
   included** (2026-11-21: its `Kind` column reads Topic · Interview · Model — no trailer row since 2026-11-23, §0.1).
 - **Dates a person can act on.** No card and no row is dated the day of the sitting (rule #19); a date in a
   document or a line the member reads is written in words ("Sat, Nov 28").

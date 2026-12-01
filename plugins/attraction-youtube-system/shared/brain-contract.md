@@ -86,6 +86,22 @@ found by `Workspace ID` in `config.md`, then the marker, never by name) → `01 
   reference-video rule is reversed — no column, no cell, no card section, no link); no competitor's channel or video
   in anything the member reads; one video a week scripted IN FULL — both forms (the breakdown with the hook word for
   word, the 8–12-minute teleprompter script); "script my first three videos" and its First Batch sheet retired.
+- **Mike's rulings of 2026-12-01 (house rules §0.8) bind them too:** **the call is the calendar link** —
+  `identity/operations.md → Booking:`, written "Book a call: [the calendar link]" in every pasted piece; a `Booking:`
+  value that is a channel instead of a link ("DM me on Instagram", "text me" — the Brain template's old placeholder)
+  is EMPTY and is never copied, spoken or pasted; setup asks for the link in its one allowed extra line when the
+  Brain holds none and writes it (the "also writes" exception below) · **a person is named only from a row the
+  member entered** — never a template example (a row inside an HTML comment, an "e.g." line, a bracketed placeholder
+  or any name the Brain template shipped is not a person) — and carries the clause saying where from ("from your
+  organization list" · "from your wins on file" · "the guest you saved") · **the Channel Page holds six pieces and
+  TWO are pasted today** (the description in Mike's shape, ≤ 1,000 characters, and the three links "Book a call" ·
+  "Free guide" · "Instagram") — no Upload-defaults piece, no `## Upload defaults` block in `channel.md` · **ONE
+  document per video — the package**: the script in both forms, the optimization (the title and two spares, the
+  description with the calendar link on line 1 and the guide on line 2, the tags, the pinned comment), the thumbnail
+  brief (three directions for Higgsfield); nothing else on the page — no "ASSETS & NOTES", no "first Short"; an
+  interview's PART 1 is THE GUEST (the question list and the invite, no script); the board card carries the same
+  three parts — 🎬 SCRIPT (🎙 GUEST for an interview) · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT — is EMPTY at
+  seed, and its old 🎯 THE HOOK, 🧲 THE RESOURCE and 📋 ASSETS & NOTES sections are retired.
 - **Content pillars** are locked OS-wide, by these exact names, in `identity/content-pillars.md` (written by the
   Short-Form System's `sf-gameplan`, inside `launch-agent-attraction-short-form`, in Week 4): **Authority · Perspective · Story · Proof ·
   Personality**. Every `content-log.md` row's Pillar column carries one of these five — never anything else. They are
@@ -102,7 +118,8 @@ found by `Workspace ID` in `config.md`, then the marker, never by name) → `01 
   interviews", "your model videos", "your pace" (house rule #4; 2026-11-21; 2026-11-23).
 - **The two CTAs** every video carries: the **resource** = the Week 2 guide (`memory/magnets.md → ## Current
   magnet`; its funnel URL on description line 2 and in the pinned comment; the spoken line may say "comment
-  GUIDE") and the **call** = the booking link on description line 1, in the call-to-action law's shape (the person ·
+  GUIDE") and the **call** = the calendar link (`identity/operations.md → Booking:` — "Book a call: [the calendar
+  link]"; never a social channel) on description line 1, in the call-to-action law's shape (the person ·
   their help · free · to run this — `house-rules.md` #15). **The two keywords** are the ones on
   `identity/publishing.md → Keyword:` (`GUIDE · [the offer's word]`); nothing else is ever proposed.
 - **The register:** `identity/offer.md`'s `Join-gated package allowed:` — `yes` or `unknown` → the join register;
@@ -154,7 +171,7 @@ found by `Workspace ID` in `config.md`, then the marker, never by name) → `01 
   line names "rebuild my kit" and the piece is built from the Brain's records meanwhile.
 - **The Week 3 brand:** `identity/brand-visual.md` (the Design Package status and the `## Final kit` lines — whether
   the brand kit is made, and with it the YouTube banner, the canonical file `banner-youtube.png` in `02 · Brand`,
-  which `launch-agent-attraction-youtube` looks for and points the member to; the colours and the photos a thumbnail sheet names).
+  which `launch-agent-attraction-youtube` looks for and points the member to; the colours and the photos a thumbnail brief names).
 - **The Week 4 short-form layer:** `identity/publishing.md` (`Keyword:` = `GUIDE · [the offer's word]` — the two
   keywords' single source; `Content board:` — the board's link; empty or a `not connected — …` note = not built yet; an older `declined YYYY-MM-DD` honoured silently; **the file itself absent** — the member skipped Week 4 — → the board's link is this plugin's own `Board:` line in `identity/channel.md`, the second place every reader looks; its cadence lines
   are short-form, never YouTube) · `identity/content-pillars.md` (the five content pillars, `The two CTAs:`; its
@@ -174,7 +191,8 @@ found by `Workspace ID` in `config.md`, then the marker, never by name) → `01 
   member's own ideas come first) · `memory/intel.md` (dated brokerage and industry news for model and Situation
   videos) · `memory/objections.md` (the questions Situation and Model videos answer) · `memory/top-50.md` and
   `memory/organization.md` (the interview guest lane; a Source of `youtube via comment on "[video]"` is the
-  attraction signal) · `memory/conversations.md` and `memory/pipeline.md` (read-only: which videos get named) ·
+  attraction signal — **only rows the member entered are people (Mike, 2026-12-01): a row inside an HTML comment, an
+  "e.g." line or a bracketed placeholder is the template's and is never read as a person; the same in `proof.md`**) · `memory/conversations.md` and `memory/pipeline.md` (read-only: which videos get named) ·
   `memory/scorecard.md` (Targets block and weekly rows — read only) · `memory/sales-funnel.md` (read-only, once the
   Conversion plugin exists) · `memory/list-growth.md` (the Lead Magnet plugin's — read-only: the list tool and the
   list's size; `yt-repurpose` writes an email only when there is a list) · the editor's own `editor/config.json` in
@@ -184,23 +202,30 @@ found by `Workspace ID` in `config.md`, then the marker, never by name) → `01 
   research skills only when `Live data: active` is already on file and the member is in the chat — **never a
   scheduled run, never setup**; connecting is the member's own step ("connect my YouTube numbers"). Not connected →
   what the member logs ("add my attraction Studio numbers"), said in one line.
-- Plus, by relevance, the workspace per the Brain's `drive-map.md`: `02 · Brand` (the brand kit — its YouTube banner `banner-youtube.png` is looked for, never rewritten — the Video Brand Kit, the member's photos a thumbnail sheet names),
+- Plus, by relevance, the workspace per the Brain's `drive-map.md`: `02 · Brand` (the brand kit — its YouTube banner `banner-youtube.png` is looked for, never rewritten — the Video Brand Kit, the member's photos a thumbnail brief names),
   `03 · Content/Long-Form` (what exists), `06 · Materials` (the brokerage deck for model content).
 
 ## What this plugin OWNS (writes)
 
 | File | Owner skill | Also writes (designated block / append only) |
 |---|---|---|
-| `identity/channel.md` | `launch-agent-attraction-youtube` (creates it: channel — with the `Filming day:` and `First full video:` lines —, positioning, lanes and playlists, the CTA line — the kit's two lines —, upload defaults, channel-page status, baseline, the `## In your words` entries, the `Setup:` stamp — `not started` only on a start-over) | `yt-board` → the `Board:` line of the `## Channel` block, and only when `identity/publishing.md` does not exist (the board link's second home) · `yt-gameplan` → the `## Game Plan anchors` block (`Cadence:` = one a week to start, the step-up named) and, only in the cases its own file names: the `Filming day:` and `First full video:` lines of `## Channel`, the `→` part of an `## In your words` entry, and a topic the member renamed in `## Lanes and playlists` · `yt-analytics` → the `Live data:` line and a **dated `## Performance` block appended** per deep dive (newest last; earlier blocks never edited) · `launch-agent-attraction-youtube` "repair my channel for agents" edits one block |
+| `identity/channel.md` | `launch-agent-attraction-youtube` (creates it: channel — with the `Filming day:` and `First full video:` lines —, positioning, lanes and playlists, the CTA line — the kit's two lines, the call pointing at the calendar link —, channel-page status with its three links, baseline, the `## In your words` entries, the `Setup:` stamp — `not started` only on a start-over; **no `## Upload defaults` block since 2026-12-01** — an older file's block is dropped on the next rewrite) | `yt-board` → the `Board:` line of the `## Channel` block, and only when `identity/publishing.md` does not exist (the board link's second home) · `yt-gameplan` → the `## Game Plan anchors` block (`Cadence:` = one a week to start, the step-up named) and, only in the cases its own file names: the `Filming day:` and `First full video:` lines of `## Channel`, the `→` part of an `## In your words` entry, and a topic the member renamed in `## Lanes and playlists` · `yt-analytics` → the `Live data:` line and a **dated `## Performance` block appended** per deep dive (newest last; earlier blocks never edited) · `launch-agent-attraction-youtube` "repair my channel for agents" edits one block |
 | `memory/interview-pipeline.md` | `yt-interview` (rows, Stage moves — `Booked` with the Recording date when the guest has picked one of the two times it stated; creates the file on first use if the Brain template lacks it) | `yt-gameplan` seeds candidate rows at Stage `Candidate`; `launch-agent-attraction-youtube` creates the empty file with the header; the Monday Kickoff (`yt-briefing`) appends `kickoff guide YYYY-MM-DD` to a row's Notes when it drafts the interview guide (never a Stage move); `yt-make-video` moves a row to `Published` |
 | `identity/profiles.md` — the **`## YouTube` section only** (confirm / refresh) | `lm-profiles` (the Lead Magnet plugin, Week 2) writes the channel bio inside the heading; `launch-agent-attraction-youtube` (Week 5, the channel page step) **confirms it, never rewrites by default**: the about section's entity line is the kit's chapter 6 YouTube bio; it refreshes the text only when the offer, the proof or the funnel URL changed since it was written (or when the heading still holds the placeholder line), shows the new text in chat as a copy block, writes back inside `## YouTube` only, keeps `lm-profiles`'s italic update line, and never renames, reorders or drops a heading; if neither `lm-profiles` (Week 2) nor `launch-agent-attraction-short-form` (Week 4) created the file, create it in the template's five-section shape with the other four sections on their placeholder lines | a later `lm-profiles` run may refine the text again inside the same heading; nobody else |
 | `memory/content-log.md` — **YouTube rows only** | `yt-script` (the row at `Scripted`) · **the Monday Kickoff** (`yt-briefing`, scheduled or on demand — this week's row at `Scripted` when it drafts the video's start; `yt-script` updates that same row, never a second) · `yt-make-video` (flips to `Published`, adds the Link) · `yt-interview` / `yt-model-breakdown` (a row at `Idea` when they run before the script — `yt-script` updates that row, never a second) · `yt-seo` / `yt-leads` (the CTA cell) · `yt-repurpose` (rows for the derived pieces) | Short-Form, the AI Editor, and Events own their rows; the Editor may flip a YouTube row to `Edited` |
 | `config.md` — the `## YouTube (Week 5)` block only (readers accept an older `## YouTube (Week 4)` heading as the same block and rename it on their next write) | `launch-agent-attraction-youtube` creates the block with EXACTLY these lines, in this order, and nothing else, ever: `Installed:` date · `Plugin version:` · `Layer: identity/channel.md` · `Monday Kickoff task:` · `Monthly review task:` · `Email me:` — the first three, `Monday Kickoff task:` as `later`, `Monthly review task:` as `inside kickoff`, and `Email me:` at the channel page step (`Email me:` from the facts, never asked: the `## Short-Form (Week 4)` block's line mirrored when it exists; else `yes YYYY-MM-DD` when the member's mail is connected, else `no (no mail connected)`), the Kickoff's task id on the member's one Yes at its card (`skills/launch-agent-attraction-youtube/references/workflows-consent.md`; the month's review rides inside the Kickoff — never a task of its own). The Brain Board reads a task line as `<Label> task: <task id> …`; no brackets in the block | `yt-briefing` → `Monday Kickoff task:` (`attraction-monday-kickoff · runs Mondays [time]` · `paused` · `later`) · `yt-triggers` → `Monthly review task:` (`inside kickoff` · `paused` — the member's "stop my monthly channel review" / "turn on my monthly channel review") · any YouTube run → `Email me:` flipped to `no (no mail connected)` when it finds no connected mail, back to `yes YYYY-MM-DD` when mail is connected again (an older plain `no` mirrored from the Short-Form block is honoured). **The Kickoff line holds exactly one of three values:** a task id (on) · `paused` (the member stopped it; its phrase brings it back) · `later` (not switched on yet: the card did not get its Yes); a reader treats any value that is not a task id as not on, so an older file's placeholder still reads correctly. The review line holds `inside kickoff` or `paused`; an older task id there is read as `inside kickoff` and the old task deleted on the next write. **Retired (2026-11-14):** the two lines beyond these six that an older block may carry — the weekly-note line and the delivery line (a drafted message nobody sends is not telling the member) — are dropped on the next write, as was the `Weekly ideas task` line (2026-10-13) |
 | `memory/content-calendar.md` — the **`## Long-form (YouTube)` section, the `## Kickoff briefs (YouTube)` section and the `## Clips from your videos (YouTube)` section only** (the file is Short-Form-owned — `sf-gameplan` writes its short-form table and `sf-week-plan` its `## Week briefs`; this plugin never touches those; the `profiles.md → ## YouTube` precedent) | `yt-gameplan` (the first-90-days calendar as dated rows — one per video at the cadence anchor, dated by the first-date rule: video 1 on the member's next filming day at least three days after the plan is built, never the day of the sitting — and the section's `Window:` line, at anchor time; a refresh replaces un-started `Idea` rows only) | the Monday Kickoff (`yt-briefing`) flips a row's Status to `Scripted` and appends one dated block per run to `## Kickoff briefs (YouTube)` (newest last, never edited; it carries the run's `carded:` line and its `said:` list) · **an interview week with no guest (2026-11-21):** the next `Idea` topic row takes the Recording and Publishing dates the conversation row carried — written by the Monday Kickoff when the week arrives, and by `yt-gameplan`'s own rule on a refresh, a pace change or a board run; the conversation row is left exactly as it is; `yt-make-video` and `yt-interview` say the line and never re-date a row · `yt-board`, and `yt-make-video` when it creates a card or tops up at publish, append a short block of their own there whenever they create cards (`Board — YYYY-MM-DD · carded: [System IDs]`; the Kickoff's own block opens `Kickoff — YYYY-MM-DD · [title]`) · `yt-make-video` flips `Recorded` · `Ready to Post` · `Published` · `yt-script` in its full mode flips the one row it scripted to `Scripted` (setup's close, for the first video; the first-batch mode "script my first three videos" was retired 2026-11-23) · `yt-board` writes a System ID back to a row that has none · **no `Reference video` cell** (Mike, 2026-11-23: no reference videos, anywhere — nobody writes one; an older row's cell is dropped on the next rewrite) · `yt-repurpose` appends one row per clip script to `## Clips from your videos (YouTube)` (never edited afterwards; a clip is queued until a short-form row carries its System ID in `Carries` as `clip: [System ID]` — the Short-Form System's Monday Week Plan writes that row, never this plugin) · rows are never deleted (a dropped video is `Status: dropped`) · **the file absent (a Brain that predates it) → `yt-gameplan` creates it silently with its own write, in the creation shape under "Locked shapes" — the Short-Form System's table left empty for its owner — and nothing is said to the member**; a reader that runs before the plan exists falls back to the Game Plan doc, also silently (the owner's review, 2026-11-14: never an "upgrade my attraction brain" aside) |
 | `memory/magnets.md` — the **`## Current magnet` block only, and only while it is empty** (nothing, or the template's `[Magnet Name]` placeholder) | `yt-leads` (writes the Starter Resource block once — the template's line shape plus `Type: starter resource (Week 5)`; never a Magnets-table row, never the Intake block; creates the file in the template's exact shape only if the Brain predates it) | the file stays **Lead Magnet-owned** — `lm-magnet` replaces the block as the owner the moment the member builds their guide (the Week 2 session, run any time), and no YouTube skill touches it again |
-| `~/attraction-brain/exports/` — this plugin's six texts | `launch-agent-attraction-youtube` → `channel-kit-YYYY-MM-DD.txt` · `yt-gameplan` → `youtube-game-plan-YYYY-MM-DD.txt` · `yt-briefing` → `youtube-kickoff-YYYY-MM-DD.txt` (each run) · `yt-triggers` → `youtube-review-YYYY-MM-DD.txt` (each run — the Monthly Channel Review's name alone) · `yt-analytics` → `youtube-read-YYYY-MM-DD.txt` (each deep dive and each on-demand video read; never `youtube-review-*`) · `yt-repurpose` → `youtube-clips-[the video's System ID].txt` (the three clip scripts of one video, word for word, with each one's ask, caption and hashtags — the text the Monday Week Plan drafts the Reels from) — each written in the same run as its document, then pushed (the Brain syncs `exports/*.txt`; the Brain Board reads them): **the Channel Page's text** (the export's file name stays `channel-kit-…` — `launch-agent-attraction-youtube`'s own walk-through reads it) · **the Game Plan's text plus its TITLE NOTES block** (each title's who-for, pain and why — the codes the member-readable document never prints) · **the Monday Kickoff's NOTE** — one name, `exports/youtube-kickoff-YYYY-MM-DD.txt`, and one meaning in every file: the note, never the Kickoff Brief · the review's and the deep dive's document text (the video read has no document: its text is the read as said in chat) | read, never written here: `week3-kit-*.txt` (the Brain plugin's), `kit-magnet-*.txt` (the Lead Magnet plugin's), the Short-Form System's exports |
+| `~/attraction-brain/exports/` — this plugin's six texts | `launch-agent-attraction-youtube` → `channel-kit-YYYY-MM-DD.txt` · `yt-gameplan` → `youtube-game-plan-YYYY-MM-DD.txt` · `yt-briefing` → `youtube-kickoff-YYYY-MM-DD.txt` (each run) · `yt-triggers` → `youtube-review-YYYY-MM-DD.txt` (each run — the Monthly Channel Review's name alone) · `yt-analytics` → `youtube-read-YYYY-MM-DD.txt` (each deep dive and each on-demand video read; never `youtube-review-*`) · `yt-repurpose` → `youtube-clips-[the video's System ID].txt` (the three clip scripts of one video, word for word, with each one's ask, caption and hashtags — the text the Monday Week Plan drafts the Reels from) — each written in the same run as its document, then pushed (the Brain syncs `exports/*.txt`; the Brain Board reads them): **the Channel Page's text** (the export's file name stays `channel-kit-…` — `launch-agent-attraction-youtube`'s own walk-through reads it) · **the Game Plan's text plus its TITLE NOTES block** (each title's who-for, pain and why — the codes the member-readable document never prints) · **the Monday Kickoff's NOTE** — one name, `exports/youtube-kickoff-YYYY-MM-DD.txt`, and one meaning in every file: the note, never the video's own document · the review's and the deep dive's document text (the video read has no document: its text is the read as said in chat) | read, never written here: `week3-kit-*.txt` (the Brain plugin's), `kit-magnet-*.txt` (the Lead Magnet plugin's), the Short-Form System's exports |
 
-**Also writes, by permission of the owner:** `identity/story-bank.md` → the `Used-where` line of a story a
+**Also writes, by permission of the owner:** **the calendar link (Mike, 2026-12-01 — the one identity fact this plugin
+may write):** when `launch-agent-attraction-youtube`'s channel step finds no calendar link on file and the member
+pastes one at its one extra line (or says it with "repair my channel for agents"), the link is written through the
+Brain's `attraction-operations` skill when it is in the session, otherwise directly, one line each in the locked
+shape and nothing else in those files touched — `identity/operations.md` → `**Booking:** [the link] · partner call
+[30] min · [Zoom / Meet / Teams]` (the link takes the first slot; the rest of the line stays) · `identity/profile.md`
+→ `- **Booking link / primary CTA:** [the link] · Book a call` · `brain.md`'s Quick reference → `**Booking link:**
+[the link] · **Primary CTA:** Book a call` — pushed at once · `identity/story-bank.md` → the `Used-where` line of a story a
 script used · `memory/ideas.md` → flip a `youtube` / `interview` idea's Status to `used` at make-video start
 (never at pick time) **and** `yt-repurpose`'s **conversation-starter rows** (Tag `general`, Idea = the starter
 text + "conversation starter from [video title] — [the hook it came from]", Avatar / pain, Status `open`),
@@ -223,7 +248,8 @@ videos agents named · calls booked from YouTube · the one move — **and by "a
 looks for, so a month whose screenshots are on record is read with them; never another plugin's block. Nothing else in those
 files.
 
-**Never written by this plugin:** anything else in `identity/`, `top-50.md`, `conversations.md`, `pipeline.md`,
+**Never written by this plugin:** anything else in `identity/` (the three `Booking` lines above are the one
+exception, and only the calendar link goes there), `top-50.md`, `conversations.md`, `pipeline.md`,
 `organization.md`, `scorecard.md` (the Admin owns rows there),
 `objections.md`, `debriefs.md`, `deadlines.md`, `capture-log.md`, `prospect-intel.md`, `content-pillars.md`,
 `publishing.md` (except the `Content board:` line above), `offer.md`, `journey.md`, `brand-visual.md`, the kit's
@@ -243,7 +269,7 @@ writes one **at script, at publish, and at repurpose**. A video with no row is a
   `resource: [the guide] · call`; Status = `Idea / Scripted / Recorded / Edited / Published`; Link = the YouTube URL once live.
   - **At kickoff** (the Monday Kickoff, `yt-briefing`): this week's row at `Scripted` — the whole video in full,
     both forms (the breakdown with the scripted hook and the full teleprompter script; an interview: the question
-    list), is drafted on its card and in its folder (the `Script` document and the Kickoff Brief); the row says
+    list), is drafted on its card and in its folder (the video's one document, `Video — [title]`); the row says
     `Scripted` because the board card does (board and log always agree), and `yt-script` updates it, never a second row.
   - **At script** (`yt-script`): write the row at `Scripted` — or update the `Idea` row `yt-interview` /
     `yt-model-breakdown` already wrote, or the `Scripted` row the Monday Kickoff wrote. Never two rows for one video.
@@ -345,8 +371,9 @@ writes one **at script, at publish, and at repurpose**. A video with no row is a
   title on demand or the member gives another · `Board:` — the content board's link, only when
   `identity/publishing.md` does not exist) · Positioning · Lanes and playlists (the four pillars — the niche's
   playlist, "Helping struggling and new agents succeed", "[Model] explained", "Agent interviews"; the heading is
-  kept) · The CTA line (the kit's two lines, verbatim) · Upload defaults · Channel page
-  (`Channel Page delivered:` · `Pasted:` — `all` or `pending: …`; the walk-through and the Brain Board read it) · Baseline ·
+  kept) · The CTA line (the kit's two lines, verbatim; the call = the calendar link) · Channel page
+  (`Channel Page delivered:` · `Pasted:` — `all` or `pending: …` over six pieces; `Links:` — the three; the walk-through
+  and the Brain Board read it; **no `## Upload defaults` block since 2026-12-01**) · Baseline ·
   **`## In your words`** (the owner, 2026-11-15 to 2026-11-21 — the member's answer to the Week 5 sitting's one blanket
   question (the filming day) **when it was asked** — a day read from the Brain is not an answer and makes no entry —,
   an answer an earlier version saved (`Twenty minutes, no notes` — kept as it is, never asked again; since
@@ -370,14 +397,16 @@ writes one **at script, at publish, and at repurpose**. A video with no row is a
   agent — guest to be named", Guest empty), as dated `Idea` cards mapped from the Game Plan calendar — **four or five at one a week, eight or
   nine at two**, never the 90-day backlog — seeded by `yt-board` (setup's third step or on demand), kept full by
   the Monday Kickoff, `yt-make-video` at publish, and "update my attraction video board". **Every long-form card
-  page follows the spec's locked layout**, in this order, a section replaced in place and never stacked: 🎯 THE
-  HOOK · 🎬 SCRIPT · 🖼 THUMBNAIL BRIEF · 🔍 SEO PACKAGE · 🧲 THE RESOURCE · 🎙 GUEST · 📋 ASSETS & NOTES · ✅ PUBLISH IT ·
-  📊 AFTER IT'S OUT — **no reference-video section and no `Reference Video` column** (Mike, 2026-11-23: the owner's
-  2026-11-15 rule is reversed; an older card's section or cell is left alone, never refreshed, never mentioned). A
-  card seeded from the calendar holds 🎯 THE HOOK and 📋 ASSETS & NOTES (the brief) only; the Monday Kickoff fills the
-  rest — 🎬 SCRIPT with the week's video IN FULL, both forms — and lays down the six boxes of ✅ PUBLISH IT — SIX STEPS
-  IN YOUTUBE STUDIO; `yt-make-video` fills the six boxes with the video's own values, and on "my video is published"
-  moves the card to `Published`; the Monthly
+  page follows the spec's locked layout**, in this order, a section replaced in place and never stacked (Mike,
+  2026-12-01 — the card carries the package and nothing else): 🎬 SCRIPT (an interview card: 🎙 GUEST in its place) ·
+  🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT — SIX STEPS IN YOUTUBE STUDIO · 📊 AFTER IT'S OUT — **no
+  reference-video section and no `Reference Video` column** (Mike, 2026-11-23: the owner's 2026-11-15 rule is
+  reversed) **and no 🎯 THE HOOK, 🧲 THE RESOURCE or 📋 ASSETS & NOTES section since 2026-12-01** (an older card's old
+  sections are left alone, never refreshed, never mentioned). A card seeded from the calendar is EMPTY — its title
+  and its two dates, nothing on the page; the Monday Kickoff (or setup's close, "make my attraction video") fills the
+  three sections from the video's one document, `Video — [title]` — PART 1 → 🎬 SCRIPT, PART 2 → 🔍 OPTIMIZATION, PART
+  3 → 🖼 THUMBNAIL — and lays down the six boxes of ✅ PUBLISH IT with the video's own values; on "my video is
+  published" the card moves to `Published`; the Monthly
   Channel Review and the on-demand video reads write 📊 AFTER IT'S OUT. Card titles are plain sentences. Nothing is carded without a date. Bring-your-own, never required: without a board the Game Plan calendar in the Brain is
   the window. The Brain Board is the read-only map; Notion is the working surface.
 - **`identity/publishing.md`** (Short-Form-owned, read here): the `Content board:` line (URL · empty or a `not
@@ -407,7 +436,7 @@ videos brought me agents" — `yt-analytics`).
 
 | Workflow | When | Owner (the prompt) | Task id | Switched on | `config.md` line |
 |---|---|---|---|---|---|
-| **Monday Kickoff** — reads the Game Plan calendar, the board, the content log and the interview pipeline; drafts this week's video in full — both forms: the breakdown with the scripted hook and the full 8 to 12 minute teleprompter script (an interview: the question list, no script) — with the brief, the thumbnail sheet for Higgsfield and the title and description onto its card (Status → `Scripted`), into the Brain (the content-log row at `Scripted`; a dated block under `## Kickoff briefs (YouTube)`) and into the video's folder (the Kickoff Brief; its text in `exports/youtube-kickoff-YYYY-MM-DD.txt`); tops the board up to 30 days; leaves a note of at most seven lines (a line with nothing to say left out; a conversation week with no guest named drafts nothing to nobody — the week takes the next topic video and the no-guest line is said once; the comments line, and in the last seven days of a month the one line stating the three Studio screenshots, only once a video is published; the compliance line last, only when the status is not `confirmed`); its block under `## Kickoff briefs (YouTube)` carries `carded:` and `said:` | Mondays, the member's hour (default 9:00 am) | `yt-briefing` (`references/weekly-task-prompt.md`) | `attraction-monday-kickoff` | at setup, with the one Yes | `Monday Kickoff task:` |
+| **Monday Kickoff** — reads the Game Plan calendar, the board, the content log and the interview pipeline; delivers this week's video as its COMPLETE package (house rules §0.8) — ONE document: the script in both forms (the breakdown with the scripted hook and the full 8 to 12 minute teleprompter script; an interview: the question list and the invite, no script), the optimization (the title and two spares, the description with the calendar link on line 1 and the guide on line 2, the tags, the pinned comment) and the thumbnail brief for Higgsfield — onto its card (Status → `Scripted`), into the Brain (the content-log row at `Scripted`; a dated block under `## Kickoff briefs (YouTube)`) and into the video's folder (`Video — [title]`; the run's NOTE in `exports/youtube-kickoff-YYYY-MM-DD.txt`); tops the board up to 30 days; leaves a note of at most seven lines (a line with nothing to say left out; a conversation week with no guest named drafts nothing to nobody — the week takes the next topic video and the no-guest line is said once; the comments line, and in the last seven days of a month the one line stating the three Studio screenshots, only once a video is published; the compliance line last, only when the status is not `confirmed`); its block under `## Kickoff briefs (YouTube)` carries `carded:` and `said:` | Mondays, the member's hour (default 9:00 am) | `yt-briefing` (`references/weekly-task-prompt.md`) | `attraction-monday-kickoff` | at setup, with the one Yes | `Monday Kickoff task:` |
 | **Monthly Channel Review** (runs INSIDE the Monday Kickoff on the first Monday of the month since 2026-11-22 — never its own task; `Monthly review task:` holds `inside kickoff` or `paused`) — what went out in the month, which videos brought agent conversations or booked calls, the interviews (only when a guest is named), one title to redo (only when a click number is on record), the one next step (to the member "your one next step"; the ledger field stays `The one move`), the move to two a week when a month at one has held ("change my YouTube pace"); **a member with nothing published gets the short review** — four bands, no counts, no table of zeros, no screenshots step; reads the month's `YouTube Studio numbers` block when one is on record and says so, else says nothing about it in the body; once a video is published the document and the note end with the stated three-screenshots step; writes each published card's 📊 AFTER IT'S OUT and one dated YouTube block in `memory/content-performance.md`; one note of at most ten lines and one doc (its text in `exports/youtube-review-YYYY-MM-DD.txt`); never the live data connection — scheduled or run in chat, the review reads what is on record | the first Monday of the month, inside the Kickoff's run | `yt-triggers` (`references/monthly-review-task-prompt.md`, run by the Kickoff's prompt) | — (none of its own; an older `attraction-monthly-youtube-review` task is deleted when found) | with the Kickoff's Yes ("run my monthly channel review" runs it in chat with no task) | `Monthly review task:` (`inside kickoff` · `paused`) |
 
 **Telling the member (the owner, 2026-11-14).** Every run leaves its note in Cowork (the task's own result: what is
@@ -463,16 +492,17 @@ member "your Channel Page", never a kit; text also at `exports/channel-kit-YYYY-
 at `exports/youtube-read-YYYY-MM-DD.txt`) · `Monthly Channel Review —
 [Month YYYY] — YYYY-MM-DD` (the scheduled run, `yt-triggers`; text also at `exports/youtube-review-YYYY-MM-DD.txt`) ·
 one folder per video `YYYY-MM-DD · [Title]/` (created by the Monday Kickoff when it drafts the week's video, or by
-`yt-script` — setup's close creates the first video's) holding `Kickoff Brief — [title] — YYYY-MM-DD` (the Monday
-Kickoff — the week's video in full; the Kickoff's NOTE is what is kept at `exports/youtube-kickoff-YYYY-MM-DD.txt`) ·
-`Script` (both forms — the breakdown with the scripted hook, the full teleprompter script; no First Batch sheet since
-2026-11-23) · `SEO Package — [title] — YYYY-MM-DD` (to the member "your
-title and description") · `Thumbnail Brief — [title] — YYYY-MM-DD` (to the member "your thumbnail sheet", for
-Higgsfield — one shape; both file names are kept until they are renamed in every file at once) ·
-`Repurposing Pack — [title] — YYYY-MM-DD` ·
-`Interview Prep — [guest] — YYYY-MM-DD` (`yt-interview`) · `Model Breakdown — [title] — YYYY-MM-DD`
-(`yt-model-breakdown`). Thumbnail images (made by the member in Higgsfield from the sheet) → the video's own
-folder, next to the sheet (the Brain's drive map); the banner is the brand kit's own file in `02 · Brand`
+`yt-script` — setup's close creates the first video's) holding **ONE document — `Video — [title]`** (Mike, 2026-12-01; to the member "your package": THE SCRIPT in both forms — the breakdown with the
+scripted hook, the full teleprompter script — then THE OPTIMIZATION — the title and two spares, the description, the
+tags, the pinned comment — then THE THUMBNAIL — three directions for Higgsfield; nothing else on the page; written by
+`yt-script`'s full mode at setup's close, by the Monday Kickoff each week — its NOTE is what is kept at
+`exports/youtube-kickoff-YYYY-MM-DD.txt` — and by "make my attraction video: [title]"; an interview's PART 1 is THE
+GUEST — the question list and the invite, no script (`yt-interview` writes it into the same document); "edit my
+script: [what to change]" re-saves it; the older separate `Kickoff Brief — …`, `Script`, `SEO Package — …`,
+`Thumbnail Brief — …` and `Interview Prep — …` are retired — an older folder that holds them is read, never
+rewritten) · `Repurposing Pack — [title] — YYYY-MM-DD` · `Model Breakdown — [title] — YYYY-MM-DD`
+(`yt-model-breakdown`). Thumbnail images (made by the member in Higgsfield from the package's thumbnail brief) → the
+video's own folder, next to the package (the Brain's drive map); the banner is the brand kit's own file in `02 · Brand`
 (`banner-youtube.png`) — read and pointed to, never written here. Research briefs, idea batches, and outlier scans stay
 in chat — regenerated, never stored. Dated filenames; newest is current. Never a parallel `[Member] — YouTube
 System/` root. The `exports/` texts are written in the same run as their Drive doc, never instead of it.
@@ -486,9 +516,9 @@ me") · `attraction-offer` (an offer still at seeds — "build my partner offer"
 stale kit text — "rebuild my kit") · `lm-profiles` (a later bios refinement, inside the same headings) ·
 `yt-interview` → `studio-record` (the recording — "the day before, open a new chat and say 'prep me for a guest
 recording'") and `studio-interview` (the edit — stated as the next step, never hedged: "When it's filmed, open a new chat and say 'edit my YouTube video' (or 'edit my interview') — your AI Editing Studio edits it.") ·
-`yt-thumbnail` → **Higgsfield** (the member takes the thumbnail sheet there — upload the photo, paste the prompt,
-add the words — and says "my thumbnail is done"; nothing is called from here and a sheet is never pasted anywhere
-else) · the channel banner → the Week 3 brand kit (`aa-brand-kit-design`, in the member's Claude Design project,
+`yt-thumbnail` → **Higgsfield** (the member takes the package's thumbnail brief there — upload the photo, paste the
+prompt, add the words — and says "my thumbnail is done"; nothing is called from here and a brief is never pasted
+anywhere else) · the channel banner → the Week 3 brand kit (`aa-brand-kit-design`, in the member's Claude Design project,
 already made `banner-youtube.png`; `launch-agent-attraction-youtube` points at it, or names "make my brand kit" when it is missing —
 never a new brief) · `yt-repurpose` → the Short-Form System **through the clip queue** (the three clip scripts —
 never a phrase the member must say), and only when it is installed (`config.md` holds a `## Short-Form (Week 4)`
@@ -565,7 +595,7 @@ this plugin, then say 'set up my video editor' once." Never a plugin number, an 
     compliance never stops or detours a sitting (build, stamp "hold until your compliance basics are set", one line
     at the close — "paste my compliance link"); the channel banner is the Week 3 brand kit's, never a new brief;
     thumbnails are made in Higgsfield from one sheet (prompt · photo · words), never pasted anywhere else; the
-    member's document is "your Channel Page" (the export keeps `channel-kit-…`), the chat shows three pieces to
+    member's document is "your Channel Page" (the export keeps `channel-kit-…`), the chat shows two pieces to
     paste today and "walk me through my channel page" takes the rest; the Game Plan document is member-readable
     (the codes stay in the export's TITLE NOTES); the first-date rule (no row dated the day of the sitting); the
     locked order of the eight (its trailer-first row for a new channel was dropped on 2026-11-23 — ruling 15: no
@@ -573,12 +603,11 @@ this plugin, then say 'set up my video editor' once." Never a plugin number, an 
     place (`Setup: not started`); the board link's second home is `channel.md → Board:`; the calendar file is
     created silently when a Brain predates it; the Monthly Channel Review asks for three Studio screenshots and
     reads the `YouTube Studio numbers` block; an interview's yes becomes a booking (two times, a prep note, the
-    recording step, `Booked`); one step-up phrase — "change my YouTube pace"; description line 3 is the
-    compliance and contact line; the Kickoff's note is at most seven lines; the card is its own message of at most
-    70 words; about 350 words between the channel answer and "Say Yes", the three paste blocks not counted; at most one caveat line.
+    recording step, `Booked`); one step-up phrase — "change my YouTube pace"; the description has no contact line (the disclosure block is its last block); the Kickoff's note is at most seven lines; the card is its own message of at most
+    70 words; about 350 words between the channel answer and "Say Yes", the two paste blocks not counted; at most one caveat line.
 14. **The owner's decisions after the full review (2026-11-21 — bind over everything above):** one name per thing,
     in the member's words ("your Game Plan", "your four pillars" (Mike's word, 2026-11-23), "your pace", "your filming day", "your title and
-    description", "your thumbnail sheet", "your content board"); the Brain's own words (lane, bucket, niche,
+    description", "your thumbnail brief", "your content board"); the Brain's own words (lane, bucket, niche,
     pillar, cadence) stay in its fields and codes and are never read by a member; the pace phrase is "change my YouTube pace"; the editor is "your AI Editing Studio", its hand-off line fixed;
     YouTube Studio's click paths as checked that day (Customization → Profile · Home tab · Insights); an interview
     slot with no guest is "A conversation with an agent — guest to be named", and its week takes the next topic
@@ -601,6 +630,18 @@ this plugin, then say 'set up my video editor' once." Never a plugin number, an 
     member sees (research keeps its under-the-hood read, printed as the topic and the title only); one video a week
     scripted in full — both forms — by the sitting's close and by the Monday Kickoff; "script my first three videos"
     and the First Batch — Film Day sheet retired.
+16. **Mike's second review (2026-12-01 — house rules §0.8; they bind over everything above):** the calendar link is
+    the call everywhere ("Book a call: [the calendar link]"; never "message me on Instagram" / "DM me" — the Brain
+    template's `Booking:` placeholder that said so is the root cause, and a non-link value is read as empty); the one
+    allowed extra line at setup's channel step asks for the link when the Brain holds none and writes it to
+    `operations.md`, `profile.md` and `brain.md` in their locked shape (the one identity write this plugin makes);
+    the channel description in Mike's shape, ≤ 1,000 characters, one box; exactly three links — Book a call · Free
+    guide · Instagram; the Upload-defaults piece and the `## Upload defaults` block dropped — TWO pieces to paste
+    today, six on the page; a person named only from the member's own rows (the template's example row "Priya" was
+    the root cause — an HTML-comment row or an "e.g." line is never a person) with the clause saying where from;
+    ONE document per video — the package (script in both forms · optimization · thumbnail brief; `Video — [title]`), nothing else on the page or the card (📋 ASSETS & NOTES and "the first Short" retired),
+    handed over complete at setup's close, by the Monday Kickoff and by "make my attraction video: [title]"; "edit my
+    script: [what to change]" and "bullets only" named once in the close.
 
 ## Privacy
 Everything in the Brain — agent names, wins, conversations, interview guests — is the member's private data. It
