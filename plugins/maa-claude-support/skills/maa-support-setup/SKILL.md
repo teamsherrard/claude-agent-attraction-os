@@ -28,7 +28,7 @@ The attraction Brain must exist (`~/attraction-brain/` with `config.md`, schema 
 support's files live inside it so `attraction-brain-sync` carries them to the member's cloud
 drive automatically. **Pull first** if sync is installed (house rule #6 — the local desk may be
 stale or empty). No attraction Brain → this isn't the first step; route `maa-support-onboard`
-(which routes `attraction-brain-setup`) and come back after. A `~/realtor-brain/` folder is NOT a
+(which routes `launch-agent-attraction-brain`) and come back after. A `~/realtor-brain/` folder is NOT a
 substitute — never write support's block into it.
 
 ## The steps

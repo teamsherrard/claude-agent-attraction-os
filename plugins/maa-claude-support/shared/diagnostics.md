@@ -25,7 +25,7 @@ symptom it wasn't built for.
      Yes → tree #1b before anything else (they may have built the WRONG brain, or the right one
      answered to the wrong phrase). No → ask one question: "Have you done 'set up my attraction
      brain' before, on any computer?"
-     - Never → route **`attraction-brain-setup`** ("let's build it — one guided session").
+     - Never → route **`launch-agent-attraction-brain`** ("let's build it — one guided session").
      - Yes, on another machine / before → route **`attraction-brain-sync`** restore ("your permanent
        copy lives in your own cloud drive — let's pull it down; takes minutes").
 2. **Is it populated or placeholder?** Read `brain.md` + spot-check `identity/profile.md`,
@@ -58,7 +58,7 @@ almost always a PHRASE or a FOLDER mix-up, never data loss.
    brain'"* (or "load / check / save my attraction brain"). Confirm it fires. Done; log it.
 2. **Which folders exist?** List both `~/realtor-brain/` and `~/attraction-brain/`.
    - Only `~/realtor-brain/` with `brain.md` → the attraction brain was never built here. Two
-     routes, member picks: **`attraction-brain-setup`** (which offers the Realtor Brain bridge:
+     routes, member picks: **`launch-agent-attraction-brain`** (which offers the Realtor Brain bridge:
      `attraction-import` pulls profile, market, voice, proof, brand, operations read-only — a real
      head start) or **`attraction-brain-sync`** restore if they built it on another machine.
    - Both exist → the brain IS there; go back to step 1 (it was the phrase) or tree #1 step 2+.
@@ -90,7 +90,7 @@ almost always a PHRASE or a FOLDER mix-up, never data loss.
    one gentle call so the card renders) — the member clicks, signs in on the provider's page,
    done; verify with the cheap read again. Card won't surface → route the OWNER: Google/Microsoft
    → the walkthrough in `maa-support-teach` (card-first, article-guided Settings as fallback) ·
-   Riverside → **`studio-setup`** (tree #12) · Metricool → **`sf-setup`** · the CRM → the
+   Riverside → **`studio-setup`** (tree #12) · Metricool → **`launch-agent-attraction-short-form`** · the CRM → the
    `admin-*` connect step (the Conversion plugin has no CRM step) · the calendar for the Morning
    Call Prep → **`cv-call-prep`** ("turn on my morning call prep" once it is connected) · ManyChat is NOT a connector (bonus templates
    on their own account — their ManyChat login, nothing to reconnect in Claude).

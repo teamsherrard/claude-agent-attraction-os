@@ -33,7 +33,7 @@ and never acted on.
    what they wrote about why · the time. The calendar event, a pasted confirmation, or typed — any shape.
 3. **The Brain** — `brain.md` first (pull via `attraction-brain-sync` if missing locally; a tool error is never
    "no Brain") · `identity/conversion.md` (the member's own Enrollment Call script, Presentation one-pager and
-   Objection Playbook — cv-setup owns it; its `Status:` lines say what is built) · `identity/avatars.md` (the
+   Objection Playbook — launch-agent-attraction-conversion owns it; its `Status:` lines say what is built) · `identity/avatars.md` (the
    type, its pains, the objections it throws) · `identity/brokerage-model.md` (THEIR brokerage type gives the
    splits, caps and fees before the call; the member's model for this type) · `identity/positioning.md` ·
    `identity/offer.md` (`## The program`, `## The framework`, the `Onboarding: Day 1` lines; seeds stage →
@@ -119,7 +119,7 @@ scorecard; the 1st of the month the agents who went quiet. Reads and drafts only
 plugin's only scheduled task (the owner, 2026-11-22). **Told, not asked:** the hour is stated, the card is one
 statement closed by "Say Yes", nothing is created before the Yes.
 
-**The card** is said by `cv-setup` (its card — the fourth of the member's five steps — its own message). The "turn on my morning call prep" path says it
+**The card** is said by `launch-agent-attraction-conversion` (its card — the fourth of the member's five steps — its own message). The "turn on my morning call prep" path says it
 here, once, in the same words, when the block's `Morning Call Prep task:` line is not a task id:
 > "Here's what I'm switching on for you: your **Morning Call Prep** — every morning at 7:00, every partner call
 > on today's calendar prepped: who they are, what they'll likely object to, your angle. Mondays it adds your
@@ -127,7 +127,7 @@ here, once, in the same words, when the block's `Morning Call Prep task:` line i
 > nothing is sent. [email sentence] Say **Yes** and I'll set it up."
 On a weekday with nothing booked and nothing due, the note is one line, "Nothing booked today.", and no email goes.
 The email sentence and the `Email me:` value come from ONE table, read never asked —
-`${CLAUDE_PLUGIN_ROOT}/skills/cv-setup/references/call-prep-card.md` (the Short-Form and YouTube blocks' `Email me:`
+`${CLAUDE_PLUGIN_ROOT}/skills/launch-agent-attraction-conversion/references/call-prep-card.md` (the Short-Form and YouTube blocks' `Email me:`
 line mirrored when it exists; the fact in front of you wins; the plain `no` honoured). The line already a task id → *"Your Morning Call Prep is already on —
 7:00 every morning."* and nothing else.
 
@@ -148,10 +148,10 @@ line mirrored when it exists; the fact in front of you wins; the plain `no` hono
 5. **Verify** — `list_scheduled_tasks` again: present, enabled, a `nextRunAt`. Not there → one line, the task
    line reads `later`, "turn on my morning call prep" retries; never claim a schedule that did not save.
 6. Write `Morning Call Prep task: cv-morning-call-prep-daily · runs daily [time]` and `Morning Call Prep time:
-   [time]` to the block, and write or refresh `Email me:` from the same table (`cv-setup` wrote it at block creation;
+   [time]` to the block, and write or refresh `Email me:` from the same table (`launch-agent-attraction-conversion` wrote it at block creation;
    the fact in front of you wins); push via `attraction-brain-sync`.
 7. Confirm in one line: *"Your calls get prepped at 7:00 every morning. Say 'prep today's calls' any time,
-   'change my call prep time' to move it, 'turn off my morning call prep' to stop."* (Inside cv-setup it is the
+   'change my call prep time' to move it, 'turn off my morning call prep' to stop."* (Inside launch-agent-attraction-conversion it is the
    "✓ Step 4 of 5" win line, said once there.)
 
 **Change** ("change my call prep time") → `update_scheduled_task` on the saved id with the new cron, re-verify,

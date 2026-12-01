@@ -213,7 +213,7 @@ never.
      `kickoff guide YYYY-MM-DD` (its Stage never moves here). Never the file's short-form table or its `## Week
      briefs`.
   3. **The workspace:** the video's folder `03 · Content/Long-Form/YYYY-MM-DD · [Title]/` (created now — per
-     `${CLAUDE_PLUGIN_ROOT}/skills/yt-setup/references/drive-structure.md`), the pack rendered on the Kickoff Brief
+     `${CLAUDE_PLUGIN_ROOT}/skills/launch-agent-attraction-youtube/references/drive-structure.md`), the pack rendered on the Kickoff Brief
      skeleton in `${CLAUDE_PLUGIN_ROOT}/shared/doc-format.md` via `render_doc.py` as **`Kickoff Brief — [title] —
      YYYY-MM-DD`**, the thumbnail sheet also saved as **`Thumbnail Brief — [title] — YYYY-MM-DD`** so the member
      can take it to Higgsfield straight away, and the whole video saved as **`Script`** (both forms, on
@@ -275,7 +275,7 @@ its Yes, or the task did not save); say so once only, as a bracketed notice on t
 switches it on from either (the phrase is the member's explicit yes: adopt → create → verify → write the task id
 → push). **No task line at all, or an older value that is none of the three** (an install whose card never ran) →
 after delivering the on-demand kickoff, say the card in
-`${CLAUDE_PLUGIN_ROOT}/skills/yt-setup/references/workflows-consent.md` once — told, not asked, closed by "Say Yes" —
+`${CLAUDE_PLUGIN_ROOT}/skills/launch-agent-attraction-youtube/references/workflows-consent.md` once — told, not asked, closed by "Say Yes" —
 and on the Yes provision the one task — the Kickoff, the month's review inside it — exactly as it says (adopt →
 create → verify → record → push); anything but a Yes → `Monday Kickoff task: later`, never a second ask. Stop · pause ·
 change per the same file — "stop my attraction kickoff" / "pause my Monday kickoff" disable the task

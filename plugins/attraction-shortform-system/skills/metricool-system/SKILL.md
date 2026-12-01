@@ -30,7 +30,7 @@ needs it.
 ## Detect the mode from the message
 - **SETUP MODE — the six steps:** "set up my Metricool system", "help me set up my Metricool system", "Metricool
   system", "set up my Metricool", "connect Metricool", "connect my posting tool", "is my attraction posting connected",
-  "set my best times for agents" — and `sf-setup`'s Step 5 after the member says "connected" (the short form).
+  "set my best times for agents" — and `launch-agent-attraction-short-form`'s Step 5 after the member says "connected" (the short form).
 - **POSTING MODE:** B · SCHEDULE ONE (or a few) — "schedule this", "post this tomorrow at 10" (the default job) ·
   C · THE QUEUE — "what's scheduled", "move my post", "space these out" · D · VERIFY — "did my posts go out", "why did
   this fail".
@@ -40,7 +40,7 @@ Read `~/attraction-brain/brain.md` first (pull via **attraction-brain-sync** if 
 only if the cloud has none, send them to the Agent Attraction Brain setup). Then:
 - `identity/publishing.md` — the posting tool (Metricool / GoHighLevel / manual), connected platforms,
   the `Best times:` slots, the content-board line, the `Keyword:` line (both words — `GUIDE · [the offer's word]`),
-  `Batch day(s):` (the filming day). `sf-setup` creates this file and the Game Plan fills its strategy lines; this
+  `Batch day(s):` (the filming day). `launch-agent-attraction-short-form` creates this file and the Game Plan fills its strategy lines; this
   skill writes only the `Posting tool:` and `Best times:` lines (then pushes).
 - `identity/offer.md` — the header's `Comment keyword:` and `Join-gated package allowed:` lines (the register of
   the call line); `exports/week3-kit-*.txt` (newest) → chapter 7's CALLS TO ACTION table, the caption's last line

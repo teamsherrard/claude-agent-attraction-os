@@ -34,7 +34,7 @@ teleprompter script, 8 to 12 minutes; an interview is a question list, never a s
    `03 · Content/Guides/`) — the structured text was only the renderer's input; the deliverable is the `.docx`.
 4. **Four texts are kept for the Brain Board** (the owner, 2026-11-14), written to `~/attraction-brain/exports/`
    in the same run and then pushed (the Brain syncs `exports/*.txt`): the Channel Page as
-   `channel-kit-YYYY-MM-DD.txt` (the file name is unchanged — `yt-setup`'s own walk-through reads it) · the YouTube Game Plan as
+   `channel-kit-YYYY-MM-DD.txt` (the file name is unchanged — `launch-agent-attraction-youtube`'s own walk-through reads it) · the YouTube Game Plan as
    `youtube-game-plan-YYYY-MM-DD.txt` (the document's text **plus the TITLE NOTES block** — the per-title working
    notes the document never prints; the Game Plan skeleton has its shape) · the Monday Kickoff as
    `youtube-kickoff-YYYY-MM-DD.txt` — **the Kickoff's note**, the short lines the Brain Board shows; one name and one
@@ -380,13 +380,13 @@ member's word for the scripted first line. No reference video and no competitor'
 ("script my first three videos" and its First Batch — Film Day sheet were retired on 2026-11-23: one video a week,
 fully.)
 
-### Channel Page (`yt-setup` — the document "Channel Page — [Name]", saved as `Channel Page — [Name] — YYYY-MM-DD`; the text also kept at `exports/channel-kit-YYYY-MM-DD.txt` — the export's file name is unchanged because `yt-setup`'s own walk-through reads it)
+### Channel Page (`launch-agent-attraction-youtube` — the document "Channel Page — [Name]", saved as `Channel Page — [Name] — YYYY-MM-DD`; the text also kept at `exports/channel-kit-YYYY-MM-DD.txt` — the export's file name is unchanged because `launch-agent-attraction-youtube`'s own walk-through reads it)
 To the member this document is **"your Channel Page"** — never a "kit": "your kit" always means the Week 3 Kit, and
 "your brand kit" the Week 3 design pieces. (The public page on YouTube is "your channel on YouTube" — never "your
 channel page", which would give one name to two things.) It holds all eight pieces, in Studio's order, the click
 path above each — **there is no trailer piece** (Mike, 2026-11-23: no channel trailer, anywhere). **Three are marked
 "paste today"** — piece 1 (piece 2 goes with it, in the same box), piece 3 and piece 7 — and the chat shows only
-those three (`yt-setup` Step 4).
+those three (`launch-agent-attraction-youtube` Step 4).
 **Plain words only in every printed line:** no skill name, no file path, no folder code — "your guide", "your kit",
 "your Brand folder", "your booking link". **Never a bracket or a placeholder link in a piece the member pastes
 today:** a fact the Brain does not hold (no booking link, no guide yet) leaves its line out; the one bracket allowed

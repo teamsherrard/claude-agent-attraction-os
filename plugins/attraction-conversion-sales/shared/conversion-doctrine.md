@@ -253,7 +253,7 @@ uncertainty → lack of belief in themselves or the unknown.
 The locked shape: **Listen → Validate → Reframe → Invite** — "Hey, I get that. I used to feel that way too, but …"
 Never fight, never get defensive, never get confrontational; welcome it. Pre-handle what the booking form and the
 discovery questions already revealed (§4 sales loop). `launch-stacy-my-sales-trainer` (the Sales Trainer) owns practice; the
-playbook in the member's words is built in the Week 6 sitting (`cv-setup`, `identity/conversion.md`);
+playbook in the member's words is built in the Week 6 sitting (`launch-agent-attraction-conversion`, `identity/conversion.md`);
 `memory/objections.md` logs what THIS member heard and what worked.
 
 ---
@@ -397,7 +397,7 @@ verb (Mike's own line in §5 is quoted, never paraphrased into prose) · the rec
 ## 12. What is thin or missing (say so, never invent)
 
 - **Lesson 45, "The Perfect Agent Opportunity Presentation"** (the vault's fifth Presentation & Delivery lesson)
-  is not in the transcript export. The presentation (built in the Week 6 sitting, `cv-setup`) is grounded in the
+  is not in the transcript export. The presentation (built in the Week 6 sitting, `launch-agent-attraction-conversion`) is grounded in the
   two bonus lessons (Bridging the Gap · The Perfect Presentation) and the workshop's "three things that matter
   most"; it says so in its own text.
 - The **30% talk-time** figure is a planning-document rule, not a transcript figure (§4).

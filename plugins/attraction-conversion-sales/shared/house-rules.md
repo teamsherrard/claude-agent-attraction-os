@@ -3,6 +3,8 @@
 Plain-language rules for this plugin. When a skill says "apply house rules," it means this file. The speaking
 rules live in `shared/how-we-speak.md` and `shared/ask-once-default.md` — read them by reference, never copy them.
 
+**Never narrate the machine** — the first words of a sitting are its opener; while tools run, nothing is said about them, and no skill id, file name or path ever reaches the member (`${CLAUDE_PLUGIN_ROOT}/shared/how-we-speak.md` §9).
+
 ---
 
 ## 1. We write and prepare. We never act.
@@ -94,7 +96,7 @@ A save that fails is said out loud, content kept visible, retried once, then sto
 Deliverables render through `render_doc.py` per `doc-formatting.md` and land in the workspace bucket the Brain's
 drive map names (`04 · Agents/Prospects` for prep and intel; `05 · Offer` for scripts and presentations). Dated
 filenames; the newest is current. The renderer's fallback is the `.md` upload with one plain line — never a
-package install, never a retry loop. The Stacy card ("Stacy — [Name]'s Sales Trainer") is rendered by `cv-setup` at
+package install, never a retry loop. The Stacy card ("Stacy — [Name]'s Sales Trainer") is rendered by `launch-agent-attraction-conversion` at
 the sitting's close and re-rendered by `launch-stacy-my-sales-trainer` when the Top five's work-on list changes (or when no card exists
 because the sitting has not run) — never after every drill. The card's home is the member's Cowork project's
 **Context**; the paste (`skills/launch-stacy-my-sales-trainer/references/project-instructions.md`) goes into that project's
@@ -126,7 +128,7 @@ member it is "your Morning Call Prep" — never a task id.
 - **Email me:** [yes YYYY-MM-DD | no (no mail connected) | no]
 - **Partner call length:** [60 | 30]
 ```
-`cv-setup` creates the block at the first write of the enrollment call and writes `Email me:` from the
+`launch-agent-attraction-conversion` creates the block at the first write of the enrollment call and writes `Email me:` from the
 `call-prep-card.md` table; `cv-call-prep` writes the two task lines and refreshes `Email me:` on the card's Yes (the
 fact in front of you wins). Never another plugin's block; never a line beyond these five.
 

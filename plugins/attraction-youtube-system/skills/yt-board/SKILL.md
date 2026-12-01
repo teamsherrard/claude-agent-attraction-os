@@ -37,13 +37,13 @@ hook with the bullet-point breakdown, and the full teleprompter script (eight to
 gets the question list instead, never a script. Until then a card is a seed: the title, a working opening line and the
 brief.
 
-**Two ways in.** Inside `yt-setup` (the journey's third step — announced, never offered; no question) and on
+**Two ways in.** Inside `launch-agent-attraction-youtube` (the journey's third step — announced, never offered; no question) and on
 demand by the phrases above. Either way: find the board, add the tab, map, count-check, hand back or hand off.
 **The announce line is said by what is true** (the owner's review, 2026-11-14): a board on file → *"I'm adding a
 YouTube tab to your content board"*; no board yet → *"I'm building your content board with a YouTube tab"* (the
 other three tabs are created empty per the spec, and the line says nothing about them) — never "adding YouTube to
 your content board" when there is no board. **Inside setup this skill says nothing of its own**: the announce line,
-the connect line and the count line are `yt-setup` Step 7's, in its own wording, each said once; on demand they are
+the connect line and the count line are `launch-agent-attraction-youtube` Step 7's, in its own wording, each said once; on demand they are
 this skill's, as printed here.
 **On demand, before anything else — no Game Plan yet** (no rows under `memory/content-calendar.md → ## Long-form
 (YouTube)` and no Game Plan document) → nothing is built, one line, stop: *"There is no Game Plan to put on your
@@ -67,7 +67,7 @@ publishes on its own."* **Without those tools**, the click path instead, in the 
 sidebar click Customize → Connectors → Notion → Connect, sign in and approve, then say 'put my attraction plan in
 Notion'."* (That phrase works in this chat and in any later one — a bare "connected" would answer to nothing in a
 new chat; in the same chat it is understood the same way. Never "your own Notion" or "your live board" to a member
-who may have neither yet. On demand this line is this skill's; inside setup the connect line is `yt-setup` Step
+who may have neither yet. On demand this line is this skill's; inside setup the connect line is `launch-agent-attraction-youtube` Step
 7's.) Leave the `Content board:` line in
 `identity/publishing.md` exactly as it is (empty, or a `not connected — …` note, means the board has not come up yet;
 an older `declined` is never overridden here). Inside setup, hand straight back to the next step — nothing waits on
@@ -93,7 +93,7 @@ too and leaves `Board:` as it is — one board, two pointers, never two boards:
   engines. An older board (made before the evening of 2026-11-14) is upgraded in place exactly as the spec's build
   recipe says — its two earlier tabs renamed and re-filtered into Graphics and Reels (never a second set of tabs,
   never a tab deleted; when tabs were renamed the reply says it once — on demand a line of Step 4's reply, inside
-  setup handed to `yt-setup` Step 7 with the counts: *"I renamed two tabs on your content board — This Week is now
+  setup handed to `launch-agent-attraction-youtube` Step 7 with the counts: *"I renamed two tabs on your content board — This Week is now
   Graphics and Short-Form is now Reels. Nothing was removed."*), `Ready to Post` added to Status with every option listed, the card layout applied.
   **A board made between 2026-11-15 and 2026-11-23 carries a `Reference Video` and a `References` column** (the rule
   reversed on 2026-11-23): the first time this skill touches it, hide both from the YouTube tab's shown columns and
@@ -199,7 +199,7 @@ mapping reference:
 - **Count-check — read the board back before anything is said:** the cards in the window. ([n] is the count read
   back — right after setup often three or four, because the first
   video is at least three days out.) A failed write is named and retried once; never claim a count you did not read
-  back. **The count is said ONCE, by the reply's owner:** inside setup `yt-setup` Step 7 says it (this skill hands
+  back. **The count is said ONCE, by the reply's owner:** inside setup `launch-agent-attraction-youtube` Step 7 says it (this skill hands
   it the count and says nothing of its own); on demand it is in Step 4's one reply.
 
 ### The rolling rule (locked here; the Monday Kickoff executes it)
@@ -220,7 +220,7 @@ Ready to Film → Recorded → Ready to Post → Published` (`Ready to Film` and
 at `Edited` is a card at `Ready to Post`; a YouTube card seeded from the calendar is `Idea`; the Kickoff → `Scripted`;
 filmed → `Recorded`; edited and waiting to go out → `Ready to Post`; live → `Published`).
 
-## Step 4 — Confirm in plain words (on demand only — inside setup say nothing here: `yt-setup` Step 7 says the count line, and nothing may promise a Monday Kickoff before the member's Yes)
+## Step 4 — Confirm in plain words (on demand only — inside setup say nothing here: `launch-agent-attraction-youtube` Step 7 says the count line, and nothing may promise a Monday Kickoff before the member's Yes)
 **The one reply of an on-demand run — it opens on the win line and ends on the stop line:**
 *"✓ Your next 30 days are on your content board — [n] videos, under the YouTube tab at the top: [link].
 Say **Yes** and I'll start '[the next video's title]' with you — or tell me what you'd change. **Your turn.**"*
@@ -238,7 +238,7 @@ Say **Yes** and I'll start '[the next video's title]' with you — or tell me wh
 - **An interview week with no guest was found** (Step 3) → the reply carries the one line, word for word: *"No guest
   named yet, so this week's video is '[title]', from your topics. Your first interview goes on your plan the day
   you name someone — say 'set up an agent interview'."*
-Inside setup: none of the above — hand back to `yt-setup` Step 7 with the count it needs.
+Inside setup: none of the above — hand back to `launch-agent-attraction-youtube` Step 7 with the count it needs.
 
 ## Ongoing
 Per the spec: the Monday Kickoff (`yt-briefing`) drafts this week's ONE video in full onto its card (the title, the
@@ -268,5 +268,5 @@ video do") write 📊 AFTER IT'S OUT; statuses flip as things happen (filmed →
   end of the run (the push
   re-renders the Brain Board, the read-only map). The one row re-dated for an interview week with no guest is
   `yt-gameplan`'s write, made by its Phase 8 rule before the card is updated — never a write of this skill's own.
-- Inside setup: no offer, no question — build, or put the Connect button in the chat (`yt-setup` Step 7 says how),
+- Inside setup: no offer, no question — build, or put the Connect button in the chat (`launch-agent-attraction-youtube` Step 7 says how),
   then hand back. Nothing is searched inside setup: a card needs nothing from the web.

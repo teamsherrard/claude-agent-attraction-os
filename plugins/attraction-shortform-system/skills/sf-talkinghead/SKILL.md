@@ -187,7 +187,7 @@ income); no earnings claims; no "#1/best" without a source; consent on any named
 unnamed; any real-estate example fair-housing safe. Strip or rewrite; never ship risky lines.
 
 ## Phase 5 — Deliver
-Clean copy-paste packages, friendly chat around them, short. **Called by `sf-setup` Step 6 (the first Reel of the
+Clean copy-paste packages, friendly chat around them, short. **Called by `launch-agent-attraction-short-form` Step 6 (the first Reel of the
 setup sitting)? Deliver the script and stop there — skip the editing paragraph below and the closing lines of
 Phase 6; setup's close says the editing step, the Brain Board and the Brain Book exactly once.** Otherwise, then
 **the editing step, stated** (the owner, 2026-11-14 — Plugin 5 is installed in Week 4 with this plugin; never hedged): *"When
@@ -211,14 +211,14 @@ For each scripted Reel:
    now if no earlier phase did).
 4. **Push** (write → push → verify) through `attraction-brain-sync` the moment the rows are written — every write
    pushes immediately. **When this push ends a sitting this skill owns (the last Reel of a batch — never setup's first Reel:
-   inside setup this push is an ordinary push and `sf-setup` Step 6 runs the closing push), mark it
+   inside setup this push is an ordinary push and `launch-agent-attraction-short-form` Step 6 runs the closing push), mark it
    as the sitting's closing push** (the owner, 2026-11-14): the sync rebuilds the Brain Board and refreshes the Brain
    Book's "What's next" page and returns their two links — relay them in this shape: *"Saved your [N] Reels to your
    workspace (Content → Short-Form → [month]) and logged them so we never repeat a story. Your Brain Board and your
    Brain Book are updated — here they are: [the Board link] · [the Book link]. Download the Board and open the file — it opens in your browser: your
    Short-Form dot is green, and its page shows your two keywords, this week's posts and your workflows."* Show the
    Board file in the chat when the session can; a rebuild that failed is named plainly with "refresh my brain board" /
-   "show me my Brain" — never claimed. Inside setup: say only *"Your first Reel is saved"*, never the Board and Book line, and hand back to `sf-setup` Step 6, which says the close once. If a save
+   "show me my Brain" — never claimed. Inside setup: say only *"Your first Reel is saved"*, never the Board and Book line, and hand back to `launch-agent-attraction-short-form` Step 6, which says the close once. If a save
    fails: say it's not saved, keep it visible, retry once, stop.
 
 ---

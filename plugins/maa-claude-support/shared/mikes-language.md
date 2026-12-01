@@ -14,7 +14,7 @@ Members arrive speaking the lessons' vocabulary. Translate silently; never say "
 
 | Member says (from a lesson or the playbooks) | It means here | Route |
 |---|---|---|
-| "my Claude Brain" / "the intake" / "train the AI on me" | the Agent Attraction Brain + its voice files | `attraction-brain-setup` · "capture my voice" · "add my writing samples" |
+| "my Claude Brain" / "the intake" / "train the AI on me" | the Agent Attraction Brain + its voice files | `launch-agent-attraction-brain` · "capture my voice" · "add my writing samples" |
 | "my agent avatars" / "my persona" / "Persona 3" | the 1–3 Agent Avatars built from the six agent types | `attraction-persona-map` |
 | "my story bank" / "my experience bank" | the Personal Story & Experience Bank (12+ stories, tagged) | `attraction-story-bank` |
 | "my UVP" / "the I-help sentence" / "my partner offer" / "the offer stack" | `identity/offer.md` (Week 2) + the Design Studio's offer assets | `attraction-offer` · `aa-offer-kit-design` |
@@ -25,7 +25,7 @@ Members arrive speaking the lessons' vocabulary. Translate silently; never say "
 | "the Daily Debrief" / "what requires my attention today" | the Daily Agent Attraction Debrief scheduled agent | `attraction-debrief` |
 | "the CEO review" / "my weekly review" | the Weekly Recruiting CEO Review (Week 6) — the member runs it, "run my CEO review"; not a scheduled agent | `admin-recruiting-scorecard` |
 | "Stacy" / "the Sales Trainer" / "the Objection Handling Coach" (the older name) / "role-play" / "drill me" | Stacy plays the agent, scores every answer out of ten on Listen → Validate → Reframe → Invite with the one move that cost most and the line to say instead, then makes the member try it again (Week 6) — in chat in Cowork, or aloud in the Claude app's voice mode from a Project named Stacy that holds the card "Stacy — [Name]'s Sales Trainer" ("log my training — …" back in Cowork) | Stacy (`launch-stacy-my-sales-trainer`) |
-| "my enrollment call" / "my call script" / "my presentation" / "my objection playbook" | the three documents the Week 6 sitting writes in the member's voice (Drive → 05 · Offer); "update my call script / presentation / objection playbook" rebuilds one | `cv-setup` |
+| "my enrollment call" / "my call script" / "my presentation" / "my objection playbook" | the three documents the Week 6 sitting writes in the member's voice (Drive → 05 · Offer); "update my call script / presentation / objection playbook" rebuilds one | `launch-agent-attraction-conversion` |
 | "my Morning Call Prep" / "prep my call" | the Conversion plugin's ONE workflow — every partner call on today's calendar prepped at 7:00 am; Mondays the week's follow-ups; the 1st the agents who went quiet; drafts only (Week 6) | `cv-call-prep` |
 | "the Value Vault" / "my digital product" / "the thing I give agents who join" | mapped in Week 2 (its mockup by `aa-offer-kit-design`), built in Week 6 (`aa-value-vault-design` — the ebook, the course, or the playbook, plus the partner onboarding roadmap) | the Design Studio skills, inside Claude Design |
 | "the Design Package" | logo · brand style sheet · profile graphics (Week 3) | `attraction-brand-direction` writes the brief → `aa-logo-design` → `aa-style-sheet-design` → `aa-brand-kit-design` |

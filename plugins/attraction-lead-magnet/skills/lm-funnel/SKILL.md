@@ -48,7 +48,7 @@ This page gives away a specific lead magnet, so it must read it:
   opening page** are what the Problem section speaks to (house rules #7).
 - **If no magnet exists yet,** this is the cold start the front door owns: say its line verbatim (*"Let's do
   it — the page's whole job is to give away your free guide, so I'll write the guide first and then the page
-  basically writes itself. Same sitting, both done."*) and run `lm-navigator` Steps 0–5 (the Brain pull, the
+  basically writes itself. Same sitting, both done."*) and run `launch-agent-attraction-lead-magnet` Steps 0–5 (the Brain pull, the
   offer built first if it isn't, the one recommendation and the yes, the intake) — the magnet gets built,
   then it comes back here. Never guess a magnet; the page and the guide must line up exactly.
 

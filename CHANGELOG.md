@@ -2,6 +2,15 @@
 
 All notable changes to the Agent Attraction OS marketplace. Versions are per plugin; the repo `VERSION` is the marketplace release.
 
+## [0.48.0] — 2026-12-01
+
+**The front doors are named for what members say, and every sitting opens with a line, not a spinner (Brain 0.9.27 · Lead Magnet 0.12.19 · Short-Form 0.10.3 · YouTube 0.12.1 · Conversion & Sales 0.2.12 · Support 0.2.26).** The owner typed "Launch Agent Attraction YouTube Plugin" and got *"yt-setup explicitly triggers on… Loading it."* and a 55-second "Listing what the setup still needs" before a word of welcome — "a horrible way of starting the plugin." Two causes, both fixed:
+
+- **Cowork picks a skill by its name.** The five sittings are renamed to the phrase: launch-agent-attraction-brain · launch-agent-attraction-lead-magnet · launch-agent-attraction-short-form · launch-agent-attraction-youtube · launch-agent-attraction-conversion (formerly attraction-brain-setup, lm-navigator, sf-setup, yt-setup, cv-setup; every reference rewritten across 107 files). "Launch Agent Attraction [X] Plugin", "launch the agent attraction [x] plugin" and "launch my [x]" lead each trigger list; every older phrase still works.
+- **The first words come before the first tool call.** Each sitting now opens with one line — *"Week 5 — your YouTube system. Let's switch it on. One moment while I open your Brain…"* (Week 1: "Welcome to Agent Attraction — Week 1. Let's build your Brain…"; Week 2: "…your offer and your lead magnet. Let's build them…"; Week 4: "…your short-form engine…"; Week 6: "…your conversion system…") — then reads the Brain, then the welcome as before.
+- **Never narrate the machine** — a new rule in the shared `how-we-speak.md` (every plugin): no "this skill triggers on…", no "loading", no skill id, file name or path in front of a member.
+- Support: the five front-door phrases in the stack-map and router; FAQ Q87 ("it printed 'yt-setup explicitly triggers on…'" = an older build); a "What changed lately" row.
+
 ## [0.47.0] — 2026-11-23
 
 **The YouTube plugin follows Mike's rulings (YouTube 0.12.0 · Brain 0.9.26 · Support 0.2.25).** Mike's first full read of the YouTube output, passed on by the owner, five points — all applied:

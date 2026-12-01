@@ -166,7 +166,7 @@ card is left exactly as the member has it.
   the record with this run.
 - After the batch: count the cards in the window and read the count back. A failed write is named and retried once;
   never silent; never a count you did not read back. **The count is said once, by the reply's owner** — inside setup
-  `yt-setup` Step 7's own count line; on demand `yt-board` Step 4's one reply: *"✓ Your next 30 days are on your
+  `launch-agent-attraction-youtube` Step 7's own count line; on demand `yt-board` Step 4's one reply: *"✓ Your next 30 days are on your
   content board — [n] videos, under the YouTube tab at the top: [link]."* Nothing about reference videos — there are
   none. Never an interview count in the line, never "your interview guests" — a
   guest is mentioned only when a card's Guest cell holds a name.

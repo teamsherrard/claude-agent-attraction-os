@@ -43,4 +43,4 @@ connector for storage + email + calendar (`shared/connectors.md`). Email is draf
 AI Admin (Week 5) · Events (Week 6). An empty block means "not installed yet", never "broken".*
 
 ## Short-Form (Week 4) — demo
-- **sf-setup:** content pillars written 2026-10-06 (demo) · keyword: GUIDE · posting tool: manual
+- **launch-agent-attraction-short-form:** content pillars written 2026-10-06 (demo) · keyword: GUIDE · posting tool: manual

@@ -18,7 +18,7 @@ step, where the member has to type the name; that sentence says what it is.**
 | `sf-analytics` (Short-Form System) | recipe 8 (Instagram + Shorts) + recipes 2, 3, 6, 7 and S — the short-form deep dive and the quick reads ("how's my content doing") | — |
 | `sf-ideas` (research, read-only) | section C only — the search / trends / news stack, which needs no sign-in — when the tools are already in the session, inside its own search budget | the connection tool, the signed-in toolkits |
 | `yt-outliers` · `yt-research` · `yt-gameplan` on a refresh · `yt-leads` (recipe 1 step 7 — reading comments) — the YouTube research skills, read-only, under the hood (nothing of it printed to the member — no link, no channel, no view count: Mike, 2026-11-23) | recipes 2, 3, 4 and 6 — **only when the connection is already active** (`identity/channel.md → Live data: active …` and the tools are in the session): real view counts for the comparison set and the gap read. Not active → the classic paths: nothing is said mid-task; ONE closing line naming the connect phrase is allowed, at most once a run, and never when the line reads `declined` | the connection tool (never add, list or check); any call during the setup sitting; any call from a scheduled run |
-| every other skill, setup above all | nothing: the classic paths (public reads, the Studio pack, screenshots, the posting tool); `sf-greenscreen` reads `memory/intel.md`. `yt-setup` may NAME the connect step once, in its close — nothing more | call, offer a sign-in, check or list the connection |
+| every other skill, setup above all | nothing: the classic paths (public reads, the Studio pack, screenshots, the posting tool); `sf-greenscreen` reads `memory/intel.md`. `launch-agent-attraction-youtube` may NAME the connect step once, in its close — nothing more | call, offer a sign-in, check or list the connection |
 
 ## When it activates (LATER — never during onboarding, never from a scheduled run)
 - **THE NAMED CONNECT STEP — right after setup, in its own short chat (the owner, 2026-11-14).** The YouTube setup's
@@ -48,7 +48,7 @@ step, where the member has to type the name; that sentence says what it is.**
   workflow make ZERO calls to the connection: an unattended run cannot answer a permission box, and a stalled task
   is worse than a thinner note. They read what the Brain already holds — the ledger blocks the member's on-demand
   reads wrote ("how did my video do", the deep dive, "add my attraction Studio numbers").
-- **NEVER during setup.** Onboarding (`sf-setup`, `yt-setup`, and the setup-time first Game Plan alike) makes
+- **NEVER during setup.** Onboarding (`launch-agent-attraction-short-form`, `launch-agent-attraction-youtube`, and the setup-time first Game Plan alike) makes
   ZERO calls to the data connection — no listing connections, no availability checks, no sign-in offers, no
   tool calls. A technical permission card mid-onboarding confuses members. Cohort feedback, locked.
 - **From the first real data job AFTER onboarding** (an analytics read, the deep dive, or the ideas skill's
@@ -119,7 +119,7 @@ Discover with the Composio search tool (use case in plain English), then execute
 | `YOUTUBE_GET_VIDEO_DETAILS_BATCH` (≤50 ids; parts `snippet,contentDetails,statistics,topicDetails,status`) | per video: title, **full description**, **tags**, publish time, category, thumbnails (maxres present?), **duration**, HD, **captions uploaded (true/false)**, views, likes, comments, privacy | inventory · by lane · **packaging & SEO audit** (title gates — the question an agent actually types; the two CTAs in the first 3 description lines; chapters/timestamps; a comment prompt; tags; captions; publish day/hour pattern; length bands; Shorts vs long) |
 | `YOUTUBE_LIST_CAPTION_TRACK` → `YOUTUBE_LOAD_CAPTIONS` (`tfmt=srt`) | the caption text of the member's OWN videos (owner-only; other channels' tracks return 403) | **hooks quoted verbatim** — the first 30–60 s of the top videos |
 | `YOUTUBE_LIST_USER_PLAYLISTS` / `YOUTUBE_LIST_PLAYLIST_ITEMS` | playlists (title, description, item count) and their videos | channel-page read: do the playlists mirror the lanes (model · interview · the three niche lanes)? |
-| `YOUTUBE_LIST_CHANNEL_SECTIONS` (`mine=true`) | the channel homepage layout (which playlists are featured, popular/recent uploads sections) | channel-page read — is the homepage in the doctrine's order, the "[Model] explained" playlist first? Feeds `yt-setup`'s channel-page fixes |
+| `YOUTUBE_LIST_CHANNEL_SECTIONS` (`mine=true`) | the channel homepage layout (which playlists are featured, popular/recent uploads sections) | channel-page read — is the homepage in the doctrine's order, the "[Model] explained" playlist first? Feeds `launch-agent-attraction-youtube`'s channel-page fixes |
 | `YOUTUBE_SEARCH_YOU_TUBE` (`q`, `order`, `regionCode`, `publishedAfter`, `maxResults`) | ranked results for any phrase — **the member's position**, who ranks, view counts of what ranks | search rank table · discovering other attraction channels · gap reads |
 | `YOUTUBE_GET_CHANNEL_ID_BY_HANDLE` | id from a handle/URL | resolving the comparison set |
 | `YOUTUBE_LIST_COMMENT_THREADS2` / `YOUTUBE_LIST_COMMENTS` | comment text, author, likes, replies | **may return 403 on this connection** (the sign-in doesn't grant the comments permission — it did in the live test). Try ONCE per dive; on 403 say so and hand comment work to `yt-leads` (triage from the member's screenshots). Never retry in a loop. |
@@ -191,7 +191,7 @@ PRO tier is switched on.
 6. **Channel page** — `YOUTUBE_LIST_USER_PLAYLISTS` + `YOUTUBE_LIST_CHANNEL_SECTIONS` (`mine=true`): do the
    playlists mirror the lanes (model · interview · Problem · Situation · Future); is the homepage laid out in
    the doctrine's order — the "[Model] explained" playlist first, then interviews, then the niche lanes? The
-   fix is `yt-setup`'s ("repair my channel for agents").
+   fix is `launch-agent-attraction-youtube`'s ("repair my channel for agents").
 7. **Comments** — try `YOUTUBE_LIST_COMMENT_THREADS2` (`videoId`, `order=relevance`, `maxResults=50`,
    `textFormat=plainText`) on the top 3 videos ONCE; read for prospect agents (intent or curiosity — answer
    today), the questions that repeat (→ next videos, counted), and unanswered comments; 403 → note it and

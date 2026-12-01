@@ -995,3 +995,18 @@ reach the skills. "It says there are no skills in this session" is a voice chat,
 project folder is empty" means the card is not in Context yet.
 
 Next step: open your project, click Instructions, and check your seatbelt is there — the last line reads aa-v1.
+
+**Q87. It printed "yt-setup explicitly triggers on…" and a spinner before saying anything. (any week)**
+That is an older build of the plugin: it searched its own files for a match, said what it found, and read your Brain
+before it said hello — about a minute of "listing what the setup still needs". Since 0.48.0 (1 Dec 2026) the five
+sittings are named for what you say and open before they touch anything. Update the plugins (Customize → Plugins),
+then say the phrase again: **"Launch Agent Attraction Brain Plugin"** (Week 1) · **"Launch Agent Attraction Lead
+Magnet Plugin"** (Week 2) · **"Launch Agent Attraction Short-Form Plugin"** (Week 4) · **"Launch Agent Attraction
+YouTube Plugin"** (Week 5) · **"Launch Agent Attraction Conversion & Sales Plugin"** (Week 6). "Launch my YouTube",
+"launch my short-form" and "launch my conversion system" work too, and every older phrase still does.
+
+What the first reply looks like now: one line, and nothing else — *"Week 5 — your YouTube system. Let's switch it
+on. One moment while I open your Brain…"* (each week has its own line). The next reply is the welcome you know: the
+five steps and "Say **Yes**…". You never see a skill name, "loading", a file name or what it is reading.
+
+Next step: update the plugins, open a new chat in your Agent Attraction project, and say the phrase for your week.

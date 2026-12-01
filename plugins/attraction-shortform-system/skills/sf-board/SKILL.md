@@ -127,7 +127,7 @@ have their card from the Monday Week Plan or a workflow — find and leave them;
   gets its caption and stays `Ready to Post`) and tops up the window from the calendar; "update my short-form board"
   reconciles the board from the calendar and the content log (fill gaps, fix statuses, re-date what the member moved)
   — never the reverse.
-- Inside setup: hand back to `sf-setup` Step 4 with the count line. On demand: *"Mondays your week's cards fill
+- Inside setup: hand back to `launch-agent-attraction-short-form` Step 4 with the count line. On demand: *"Mondays your week's cards fill
   themselves; say 'script my first attraction reel' for your first Reel."*
 
 ### The Pillar column (the shared spec's short-form options ARE the five OS pillars)

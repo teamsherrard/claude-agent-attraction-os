@@ -451,7 +451,7 @@ member's Week 3 Kit (chapter 7's CALLS TO ACTION table) and are used verbatim.
 **The description is a 24/7 sales assistant (`/98`).** The booking link is the **very first line, above the
 fold** — convenience sells; nobody goes hunting for contact details. Then the resource link(s), then keywords for
 search, clean formatting, related videos (§11). In this OS the description block is written by `yt-seo`
-(`shared/seo-knowledge-base.md`), the default description is set once in upload defaults (`yt-setup`), and the
+(`shared/seo-knowledge-base.md`), the default description is set once in upload defaults (`launch-agent-attraction-youtube`), and the
 pinned comment repeats the resource link.
 
 ## 11. The bingeworthy channel (`08-youtube/99`)

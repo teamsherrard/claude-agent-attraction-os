@@ -37,8 +37,8 @@ dropped on the next write; no brackets in the block (the Brain Board reads a tas
 | Monthly Channel Review — what went out in the month, which videos brought agent conversations, the one next step, the move to two a week when due; a member with nothing published gets the short review | the first Monday of each month, inside the Monday Kickoff (never its own task) | with the same Yes as the Kickoff | `yt-briefing`'s Kickoff prompt, step 5b (this skill owns the steps) | `Monthly review task:` → `inside kickoff` · `paused` |
 | **The email line** — one short email to the member's own address when a run finishes | with every run | part of the process, never asked | the consent card writes it; any run may flip it | `Email me:` → `yes YYYY-MM-DD` · `no (no mail connected)` (an older plain `no` mirrored from the Short-Form block is honoured) |
 
-One Yes on `yt-setup`'s one card switches on the Kickoff; the review rides inside it
-(`${CLAUDE_PLUGIN_ROOT}/skills/yt-setup/references/workflows-consent.md` — the card text, the provisioning order,
+One Yes on `launch-agent-attraction-youtube`'s one card switches on the Kickoff; the review rides inside it
+(`${CLAUDE_PLUGIN_ROOT}/skills/launch-agent-attraction-youtube/references/workflows-consent.md` — the card text, the provisioning order,
 the line values, stop · pause · change) — **told, not asked** (the owner, 2026-11-14 evening): the card is one
 statement of what is switched on, closed by "Say Yes"; no choice between defaults, no menu, no "want me to email
 you?". **A task line holds exactly one of three values:** a task id — on · `paused` — the member stopped it; its

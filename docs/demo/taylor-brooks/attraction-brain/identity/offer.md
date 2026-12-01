@@ -2,7 +2,7 @@ DEMO BRAIN — fictional member, illustrative data — never publish.
 
 # Taylor — What You Have to Give
 *identity · the program an agent joins, defined like a product · the value stack an agent gets by joining them · measured against the five pains · features become outcomes*
-*Owner: `attraction-offer` (Week 2, the UVP Builder). `attraction-brain-setup` (Conversation 2 — your unique approach) writes SEEDS only — the first four sections and `Status: seeds` — and never calls them "the offer". `attraction-free-vs-paid` owns ONLY the `## Value stack` and `## Digital product` sections; `attraction-offer` owns every other section. `attraction-capture` appends under "Notes for Week 2" only.*
+*Owner: `attraction-offer` (Week 2, the UVP Builder). `launch-agent-attraction-brain` (Conversation 2 — your unique approach) writes SEEDS only — the first four sections and `Status: seeds` — and never calls them "the offer". `attraction-free-vs-paid` owns ONLY the `## Value stack` and `## Digital product` sections; `attraction-offer` owns every other section. `attraction-capture` appends under "Notes for Week 2" only.*
 *Doctrine: `shared/attraction-doctrine.md` §7b, §10 · `04-value-proposition/28, 31, 32, 33`.*
 
 **Status:** built in Week 2 on 2026-10-03 (demo) · program definition (name · type · framework · structure · support) added 2026-10-10 (demo) · renamed under the naming rule and the member's pages added 2026-11-02 (demo)

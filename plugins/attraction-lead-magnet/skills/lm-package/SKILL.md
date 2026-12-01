@@ -40,7 +40,7 @@ Pull the Brain (house rule 2). Read `memory/magnets.md` → the row the member m
 `designed` or `live` row, or the one they named) → its campaign folder, and the row's intake block (`Funnel doc:`,
 `Kit doc:`, `Reach:`). Three states:
 - **No written magnet** → one line and the way back: *"Let's write the guide first — say 'set up my lead magnet
-  for agents' and it goes into your Week 3 Kit at the end of that sitting."* → `lm-navigator`.
+  for agents' and it goes into your Week 3 Kit at the end of that sitting."* → `launch-agent-attraction-lead-magnet`.
 - **A magnet but no page outline** (`Funnel doc: —`, no `opt-in-funnel-[slug]-*.txt` in `exports/`) → *"Your guide
   needs its page before it goes in the kit — let's write that first."* → `lm-funnel`, then back here.
 - **Both present** → Step 1.

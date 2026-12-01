@@ -98,7 +98,7 @@ content-log Pillar cell carries Authority / Proof / Perspective by the mapping i
 (the first line, `Status:` — so an `unset` is known before work starts), `memory/content-log.md` (no repeats; this
 video's row if `yt-interview` or `yt-model-breakdown` already wrote one), `identity/avatars.md` (the viewer this
 video is for). Resolve the save spot — `03 · Content/Long-Form/{YYYY-MM-DD · Title}/` (naming per
-`${CLAUDE_PLUGIN_ROOT}/skills/yt-setup/references/drive-structure.md`) — but create nothing yet: the folder and
+`${CLAUDE_PLUGIN_ROOT}/skills/launch-agent-attraction-youtube/references/drive-structure.md`) — but create nothing yet: the folder and
 its first document are made on the Yes that ends reply 1, and reply 2 says where they are, in plain words.
 Missing local Brain → `attraction-brain-sync` first; a tool error is never "no Brain".
 

@@ -35,7 +35,7 @@ no default magnet; a comparison guide is one shape among many). The three laws:
 
 ## Step 0 — The Brain and the offer (silent)
 Pull the Brain (house rule 2). Read `identity/offer.md` → `Status:`. **Seeds, missing, or placeholders** →
-the offer comes first, in this session: hand to `lm-navigator` Step 1 (it shows the offer card, takes the yes,
+the offer comes first, in this session: hand to `launch-agent-attraction-lead-magnet` Step 1 (it shows the offer card, takes the yes,
 builds the document, and returns here). Never recommend a magnet from an unbuilt offer — there is nothing to
 build it from. Read `memory/magnets.md`: a row `written` or `designed` whose intake block reads `Funnel doc: —` → finish the page first
 (one line, then `lm-funnel`); `Kit doc: —` → `lm-package`; a `planned` row with no doc → the pick already happened; confirm it in one line
@@ -196,9 +196,9 @@ Free vs. Paid`, `/32 — Features vs. Benefits`, `/33 — Building Your Irresist
 (`02-prospect-targeting/21`–`/26`) for the pain. Never a lesson number you haven't seen in the index. The
 navigator writes the lesson into the `## Intake · [Magnet title]` block's `Mike's lesson:` field (so the
 magnet writer carries it into the kit's chapter 4 ("Why this one") and nothing re-asks it); the member never sees it.
-- Came through `lm-navigator` → it runs the intake (its Step 4) and hands `lm-magnet` the focus plus the answers.
+- Came through `launch-agent-attraction-lead-magnet` → it runs the intake (its Step 4) and hands `lm-magnet` the focus plus the answers.
 - Entered directly → run the navigator's intake yourself
-  (`${CLAUDE_PLUGIN_ROOT}/skills/lm-navigator/references/intake-questions.md`: saved intake first, at most
+  (`${CLAUDE_PLUGIN_ROOT}/skills/launch-agent-attraction-lead-magnet/references/intake-questions.md`: saved intake first, at most
   five questions, one at a time, pre-answered), write the intake block with the lesson field, then hand
   `lm-magnet` the focus plus the answers. It skips its Phase 1 either way.
 

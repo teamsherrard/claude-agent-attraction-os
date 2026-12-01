@@ -9,7 +9,7 @@ member, the highest-quality file for the Brain.**
    chat, never through a form or a question card with several fields (the owner, 2026-11-02 and 2026-11-14: a
    question that bundles four asks is a question nobody can answer, and process steps are told, never asked —
    the section below). Every turn replays the whole context, so fewer questions = a faster sitting AND a
-   fraction of the usage. The Brain setup (`attraction-brain-setup`) is the one long interview — its 26
+   fraction of the usage. The Brain setup (`launch-agent-attraction-brain`) is the one long interview — its 26
    questions plus three spoken answers, one per turn; inside it, "I don't know" is a placeholder and the next
    question (a consult only on the four questions the setup skill lists: the WHY, the sponsor, the strategy and
    the 12-month number); no open follow-up after a chip selection; no "one block to confirm" — the setup

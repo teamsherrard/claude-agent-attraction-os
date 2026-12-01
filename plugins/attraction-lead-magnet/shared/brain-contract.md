@@ -71,11 +71,11 @@ plugin never reads or writes it.
 ## What this plugin writes (one owner per file)
 | File | Owner skill | Also writes (designated section / append only) |
 |---|---|---|
-| `memory/magnets.md` | `lm-magnet` (creates the file on first run if the Brain predates it; writes the row and the intake block) | `lm-navigator` writes the intake block; `lm-magnet-ideas` adds a `planned` row; `lm-package` → the intake block's `Kit doc:` stamp, and Status `designed` + the `## Current magnet` download link when the member reports the PDF; `lm-funnel` → funnel URL + Status `live` and the intake block's `Funnel doc:` stamp (once the member confirms the page is up); `lm-delivery` → keyword; `lm-analytics` → opt-ins, calls booked, last reviewed |
+| `memory/magnets.md` | `lm-magnet` (creates the file on first run if the Brain predates it; writes the row and the intake block) | `launch-agent-attraction-lead-magnet` writes the intake block; `lm-magnet-ideas` adds a `planned` row; `lm-package` → the intake block's `Kit doc:` stamp, and Status `designed` + the `## Current magnet` download link when the member reports the PDF; `lm-funnel` → funnel URL + Status `live` and the intake block's `Funnel doc:` stamp (once the member confirms the page is up); `lm-delivery` → keyword; `lm-analytics` → opt-ins, calls booked, last reviewed |
 | `memory/list-growth.md` | `lm-nurture` (creates the file; the header, the nurture-sequence table, the newsletter status) | `lm-analytics` appends weekly rows; `lm-partnerships` owns the `## Partners` table |
-| `identity/profiles.md` | **`lm-profiles` (Week 2)** — writes it FIRST (the user's ruling, 2026-10-10): creates the file with the five Short-Form headings in `sf-setup`'s order (`## Instagram` · `## Facebook` · `## TikTok` · `## LinkedIn` · `## YouTube`), the bio text inside each aligned to the funnel's CTA, then its own extra platforms appended AFTER the five; bios are Week 2 homework | the Short-Form plugin's `sf-setup` (Week 4) is the **updater of its five sections**: it refreshes the bio text inside those headings, preserves every extra section `lm-profiles` added and every italic update line, and never deletes or reorders a heading; `yt-setup` confirms `## YouTube` (Week 5). A later `lm-profiles` run reads the file if present and refines inside the same headings |
+| `identity/profiles.md` | **`lm-profiles` (Week 2)** — writes it FIRST (the user's ruling, 2026-10-10): creates the file with the five Short-Form headings in `launch-agent-attraction-short-form`'s order (`## Instagram` · `## Facebook` · `## TikTok` · `## LinkedIn` · `## YouTube`), the bio text inside each aligned to the funnel's CTA, then its own extra platforms appended AFTER the five; bios are Week 2 homework | the Short-Form plugin's `launch-agent-attraction-short-form` (Week 4) is the **updater of its five sections**: it refreshes the bio text inside those headings, preserves every extra section `lm-profiles` added and every italic update line, and never deletes or reorders a heading; `launch-agent-attraction-youtube` confirms `## YouTube` (Week 5). A later `lm-profiles` run reads the file if present and refines inside the same headings |
 | `memory/ideas.md` | the Brain's `attraction-capture` | this plugin marks a `leadmagnet` row **used** — status column only, same row shape |
-| `brain.md` → the **`**Live magnet:**` quick-reference line only** | the Brain's `attraction-brain-setup` owns the file | `lm-magnet` writes the line when it logs a magnet (`[Magnet Name] · keyword GUIDE · funnel URL not live yet`); `lm-funnel` updates it when the page goes live (the URL). The one line in `brain.md` the Brain's contract assigns to this plugin — a mirror of `## Current magnet`, so skills that read `brain.md` first see the live magnet without opening files; nothing else in `brain.md` is ever touched here |
+| `brain.md` → the **`**Live magnet:**` quick-reference line only** | the Brain's `launch-agent-attraction-brain` owns the file | `lm-magnet` writes the line when it logs a magnet (`[Magnet Name] · keyword GUIDE · funnel URL not live yet`); `lm-funnel` updates it when the page goes live (the URL). The one line in `brain.md` the Brain's contract assigns to this plugin — a mirror of `## Current magnet`, so skills that read `brain.md` first see the live magnet without opening files; nothing else in `brain.md` is ever touched here |
 
 **Never written here:** `identity/offer.md` (the Brain's offer skills own it — other plugins learn the live
 magnet from `memory/magnets.md` → `## Current magnet`, not from `offer.md`), `memory/content-log.md` (content
@@ -97,7 +97,7 @@ the weekly check-in reads it; it never appends a scorecard row itself), `memory/
 | Built | Magnet | For (type of agent) | Pain (Mike's five) | Status (planned · written · designed · live · retired) | Campaign folder | Funnel URL | Keyword | Opt-ins (total) | Calls booked (total) | Last reviewed |
 |---|---|---|---|---|---|---|---|---|---|---|
 
-## Intake · [Magnet Name] (written by lm-navigator so a wiped session never re-asks)
+## Intake · [Magnet Name] (written by launch-agent-attraction-lead-magnet so a wiped session never re-asks)
 - Shape: [ ] · Lane: [tool · plan · decision or proof] · Built from: [ ] · For: [ ] · The promise: [ ] · Draws from: [ ] · Opening story: [ ] · Proof (consented): [ ] · Next step: [ ] · Reach: [the booking link · else the email · else @handle — asked once when the Brain holds none] · Materials on file: [ ] · Mike's lesson: [module/lesson — title] · Funnel doc: [YYYY-MM-DD or —] · Kit doc: [YYYY-MM-DD or —] · Taken: [ ]
 ```
 The `## Current magnet` block's one-line shape above is read by every other plugin (`sf-comment-to-dm`,
@@ -133,18 +133,18 @@ Status moves only forward; a retired magnet keeps its row. Opt-ins and calls boo
 Opt-in rate = opt-ins ÷ page visits; blank when visits are unknown — never estimated. "Newsletter sent" is
 yes/no as the member reports it; the plugin never sends.
 
-**`identity/profiles.md`** — this plugin writes it first (Week 2) and the shape is shared with `sf-setup`, the
+**`identity/profiles.md`** — this plugin writes it first (Week 2) and the shape is shared with `launch-agent-attraction-short-form`, the
 Week 3 updater of the five sections. One `## <Platform>` section per platform, in this order: `## Instagram` ·
 `## Facebook` · `## TikTok` · `## LinkedIn` · `## YouTube`. `lm-profiles` writes only the bio text inside each
 section (the identity line is the first line of every bio; the one link is the funnel URL, else the booking
 link) and ends each section it touched with one italic line: `*Updated by the Lead Magnet plugin on YYYY-MM-DD —
-CTA → [the funnel]*`. Platforms `sf-setup` doesn't cover (`## X` · `## Threads` · `## Google Business Profile` ·
+CTA → [the funnel]*`. Platforms `launch-agent-attraction-short-form` doesn't cover (`## X` · `## Threads` · `## Google Business Profile` ·
 `## Brokerage site` · `## Email signature`) are appended AFTER the five, same heading pattern. On a later run,
 whatever header and headings already exist are preserved byte-for-byte outside the bio text. On the first run
 (the file is absent — the normal Week 2 case), `lm-profiles` creates it as:
 ```
 # [Name] — Platform Profiles
-*identity · the bios, one section per platform · owner: the Lead Magnet plugin's lm-profiles (Week 2) writes it first · the Short-Form System's sf-setup (Week 4) refreshes the bio text inside the five sections · yt-setup confirms ## YouTube (Week 5) · the Brain never writes this file*
+*identity · the bios, one section per platform · owner: the Lead Magnet plugin's lm-profiles (Week 2) writes it first · the Short-Form System's launch-agent-attraction-short-form (Week 4) refreshes the bio text inside the five sections · launch-agent-attraction-youtube confirms ## YouTube (Week 5) · the Brain never writes this file*
 
 ## Instagram
 [bio]
@@ -167,7 +167,7 @@ whatever header and headings already exist are preserved byte-for-byte outside t
 - **Five pains (Mike's framing, canonical):** financial uncertainty · lack of support, mentorship, training · technology gaps · limited growth · work-life balance (and recognition).
 - **Pipeline stages:** Identified → Conversation → Call booked → Call held → 3-way → Joined → Onboarded → Active (the AI Admin owns moves; this plugin only reports "calls booked from the funnel").
 - **Compliance status:** unset · set · confirmed. **Offer status:** seeds · finalized by member · built in Week 2.
-- **The canonical CTA button:** "Get the Free Guide" (every button, every page this plugin writes). **The ManyChat keyword for a magnet:** GUIDE (the Short-Form plugin's CTA ladder uses the same word; one keyword per resource) — distinct from the offer's `Comment keyword:` in `identity/offer.md` (the invitation word `attraction-offer` coins; `sf-setup` reads both when it chooses the primary keyword).
+- **The canonical CTA button:** "Get the Free Guide" (every button, every page this plugin writes). **The ManyChat keyword for a magnet:** GUIDE (the Short-Form plugin's CTA ladder uses the same word; one keyword per resource) — distinct from the offer's `Comment keyword:` in `identity/offer.md` (the invitation word `attraction-offer` coins; `launch-agent-attraction-short-form` reads both when it chooses the primary keyword).
 - **The magnet is chosen from the member's offer:** ONE recommendation from `lm-magnet-ideas` (the three kinds — a tool · a plan · a decision or proof piece — weighed silently; the next best, a different kind and a different framework step, only when the member asks for "another idea"; never three at once — Mike, 2026-11-02) — the member says yes; no default magnet; the comparison guide is one shape among many, only when it fits the UVP.
 - **Magnet status:** planned · written · designed · live · retired.
 

@@ -61,7 +61,7 @@ here describing the exact transformation. Each entry is idempotent and safe to r
 A Brain can be on the right schema and still be missing a structural file (a failed push, a manual
 deletion, a plugin that expected a ledger before it existed). For every file in the `aa-1.0` list
 above that is **absent**, create it from the shipped template header
-(`attraction-brain-setup` → `references/brain-template/attraction-brain/…`). Never touch a file
+(`launch-agent-attraction-brain` → `references/brain-template/attraction-brain/…`). Never touch a file
 that exists. In `brain.md`, add any file-map line that is missing (descriptions per the template
 `brain.md`), leaving every existing line and every quick-reference value exactly as it is. Report
 repairs in one plain line.
