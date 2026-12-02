@@ -558,9 +558,11 @@ chat. Never Claude Design, never a design canvas. Three pieces:
   test pictures ("Does this look like you?"), and recorded in `identity/brand-visual.md → ## AI clone` (`Face
   photos:` · `Face model:` · `Look:` · `Logo upload:`).
 - **`yt-thumbnail` — "make my thumbnail"** (also "make my thumbnails", "redo my thumbnail", "change thumbnail 2:
-  …"): THREE FINISHED 16:9 thumbnails from the clone's face photos + the brokerage logo + the brand accent colour
-  (`brand-visual.md → ## Final kit`; none yet → bright yellow #FFD60A and one line says so, never a detour to build
-  the brand), each checked before it is shown, saved into the video's folder when storage is connected, the pick
+  …"): THREE FINISHED 16:9 thumbnails from the clone's face photos + the brokerage logo, in **the member's own
+  thumbnail style** (the owner, 2026-12-02: four parts — colour world · type feel · box and arrow · scene mood — worked
+  out ONCE from `brand-visual.md`'s Final kit / Direction / Creative direction, written as the `Thumbnail style:` line in
+  `## AI clone`, the same on every thumbnail; no brand yet → the bold yellow default and one line says so, never a detour
+  to build the brand; "change my thumbnail style" rewrites the line), each checked before it is shown, saved into the video's folder when storage is connected, the pick
   first, one plain line each, then: *"Upload all three in YouTube Studio under Test and compare — YouTube picks the
   winner. Want a change? Tell me which one and what to change."* No clone yet → it builds the clone first, then
   comes straight back to the video.

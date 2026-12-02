@@ -9,13 +9,13 @@
     {
       "name": "attraction-ai-brain",
       "source": "./plugins/attraction-ai-brain",
-      "version": "0.9.30",
+      "version": "0.9.31",
       "description": "PLUGIN 1 — install first. The Agent Attraction Brain: one shared brain (who you are as a leader, your story, what you can teach, who your story speaks to, your numbers, your voice) every other system reads. 'Set up my attraction brain' is four short conversations and three answers in your own voice, one plain question at a time; then every tool knows you and you get your Brain Book. Also the Daily Debrief, Prospect Radar, the Brokerage Model Expert, the Rev Share Calculator and Capture."
     },
     {
       "name": "maa-claude-support",
       "source": "./plugins/maa-claude-support",
-      "version": "0.2.31",
+      "version": "0.2.32",
       "description": "PLUGIN 2 — install with Plugin 1. MAA Claude Support: the help desk for the Master Agent Attraction cohort. Say \"help\" for any Claude question, a look-only diagnosis, a setup audit, what week you're in and the catch-up plan, and \"what did Mike say about…\" answered from the full MAA lesson knowledge base with the lesson to rewatch. Read-only by constitution; routes every fix to the skill that owns it."
     },
     {
@@ -39,7 +39,7 @@
     {
       "name": "attraction-youtube-system",
       "source": "./plugins/attraction-youtube-system",
-      "version": "0.14.2",
+      "version": "0.14.3",
       "description": "PLUGIN 6 — install in Week 5 (date to be confirmed). The Long-Form Authority Engine: one sitting sets up your channel (your calendar link is the call), builds your Game Plan on the four pillars, puts your next 30 days on your board, switches on your Monday Kickoff with your Yes, and hands you your first video as one complete package: the script in both forms, the title and description, three thumbnail ideas. Your AI clone, built once, turns them into three finished thumbnails. Requires Plugin 1."
     },
     {

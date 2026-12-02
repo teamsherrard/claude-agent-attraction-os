@@ -2,15 +2,15 @@
 name: yt-thumbnail
 description: >
   Makes three FINISHED YouTube thumbnails for an agent attraction video (brokerage models, why I joined,
-  recruiting, revenue share, growing a team, an interview) in the chat, from the member's own AI clone,
-  their brokerage logo and their brand colour, through their Higgsfield connector — the Agent Attraction
-  YouTube System (Week 5). Reads the three thumbnail ideas from the video's package (PART 3) when they
-  exist, otherwise writes them; one picture per idea; checks each itself (is it them, story, words and
-  logo exact, phone test) before the member sees it; saves them with the video and hands them over for
-  YouTube's Test and compare. No clone yet → builds it first with the AI Clone skill and comes back.
-  Pictures spend the member's Higgsfield credits, so they are made only when the member asks, never by a
-  scheduled run. Trigger on: "make my thumbnail", "make my thumbnails", "redo my thumbnail", "change
-  thumbnail 2", "thumbnails for my agent video", "design my attraction thumbnail".
+  recruiting, an interview) in the chat, from the member's own AI clone, their brokerage logo and their own
+  thumbnail style (four parts from their Week 3 brand, worked out once), through their Higgsfield
+  connector — the Agent Attraction YouTube System (Week 5). Reads the three thumbnail ideas from the
+  video's package (PART 3) when they exist, else writes them; one picture per idea; checks each itself (is
+  it them, story, words and logo exact, in their style, phone test) before the member sees it; saves them
+  with the video; hands them over for YouTube's Test and compare. No clone yet → builds it first. Pictures
+  spend the member's Higgsfield credits: made only when the member asks, never by a scheduled run. Trigger
+  on: "make my thumbnail", "make my thumbnails", "redo my thumbnail", "change thumbnail 2", "change my
+  thumbnail style", "redo my last thumbnails in my brand", "thumbnails for my agent video".
 ---
 
 # Agent Attraction Thumbnail Maker — three finished pictures, here
@@ -45,9 +45,10 @@ over has all six:
    logo sign, documents, cash, arrows. Rich, saturated, detailed. Never flat, never a template, never clip-art.
 3. **Depth.** Three layers: the member in front (sharp, a warm rim light on hair and shoulders), the story objects in
    the middle with their own shadows, a real scene behind, slightly soft. Things overlap.
-4. **Type.** Two lines, 2 to 5 words in all. Line one in heavy white capitals with a thick black outline and a hard
-   shadow. Line two in black capitals inside ONE slanted solid box in the brand's accent colour. A slight tilt. One
-   hand-drawn red arrow from the words to the story object.
+4. **Type.** Two lines, 2 to 5 words in all, filling about a third of the frame. Line one is the heavy plain line;
+   line two sits inside ONE solid box in the member's accent colour. The typeface feel, the box shape, the tilt and
+   the arrow colour come from the member's thumbnail style (below), the same on every thumbnail they make. One arrow
+   from the words to the story object.
 5. **A big, expressive member.** Head about a quarter of the frame width, at least one hand in the picture, an
    emotion that matches the words.
 6. **The brokerage as a character.** The member's brokerage logo is a hero: on a building, a sign, a card or a glossy
@@ -106,15 +107,63 @@ face appears only from the guest's own photo, sent in this chat, with the consen
   monogram) — say which in one line. None → ask once: *"Send me your brokerage's logo as an image and I'll put it in your thumbnails."*
   Upload it the same way as a photo (the widget as the fallback) and write its id to `Logo upload:`. Always pass the logo as a picture; never ask
   the image model to draw a logo from memory.
-- **The brand:** the accent colour from `identity/brand-visual.md` — `## Final kit → Colors` (the role "accent"),
-  else `## Direction → Accent`. Neither → bright yellow (#FFD60A), and say so in one line at the close (not again when
-  this chat's close already said it); never a detour to build the brand first. The same accent goes on
-  every thumbnail so the channel looks like one channel.
+- **The thumbnail style:** the `Thumbnail style:` line in the Brain's `## AI clone` block. Present → use it as
+  written, say nothing. Absent → work it out now with "The member's thumbnail style" below, write the line, and use
+  it. Never a detour to build the brand first, never a question to the member.
 - **The rules:** `identity/compliance.md` — the first line `Status:` (Compliance, below), how the brokerage name and
   logo may appear, the AI-likeness line.
 - **An interview whose story needs the guest's face:** the pipeline notes the guest's consent to an AI-made picture →
   ask once: *"Send me a photo of [guest] — only if they've said yes to being on the thumbnail."* No consent noted, or
   no photo → words and story only, no question.
+
+## The member's thumbnail style (worked out once — their brand, lightly)
+
+Every member's thumbnails keep the six-point standard. Four things, and only these four, change with their brand, and
+they stay the same on every thumbnail the member makes so their channel looks like one channel and like nobody else's
+(the owner, 2026-12-02: with one fixed look every member's thumbnails looked the same, above all members at the same
+brokerage).
+
+Read `identity/brand-visual.md`: `## Final kit` (Colors with roles, Fonts, Locked look) first, else `## Direction`
+(Colors, Font direction), and `## Creative direction` (Energy, Type, Photos).
+
+| The style part | Read | Becomes |
+| --- | --- | --- |
+| **Colour world** | Final kit → Colors: the dominant (or primary) and the accent | Accent (hex) = the box. Dominant (hex) = the tint of the scene: the sky, the light, the props (the clipboard, the warning sign, the pie chart). Never the member's skin; the brokerage logo keeps its own colours. |
+| **Type feel** | Creative direction → Type | *classic* → "an elegant heavy high-contrast serif typeface, capitals, perfectly level". *modern* → "a friendly, very bold rounded sans-serif typeface, capitals, perfectly level". *bold* → "an ultra-heavy condensed italic sans-serif typeface, capitals, tilted 4 degrees upward". |
+| **Box and arrow** | the same Type word | *classic* → "a rectangular box with square corners", a thin elegant arrow. *modern* → "a pill shape with fully rounded ends", a bold hand-drawn arrow. *bold* → "a slanted parallelogram box", a thick hand-drawn arrow. The arrow takes the accent colour, or white with a dark outline when the accent is dark. Red only when red is the member's own colour. |
+| **Scene mood** | Creative direction → Photos and Energy | *moody* → dusk, blue hour or night. *bright* → a sunny day, airy. *clean cut-out* → clean soft daylight or a bright interior. Energy 1 or 2 → soft shadows, calm, "rich but not neon". Energy 4 or 5 → hard contrast, dramatic light. |
+
+Rules that keep it readable:
+- Line one is white (or cream) with a dark outline on dark scenes, and the brand's dark colour with a thick white
+  outline on bright scenes.
+- The word inside the box is black or white, whichever reads better on the accent. A pale accent (cream, blush, light
+  grey) cannot carry a box: use the dominant colour for the box and the accent for the arrow.
+- The member wears a plain top in one of their brand's neutral colours. No logo on clothing.
+- The three thumbnails of one video still differ in story, side and expression. The scene mood may shift one step
+  (dusk, then night) but never leaves the style.
+
+Write it once as one line in `## AI clone`, in plain words with the codes, for example:
+`Thumbnail style: navy (#0B1F3A) scene, gold (#D4A017) box · classic serif, level, square box, thin gold arrow · blue hour, calm, soft light · set 2026-12-02`
+
+**Brand files handed over in the chat.** When the member attaches their style sheet or brand files from Claude Design
+(a picture, a PDF, or the design system zip) or says "here is my brand", read the colours with their roles, the
+heading typeface and the overall feel straight off those files, work out the thumbnail style from them with the table
+above (a serif heading = classic, a rounded or geometric sans = modern, a heavy condensed or italic sans = bold), write
+the `Thumbnail style:` line, and say in one line what you took. This wins over an empty Brain, and it is also how
+"redo my last thumbnails in my brand" works: remake each of the last three with the SAME story, words, side and
+expression, changing only the four style parts (a fresh render with the face photos and the logo, not a fix pass,
+because the whole colour world changes). Ask once before remaking, since it spends their credits.
+
+**No brand on file at all and none handed over** (the Week 3 brand chat has not run) → the default style: yellow
+(#FFD60A) box, heavy condensed capitals tilted 3 degrees, a slanted box, a red hand-drawn arrow, vivid saturated
+scenes. Say once at the close: *"I had no brand on file, so I used a bold yellow look. Once your Week 3 brand is done,
+your thumbnails take your colours and style."* (not again when this chat's close already said it). Do not write the
+line in this case, so the real style is picked up later.
+
+The first time a member sees thumbnails in their style, add one plain sentence at the close: *"These are in your
+brand's look: [colour] with a [classic / modern / bold] headline. Say 'change my thumbnail style' any time."*
+**"Change my thumbnail style"** (bolder, calmer, a different colour, a different box) rewrites the line and nothing
+else; thumbnails already made are left alone unless the member asks.
 
 ## Step 3 — Three stories (the ideas — written before any picture)
 
@@ -173,12 +222,13 @@ Build the prompt from this tested template. Fill every slot; keep the rule lines
 
 ```
 IMAGE REFERENCES: images 1 and 2 are real photos of the SAME person who appears in this thumbnail. Image 3 is a company logo.
-A professional, high-click-rate YouTube thumbnail, 16:9, a richly detailed AI-rendered composite with vivid saturated colour, high contrast and strong DEPTH in three layers: a sharp foreground person, mid-ground 3D story objects, and a background scene that is slightly out of focus. NOT flat, NOT a template, NOT clip-art.
+A professional, high-click-rate YouTube thumbnail, 16:9, a richly detailed AI-rendered composite with strong DEPTH in three layers: a sharp foreground person, mid-ground 3D story objects, and a background scene that is slightly out of focus. NOT flat, NOT a template, NOT clip-art.
+BRAND STYLE (apply to everything except the person's skin and the logo): <the feel in three or four words>. Colour world: <dominant colour name (hex)> and <accent colour name (hex)> with <white / cream> highlights. <The scene mood: light, contrast>.
 STORY: <the one-sentence story>.
-PERSON (foreground, <LEFT / RIGHT> side): the <man / woman> from images 1 and 2. IDENTITY LOCK: photographic identity match, same face shape, bone structure, eyes, nose, lips, jawline, skin tone, hairline and <their hair, and beard or glasses if any, in a few words — from the Brain's Look: line>. Same age, do not beautify. Expression: <the feeling, described on the face>. Wearing <a plain top in a named colour>, chest-up, large and close, the head about a quarter of the frame width, clear space above the hair. <What the hand does toward the story object>, arm clearly attached. Natural true skin colour, a bright warm rim light on the shoulders and hair edge separating them from the background.
-MID-GROUND (<where>): <the 3D story objects, glossy, each casting a soft shadow, slightly tilted>.
+PERSON (foreground, <LEFT / RIGHT> side): the <man / woman> from images 1 and 2. IDENTITY LOCK: photographic identity match, same face shape, bone structure, eyes, nose, lips, jawline, skin tone, hairline and <their hair, and beard or glasses if any, in a few words — from the Brain's Look: line>. Same age, do not beautify. Expression: <the feeling, described on the face>. Wearing <a plain top in a named colour>, chest-up, large and close, the head about a quarter of the frame width, clear space above the hair. <What the hand does toward the story object>, arm clearly attached. Natural true skin colour, <a rim light in the scene's colour: warm gold / bright white / the accent> on the shoulders and hair edge separating them from the background.
+MID-GROUND (<where>): <the 3D story objects in the brand colours — "a glossy 3D <dominant colour> clipboard", "a glossy 3D <accent colour> warning triangle" — each casting a soft shadow, slightly tilted>.
 BACKGROUND: <the real scene: a modern glass brokerage office building with one large illuminated sign showing the logo from image 3 reproduced EXACTLY (same letter shapes, same words) / a bright office / a street>, <the sky and light, saturated>, slight blur.
-HEADLINE (top <opposite side>): two lines in ultra-heavy condensed sans-serif capitals, tilted 3 degrees. Line one reads exactly "<LINE ONE>" in white letters with a thick black outline and a hard black drop shadow. Line two reads exactly "<LINE TWO>" in black letters inside a solid <accent colour (hex)> slanted box with a black outline. Each line is at least one sixth of the frame height. A thick hand-drawn red arrow with a white outline curves from the box to <the story object>.
+HEADLINE (top <opposite side>): two lines in <the type feel from the thumbnail style>. Line one reads exactly "<LINE ONE>" in <white letters with a thick dark outline and a hard shadow / dark (hex) letters with a thick white outline and a soft shadow>. Line two reads exactly "<LINE TWO>" in <black / white> letters inside a solid <accent colour (hex)> <box shape from the thumbnail style>. Each line is at least one sixth of the frame height. <The arrow from the thumbnail style> curves from the box to <the story object>.
 RULES: the headline, the one logo and nothing else carry writing; documents show only grey lines, banknotes show no readable numbers. No other logos, numbers or watermarks. Keep the bottom-right corner free of words. 5% clear margin on every edge. Nothing covers the face.
 ```
 
@@ -213,6 +263,9 @@ call at Step 6, never a picture at a time.
 8. **Phone test.** At 320 pixels wide the words, the face and the story object still read instantly.
 9. **Not look-alikes.** Three different scenes, sides and expressions.
 10. **Safe.** No money numbers, no "#1/best", no put-down of a named brokerage; the brokerage's mark as the rules allow.
+11. **In their style?** The box is their accent colour, the type feel and box shape match their `Thumbnail style:`
+    line, and it looks like the member's earlier thumbnails. A thumbnail that drifted back to the default yellow
+    look is a fail.
 
 | What you saw | Change |
 | --- | --- |
@@ -245,8 +298,10 @@ Tell me which one and what to change."*
 
 - Only two passed → show the two and say plainly: *"The third one was not clean enough to hand you, so I left it out.
   Say the word and I'll take another run at it."*
-- No brand colour on file → *"I had no brand colour for you, so I used yellow — your brand colour goes on them once
-  your brand kit is made."* (not again when this chat's close already said it)
+- No brand on file and none handed over → *"I had no brand on file, so I used a bold yellow look. Once your Week 3
+  brand is done, your thumbnails take your colours and style."* (not again when this chat's close already said it).
+  The first thumbnails in their style → *"These are in your brand's look: [colour] with a [classic / modern / bold]
+  headline. Say 'change my thumbnail style' any time."*
 - These are AI-made pictures of the member: where `identity/compliance.md` or the platform asks for a disclosure,
   remind them in one line.
 
@@ -254,7 +309,10 @@ Tell me which one and what to change."*
 
 "Bigger words", "different background", "more serious face", "swap the object", "change thumbnail 2: …": the fix pass
 on that one thumbnail, the Step 5 checks again, the other two left alone, the saved file replaced. "Redo my
-thumbnail" with a new title → the whole run again for that video. Which video a change is for: Step 2.
+thumbnail" with a new title → the whole run again for that video. "Redo my last thumbnails in my brand" → the three
+remade in the member's style, same story, words, side and expression (the style section above; asked once — credits).
+"Change my thumbnail style" → the `Thumbnail style:` line rewritten, nothing remade unless asked. Which video a change
+is for: Step 2.
 
 ## Compliance (3-state — never a stop, never a detour)
 
