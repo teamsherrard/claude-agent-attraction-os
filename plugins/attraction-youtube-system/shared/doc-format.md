@@ -200,7 +200,7 @@ READ THIS FIRST
 ════════════════════════════════════════════
 YOUR NEXT 7 DAYS
 ════════════════════════════════════════════
-   1.  YOUR FIRST VIDEO — your blueprint, "{the exact title}" · {inside setup: your complete package — the script in both forms, your title and description, your thumbnail brief — comes at the end of this sitting (never "is in this video's folder" before the close has written it) | on demand later, the package written: your complete package — the script in both forms, your title and description, your thumbnail brief — is in this video's folder | on demand, none written yet: your complete package comes with "make my attraction video: {title}"} · you film it {the day, in words — "Sat, Nov 28"} on your phone in Instagram's free Edits app (it has a teleprompter)
+   1.  YOUR FIRST VIDEO — your blueprint, "{the exact title}" · {inside setup: your complete package — the script in both forms, your title and description, your thumbnail ideas — comes at the end of this sitting (never "is in this video's folder" before the close has written it) | on demand later, the package written: your complete package — the script in both forms, your title and description, your thumbnail ideas — is in this video's folder | on demand, none written yet: your complete package comes with "make my attraction video: {title}"} · you film it {the day, in words — "Sat, Nov 28"} on your phone in Instagram's free Edits app (it has a teleprompter)
    2.  YOUR FIRST INTERVIEW — your third video · invite {the guest's first name} — {from your organization list | from your wins on file | the guest you saved}: {their story in one line} · say "set up an agent interview" and I write your question list   {no guest named — the normal first-time member — this line reads: "2.  YOUR FIRST INTERVIEW — your third video · someone successful in your upline, downline or brokerage — you name them · say \"set up an agent interview\" and I write your question list, no script" — never "the first agent you have helped", never a template's example name}
    3.  YOUR ONE CHANNEL FIX — {the one fix, in plain words — a channel not pasted yet: "paste the two pieces marked 'paste today' in your Channel Page"; while your brokerage's wording is not on file yet: "say \"paste my compliance link\" (two minutes), then \"repair my channel for agents\", then paste the two pieces marked 'paste today' in your Channel Page"; no calendar link on file: "paste me your calendar link (the Calendly page you set up in Week 3) and say \"repair my channel for agents\" — it goes into every piece"}   {nothing left to fix — this line reads: "3.  YOUR CHANNEL — set. Nothing to fix this week."}
 
@@ -368,7 +368,9 @@ TITLE NOTES   (the Brain's copy — not printed in the document)
 older `Script`, `Kickoff Brief — …`, `SEO Package — …`, `Thumbnail Brief — …` and `Interview Prep — …` documents are
 folded into it (an older folder that holds them is read, never rewritten; the Kickoff's NOTE is still kept at
 `exports/youtube-kickoff-YYYY-MM-DD.txt`). To the member it is "your package"; its parts are "your script" (both
-forms), "your title and description" and "your thumbnail brief". **Never on the page:** a first Short, "extra footage
+forms), "your title and description" and "your thumbnail ideas" (the three ideas; the finished pictures — "your three
+thumbnails" — are made in the chat by "make my thumbnail" and saved in the video's folder, never on this page; house
+rules §18). **Never on the page:** a first Short, "extra footage
 to film", a notes block, a reference video, a competitor's video; "b-roll" is never said to the member. A filming
 line only when the Brain holds a filming window (`Film day:` — one line: where, what to wear). "edit my script: [what
 to change]" makes one targeted change and re-saves the document; "bullets only" hands back the breakdown alone. The
@@ -382,7 +384,7 @@ VIDEO — "{THE EXACT TITLE}"
 About {n} minutes  ·  For: {the type of agent}  ·  {A topic video / An interview / A model video}  ·  Recording: {the day, in words}  ·  Publishing: {the day, in words}
 {only while compliance is unset, one line:}  HOLD UNTIL YOUR COMPLIANCE BASICS ARE SET — say "paste my compliance link" (two minutes) before this video goes out.
 {only when the Brain holds a filming window, one line:}  Film day: {where · what to wear}
-How to read this page: your breakdown first (read it on the day), then your full script (paste it into the Edits app's teleprompter, press record, read), then your title and description, then your thumbnail.
+How to read this page: your breakdown first (read it on the day), then your full script (paste it into the Edits app's teleprompter, press record, read), then your title and description, then your thumbnail ideas.
 
 ════════════════════════════════════════════
 PART 1 — THE SCRIPT
@@ -410,14 +412,27 @@ Pinned comment:  "{the guide's link + "comment GUIDE and I'll send it" + one rea
 Playlist:  {this video's playlist, by its exact name}   ·   End screen:  {the next video — a first video: the playlist alone} + subscribe
 
 ════════════════════════════════════════════
-PART 3 — THE THUMBNAIL   (for Higgsfield, where you make your thumbnails: upload your photo, paste the backdrop, add the words)
+PART 3 — THE THUMBNAIL   (three ideas; say "make my thumbnail" in our chat and I make all three finished pictures from your AI clone)
 ════════════════════════════════════════════
-Make this one first:  Thumbnail {1 / 2 / 3}
-   ──── THUMBNAIL 1 ────
-   The words on it (3–5, never the title's):  {…}   ·   Your expression:  {…}   ·   The backdrop:  {one ready-to-paste prompt — the scene, where you sit in the frame, your brand's colours in plain words, "16:9, 1280×720, clear space for the words, no text in the image"}   ·   Photo to upload:  {which of your own photos}
-   ──── THUMBNAIL 2 ────   {the same three lines — the one change from thumbnail 1}
-   ──── THUMBNAIL 3 ────   {the same}
-When they're made: drop the finished thumbnails into this video's folder and say "my thumbnail is done".
+Thumbnail 1 is my pick. YouTube can test all three — upload them all under Test and compare and it picks the winner.
+
+1 — MY PICK
+The words on it:    {line one / line two — 2 to 5 words in all, never the title's words}
+The story:          {one sentence: the scene the eye reads in half a second, and what you do in it — stop it, point at it, hold it}
+Your face:          {the expression — serious or sceptical for a warning, an eyebrow up for a question, shock for a reveal, a smile only for a payoff}
+
+2
+The words on it:    {…}
+The story:          {… a different kind of scene — one dusk, one bright daytime, one indoors across the three}
+Your face:          {…}
+
+3
+The words on it:    {…}
+The story:          {…}
+Your face:          {…}
+
+{only where the member's brokerage rules ask for it: "Your brokerage's mark, never another brokerage's · say it is an AI-made picture if your brokerage's rules ask you to"}
+When you're ready: say "make my thumbnail" and the three pictures are made here and saved with this video.
 
 ────────────────────────────────────────────
 {the footer — the story used · Facts checked — {claim} ({source}, {the date, in words}); the compliance check is run before saving and is never printed}
@@ -590,7 +605,7 @@ For {the type of agent}  ·  A model video  ·  Your model notes were last check
    {comparison videos only: Mike's caution stated to the member — facts only, sourced and dated, what each offers and who it fits, a trade-off named only for the member's own model; never a negative word about a brokerage or person}
 
 ──────────────── TITLE SET ────────────────
-1.  {title}   2.  {title}   3.  {title}   ·  thumbnail words (different from the title): {3–5 words}
+1.  {title}   2.  {title}   3.  {title}   ·  thumbnail words (different from the title): {2–5 words, two lines}
 
 ──────────────── WHEN TO RE-MAKE IT ────────────────
 Re-make this video when your brokerage changes its model, or in a year — your model notes were last checked {Month Year}.

@@ -92,7 +92,7 @@ outranks complex and clever. Then the mechanics:
   never a contact line, a phone, an email, a social handle or "find me on …". The brokerage name and license display
   as `compliance.md` requires live in the disclosure block, the LAST block of the description. One order in every
   file: line 1 the call with the calendar link, line 2 the guide, the body, the chapters, the disclosure block last. **The description is part of
-  every video's package** (Mike, 2026-12-01 — the script in both forms, this optimization, the thumbnail brief in
+  every video's package** (Mike, 2026-12-01 — the script in both forms, this optimization, the three thumbnail ideas in
   ONE document); there is no default description set in Studio any more — every video pastes its own.
 - Then a **150–250 word** summary in the member's voice, written for the viewer: who it's for, what they'll get,
   the niche phrase 2–3×, secondary phrases once each, natural language. **No compensation words — no splits, caps,
@@ -114,14 +114,14 @@ long-tail version · one to three secondaries (the niche phrase, the model phras
 each. Never single generic words, never a competitor's name as a tag, never misleading.
 
 ## Thumbnails (doctrine §9 is the source of truth)
-This plugin writes **thumbnail text** (3–5 words, different from the title) and the **thumbnail brief** — the third
-part of every video's package (Mike, 2026-12-01; `yt-thumbnail` — one shape; house rules #18): three directions for
-Higgsfield — the words on it, the expression, the backdrop — and the one to make first; for each, the image prompt to
-paste, which of the member's own photos to upload, and the words to add. The cohort's members make their thumbnails in
-**Higgsfield** (the owner, 2026-11-14) — the brief goes there and nowhere else. The look: the member's face with a
-real expression, branded
+This plugin writes **thumbnail text** (two lines, 2–5 words in all, different from the title) as **the three
+thumbnail ideas** — the third part of every video's package (Mike, 2026-12-01; updated 2026-12-01; house rules §18):
+each the words on it · the story · your face, the first one the pick; the story bank and the headline rules are
+`yt-thumbnail`'s Step 3. The finished pictures are made in the chat by "make my thumbnail" (`yt-thumbnail`), from the
+member's AI clone ("build my AI clone" — `yt-ai-clone`) through their own Higgsfield connector — never Claude Design.
+The look: the member's face with a real expression, branded
 contrasting colours, simple, visuals that support the title without repeating it. Three per video; let YouTube
-test. Interview thumbnails: both faces, the transformation in 3–5 words. Model thumbnails: the model's name is
+test. Interview thumbnails: the guest's transformation in 2–5 words (the AI clone is only ever the member's face; the guest's face only from the guest's own photo, with consent). Model thumbnails: the model's name is
 fine, numbers are not.
 
 ## Long-tail generation (append to the primary phrase)

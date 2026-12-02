@@ -5,9 +5,9 @@ description: >
   complete, in TWO replies: reply 1 proposes the title, how it opens (three ways) and the story, and
   waits for a Yes; reply 2 saves the whole package in ONE document — the script in both forms (the
   breakdown with the opening word for word, the full 8 to 12 minute teleprompter script), the title
-  and description (the calendar link on line 1, the free guide on line 2), the thumbnail brief for
-  Higgsfield — fills the card and closes. An interview gets its question list and invite, no script.
-  Never a reference video or trailer; the thumbnail is in the package, never a separate Yes. After
+  and description (the calendar link on line 1, the free guide on line 2), three thumbnail ideas —
+  fills the card and closes; "make my thumbnail" then makes the pictures. An interview gets its
+  question list and invite, no script. Never a reference video or trailer. After
   publish: the content-log row and, on a Yes, the clip scripts. Never posts. Trigger on: "make my
   attraction video", "let's make the agent video", "build this attraction video", "make this agent
   interview video", "make this model breakdown video for agents", "my video is published", or an
@@ -28,12 +28,14 @@ document. The member only ever feels "we're making my video." Apply
 [title]`** — one document in the video's folder holding, in order: **PART 1 THE SCRIPT** (both forms) · **PART 2 THE
 OPTIMIZATION** (the title and two spares; the description — line 1 the call with the calendar link, line 2 the free
 guide with its link, the body, the chapters, the disclosure block; the tags; the pinned comment) · **PART 3 THE
-THUMBNAIL** (three directions for Higgsfield — the words, the expression, the backdrop — and the one to make first)
+THUMBNAIL** (the three thumbnail ideas — the words on it · the story · your face — the first one the pick)
 — the layout in `${CLAUDE_PLUGIN_ROOT}/skills/yt-script/references/script-format.md`. **Nothing else**: no "extra
 footage to film", no props, no notes section, no "first Short", no three ways to open in the document. The same
 three parts are the card: 🎬 SCRIPT · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT. **The optimization and the
-thumbnail are IN the package — never a separate step the member asks for**; the old split ("say Yes and I'll write
-your thumbnail sheet and your title and description") is gone.
+thumbnail ideas are IN the package — never a separate step the member asks for**; the old split ("say Yes and I'll
+write your thumbnail and your title and description") is gone. **The finished pictures are not made in this chat's
+package step** — the close ends with one line, no question, and the member's phrase is the yes (house rules §18):
+"make my thumbnail" runs `yt-thumbnail`, which makes the three pictures in the chat from the member's AI clone.
 
 **Week 5 rules that bind every video** (the rewire brief, 2026-11-14 — where older text disagrees, these win):
 - **Two CTAs, two keywords.** The resource is the Week 2 guide — `memory/magnets.md → ## Current magnet` (keyword
@@ -70,8 +72,8 @@ your thumbnail sheet and your title and description") is gone.
 - **Cadence** is the `Cadence:` line of `identity/channel.md → ## Game Plan anchors` — one video a week the
   default for the first month, two the step-up. This chat makes one video regardless.
 - **Member-facing words:** Week 5; "your content board", "its card", "the YouTube tab at the top of your board";
-  "your video" / "your video's package" (the document), "your thumbnail brief" (the member makes the
-  thumbnail in Higgsfield), "your title and description" (never "the SEO package"), "how it opens" / "three ways
+  "your video" / "your video's package" (the document), "your thumbnail ideas" (PART 3), "your three
+  thumbnails" (the finished pictures, made by "make my thumbnail"), "your AI clone", "your title and description" (never "the SEO package"), "how it opens" / "three ways
   to open" (never "the hook"), "your Game Plan", "your four pillars" / "a topic video", "your pace", "your filming
   day", "your Channel Page"; never lane, niche, bucket, pillar, cadence, SEO or packaging in a sentence the member
   reads (they stay in the Brain's rows); never a footage list, "b-roll" or "extra footage" — the editor finds its
@@ -81,7 +83,7 @@ your thumbnail sheet and your title and description") is gone.
   the member.
 
 > If the member wants one piece only (just the title and description for a video made outside the system, just the
-> thumbnail brief), jump to that skill; never force the whole sequence. A video made in the system always gets
+> thumbnails — "make my thumbnail"), jump to that skill; never force the whole sequence. A video made in the system always gets
 > the whole package.
 
 ## The two replies — one step, then wait (the owner, 2026-11-15: "it should WAIT for me")
@@ -90,21 +92,21 @@ is one, and ends on its stop line or its close; nothing of reply 2 is read, buil
 answers. "Do it all" runs straight through only when the member says so — never offered.
 1. **The direction** (Steps 0–1) — the title · how it opens, three ways, the recommended one first · the story it
    will use. Nothing is written or saved before the Yes. It ends: *"Say **Yes** and I'll make your video — the script,
-   your title and description, your three thumbnails — or tell me what you'd change. **Your turn.**"*
+   your title and description, your three thumbnail ideas — or tell me what you'd change. **Your turn.**"*
 2. **The package, saved — and the close** (Steps 2–4) — the whole video in the one document (Mike, 2026-11-23: the
    bullet breakdown with the opening word for word AND the full 8 to 12 minute teleprompter script; Mike,
-   2026-12-01: the optimization and the thumbnail in the same document), the card filled, then the close (Step 4).
+   2026-12-01: the optimization and the thumbnail ideas in the same document), the card filled, then the close (Step 4).
    It opens *"✓ You chose your title and how it opens."* and shows the title, the opening line, about how many
-   minutes it runs, the thumbnail to make first and where it is saved — never the whole script in the chat. The
+   minutes it runs, the thumbnail pick and where it is saved — never the whole script in the chat. The
    parts follow from the opening the member has just approved, so they are built together — never a wait between
-   them, never a Yes for the thumbnail or the title and description.
+   them, never a Yes for the thumbnail ideas or the title and description.
 A change at the stop → make it, show only what changed, the same stop line again; a question → one plain answer,
 then the stop line; silence is never a Yes. A change after the package is saved is the member's phrase — *"edit my
 script: [what to change]"* (`yt-script`) — one targeted change, re-saved; nothing else re-done.
 **An interview — two replies, no script** (the question list and the invite are `yt-interview`'s; Mike, 2026-11-23):
 reply 1 is the direction (the title, the guest, how the member opens — unscripted, from the moments they will hear)
 and ends *"Say **Yes** and I'll make your video — the questions and the invite, your title and description, your
-three thumbnails — or tell me what you'd change. **Your turn.**"*; the Yes brings Steps 2 to 4 as one reply, PART 1
+three thumbnail ideas — or tell me what you'd change. **Your turn.**"*; the Yes brings Steps 2 to 4 as one reply, PART 1
 being THE GUEST.
 
 ## Step 0 — Set up the video (reply 1 begins — nothing is written yet)
@@ -130,9 +132,9 @@ and the setup sitting hands over the first video's complete package.) This video
 with all three parts, or its card's 🎬 SCRIPT · 🔍 OPTIMIZATION · 🖼 THUMBNAIL are filled → **nothing is rewritten and
 nothing is asked**: ONE reply, no stop — *"Your video is already complete — [where it is saved, in plain words]."*
 (the Kickoff's: *"Your Monday Kickoff already made your video, complete — [where]."*) · the opening line · the
-thumbnail to make first · then the close's lines (Step 4: the two phrases, the filming line, the editing line, the
+thumbnail pick · then the close's lines (Step 4: the two phrases, the filming line, the editing line, the
 compliance line when due). A change the member wants → *"edit my script: …"*, named in the close. **A folder from an
-older Brain holding a `Script` document (and maybe a `Thumbnail Brief` or an `SEO Package`) but no `Video — [title]`**
+older Brain holding a `Script` document (and maybe a retired `Thumbnail Brief` or an `SEO Package`) but no `Video — [title]`**
 → the script is never rewritten (Mike, 2026-11-23); ONE reply, no stop: *"Your video is already written — I'm
 completing its package around it."* — the missing parts written into one `Video — [title]` (the older documents
 folded in, nothing deleted), the card in the locked order, the close. **A Kickoff draft from an older Brain with a
@@ -140,7 +142,7 @@ script START and no `Script`**, or a card seeded at `Idea` with only its title �
 the title, opening and story back for the Yes, and reply 2 makes the package (Step 2).
 **Filmed or not is read from the date, never asked:** today is on or after the row's Recording date → it is
 treated as filmed — say one line (*"I've marked it as filmed — tell me if it isn't yet."*); **the title and the
-opening are fixed** (they are on camera); the thumbnail brief name the photos taken on film day; the card and
+opening are fixed** (they are on camera); the thumbnail ideas stand as written (the pictures come from the AI clone, never from film-day photos); the card and
 the calendar row go to `Recorded`, never back to `Scripted`; and the close says only the editing line. Today is
 before the Recording date → not filmed yet: the usual "before you film" lines apply, the Status stays `Scripted`, and
 the title and the opening stay as the package has them unless the member asks for a change.
@@ -151,7 +153,7 @@ the title and the opening stay as the package has them unless the member asks fo
 idea came from them) `memory/ideas.md` · `memory/intel.md` · Step 2 → `identity/publishing.md` (the `Keyword:`
 line) · `identity/content-pillars.md` · Step 3 → `identity/publishing.md` (the `Content board:` line) · Step 7 →
 `config.md` (the `Monday Kickoff task:` line of `## YouTube (Week 5)`). The script skill opens its own files in its
-own step — and inside it the optimization's and the thumbnail's method files, and `yt-leads` only for the Starter
+own step — and inside it the optimization's method file and the thumbnail ideas' story bank (`yt-thumbnail` Step 3), and `yt-leads` only for the Starter
 Resource fallback — never here.
 
 ## Step 1 — The direction (reply 1 — proposed, never built; then wait)
@@ -224,14 +226,14 @@ description — line 1 the call in the law's shape ending `Book a call: [the cal
 title]: [the funnel URL] (or comment GUIDE and I'll send it)`, the body, the chapter names (their times come from the
 edit — Step 5), the disclosure block — the tags, the hashtags, the pinned comment (the guide's link + "comment
 GUIDE"), the playlist by its exact name and the end screen (the live demand check runs here, ≤5 searches); **PART 3
-THE THUMBNAIL** — `yt-thumbnail`'s method: three directions, each the words on it, the expression and the photo to
-upload, the backdrop to paste into Higgsfield; direction 1 the one to make first. Never a summary in place of the
+THE THUMBNAIL** — the three thumbnail ideas, each the words on it · the story · your face, idea 1 the pick (the story
+bank and the headline rules read from `${CLAUDE_PLUGIN_ROOT}/skills/yt-thumbnail/SKILL.md` Step 3; words only — no
+picture, no credits, in this step). Never a summary in place of the
 script, never a batch, never a document per part. **An interview:** PART 1 is THE GUEST — `yt-interview`'s question
 list, edification lines, the two CTA lines and the invite (already in the package when the guest was booked; written
 now when not) — parts 2 and 3 the same way.
 `yt-script` writes the content-log row at Scripted and stamps the story's Used-where. Compliance per the gate below
-(the stamp on every part when `unset`). `yt-script`'s own hand-off lines, `yt-seo`'s and `yt-thumbnail`'s are not said
-here — this chat's close (Step 4) says its own.
+(the stamp on every part when `unset`). `yt-script`'s own hand-off lines and `yt-seo`'s are not said here — this chat's close (Step 4) says its own.
 
 ## Step 3 — The board card (if they have the board — before filming)
 Open the board line now — `identity/publishing.md → Content board:`; that file absent (the member skipped Week
@@ -251,8 +253,8 @@ thumbnail and to upload a video longer than fifteen minutes."*) ·
 **2 Description** — Details → Description: the description, with line 1 the call and the calendar link, line 2 the
 guide, then the body, the chapters and the disclosure block (*"If the box already holds anything, select everything
 in it and paste this over it."*) ·
-**3 Thumbnail** — Details → Thumbnail → Upload file: the thumbnail made in Higgsfield, from this video's folder
-(all three made, and Studio shows Test & compare there → upload the three and YouTube picks the winner) ·
+**3 Thumbnail** — Details → Thumbnail → Upload file: your three thumbnails from this video's folder — all three
+under Test and compare when YouTube Studio shows it ·
 **4 Playlist** — Details → Playlists: the playlist by its exact name (this video's topic playlist, from
 `channel.md`) — *"If it is not in the list yet, create it there, with this exact name."*; then, lower on the same screen,
 Audience: *"No, it's not 'Made for Kids'"* — YouTube will not go on without an answer ·
@@ -275,10 +277,9 @@ STUDIO), and the close says *"Your six publish steps are at the end of your vide
 ## Step 4 — The close, then film and edit (the editing step is stated, never hedged)
 **The close of reply 2 — in this order, and nothing after it:** the win line (*"✓ You chose your title and how it
 opens."*) · one line for what was just made — *"Your video '[title]' is complete: the script in both forms, your
-title and description, and your three thumbnails — saved under Content → Long-Form → [video], and on its card."*
+title and description, and your three thumbnail ideas — saved under Content → Long-Form → [video], and on its card."*
 (no board: *"… Your six publish steps are at the end of your video's package."*) · the opening line · the
-thumbnail to make first, in one line (its words and the expression), then: *"Make it in Higgsfield — upload your
-photo, paste the backdrop, add the words — drop it into this video's folder and say 'my thumbnail is done'."* ·
+thumbnail pick, in one line (its words and the story) ·
 **the two phrases, once** (Mike, 2026-12-01): *"Want a change? Say 'edit my script: [what to change]' and I change
 just that. Say 'bullets only' and I print the breakdown on its own."* · **what you did today**, each line beginning
 "You", counted from this chat and never padded (*"You chose your title and how it opens. You approved your
@@ -288,7 +289,9 @@ script, press record, read."*; no date on file: *"Film it this week. Film on you
 — it has a teleprompter built in: paste the script, press record, read."*) · **the editing line**, as a fact, word
 for word (the owner, 2026-11-14 evening — the editor is part of the process): *"When it's filmed, open a new chat and
 say 'edit my YouTube video' (or 'edit my interview') — your AI Editing Studio edits it."* · what is missing, when
-anything is (the section below) · the compliance line, when one is due (Compliance, below).
+anything is (the section below) · the compliance line, when one is due (Compliance, below) · **and last, always, one line, no question** (house
+rules §18): *"Say 'make my thumbnail' and I'll make the three pictures now (a few of your Higgsfield credits)."* The phrase is the yes — a picture is never made unasked, and a video
+whose three pictures are already in its folder says nothing here.
 **The install sentence** follows the editing line only when the editor is seen to be missing — no AI Editing
 Studio skill is in this session's skill list: *"Install the AI Editing Studio from the same place you installed
 this plugin, then say 'set up my video editor' once."* In doubt, it is installed (Week 4); never a question.
@@ -375,8 +378,8 @@ primary CTA` in their locked shape, replace every `[your calendar link]` in the 
 *"✓ Your calendar link is in."*; this line is never dropped for the three-or-more rule below) · the kit (*"Your two
 spoken lines come from your offer for now — say 'rebuild my kit' to replace them."*) · the offer's word (*"One more
 piece comes with your offer — say 'build my partner offer' when you're ready."*) · the brand colours (*"Your
-thumbnails use a plain dark background for now — say 'my attraction brand direction' and your colours go on the next
-video."*). The guide's one mention is reply 1's line (Step 1). **Three or more missing** (the calendar link not
+thumbnails use bright yellow as the accent for now — your brand colour goes on them once your brand kit is made."*;
+never a detour to build the brand). The guide's one mention is reply 1's line (Step 1). **Three or more missing** (the calendar link not
 counted) → ONE general line in their place: *"A few earlier pieces aren't in your Brain yet, so I built this video
 from what is there. Say 'check my attraction brain' and I'll show you the one to add first."* `yt-script`,
 `yt-thumbnail` and `yt-seo` stay silent about a missing piece inside this chat. A later-week file and a missing board
@@ -408,7 +411,7 @@ link]`, never "message me".
 - **No reference video, no trailer, no competition lines** (Mike, 2026-11-23): never a link to another channel's
   video, never "watch this first", never a list of what others made, never a trailer — in a reply, on a card or in
   a document. One chat makes one video, complete — never a batch, never a summary.
-- Done = the folder holds **`Video — [title]`** — the script in both forms, the optimization, the thumbnail — and no
-  other document, the card page is in the locked order (🎬 SCRIPT · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT; an
+- Done = the folder holds **`Video — [title]`** — the script in both forms, the optimization, the three thumbnail
+  ideas — and no other document (the three finished thumbnails sit beside it once "make my thumbnail" has run), the card page is in the locked order (🎬 SCRIPT · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT; an
   interview: 🎙 GUEST first), the content-log row is Published, the Brain is pushed. The repurposing pack is its own
   Yes.

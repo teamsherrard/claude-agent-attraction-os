@@ -29,7 +29,8 @@ step-up).
   the title only.
 - **One video a week, fully:** the sitting hands over the first video's complete package and the Monday Kickoff
   delivers one a week the same way — ONE document: the bullet breakdown with the hook scripted word for word AND the
-  full 8–12-minute teleprompter script, the title and description, the thumbnail brief (Mike, 2026-12-01).
+  full 8–12-minute teleprompter script, the title and description, the three thumbnail ideas (Mike, 2026-12-01; the
+  pictures are made in the chat by "make my thumbnail").
 - **Names (Mike, 2026-12-01):** a person is named only from the member's own Brain rows — never a template's example
   row, "e.g." line or placeholder — and every named person carries the clause saying where from ("from your
   organization list" · "from your wins on file" · "the guest you saved"); otherwise "an agent you'll name" / "guest
@@ -59,7 +60,7 @@ None of the system's words in the document: no "SIGNAL", "FOR · PAIN · SIGNAL"
    action are written from the offer for now.
 3. **YOUR NEXT 7 DAYS** — its own block, right after Read this first: exactly three numbered lines — the first
    video, the blueprint, by exact title (where its complete package is — the script in both forms, the title and
-   description, the thumbnail brief — written at setup's close, or by "make my attraction video: [title]"; its
+   description, the three thumbnail ideas — written at setup's close, or by "make my attraction video: [title]"; its
    filming day in words, which may be more than seven days out) · the interview — the third
    video — and the guest to invite, with where they come from (nobody on file → the skeleton's line: someone
    successful in your upline, downline or brokerage — you name them; never a prospect the member did not name, never
@@ -216,7 +217,8 @@ comparisons (`/96`): he took his own down; not recommended; facts only if the me
   a brokerage, sponsor, or person; former brokerage unnamed in Why I Switched; no protected-characteristic
   targeting; "#1 / fastest-growing" only with a dated source; model titles carry the year; no title or note promises
   the member's time per partner; a CTA in a title's note is in the law's shape.
-- **Thumbnail text** given alongside a title: 3–5 words that differ from the title (`/97`).
+- **Thumbnail text** given alongside a title: two lines, 2–5 words in all, that differ from the title (`/97`; house
+  rules §18).
 
 ## The goal-math (conversations and calls — never income)
 **Only numbers the Brain holds are printed** — no invented number, default, benchmark or average in anything a

@@ -2,6 +2,16 @@
 
 All notable changes to the Agent Attraction OS marketplace. Versions are per plugin; the repo `VERSION` is the marketplace release.
 
+## [0.50.0] — 2026-12-01
+
+**Thumbnails are made for the member, in the chat, from their own AI clone (YouTube 0.14.0 · Brain 0.9.30 · Short-Form 0.10.4 · Support 0.2.29).** The drop-in of 2026-12-01, applied on the owner's go. Until now every video's package ended with a thumbnail brief — three directions the member took to Higgsfield themselves: upload a photo, paste a backdrop, add the words, drop the file back. Members in their sixties and seventies did not. Now:
+
+- **A new skill, the AI clone** ("build my AI clone"), once: the member connects their own Higgsfield account to Claude as a connector (two minutes, Settings → Connectors), sends 5 to 20 clear photos of themselves, and Claude checks every photo, uploads them, trains a face model, proves it with two test pictures the member says yes to, and writes the clone into the Brain. It asks once before spending credits. Only ever of the member themselves; never another member's photos; never a face found online.
+- **The thumbnail skill now makes three finished 16:9 thumbnails** from the clone, the brokerage logo and the brand's accent colour — a rendered scene the member reacts to, two lines of heavy type, the brokerage as a character — checks each one itself (is it them, is there a story, words and logo exact, nothing stray, reads on a phone) and saves them with the video. "Upload all three under Test and compare — YouTube picks the winner." "Change thumbnail 2: …" fixes one without losing the rest.
+- **PART 3 of every video's package is now the three thumbnail ideas** (the words on it · the story · your face) and costs nothing; the pictures are made only when the member says "make my thumbnail" — the Monday Kickoff and every scheduled run write ideas and never a picture, because pictures spend the member's Higgsfield credits and nobody is there to say yes.
+- The sitting adds no step and no question: a Higgsfield row in the connector read-back, and one line at the close — "say 'build my AI clone', once". "My thumbnail is done" and "your thumbnail brief" are retired; the swipe-file reference goes with the old skill.
+- Brain template: an AI clone block in the brand file (face photos · look · logo upload). Board: the Week 5 rows say so. Support: the Higgsfield answers rewritten, two new FAQ entries (building the clone; a thumbnail that is not quite you), the stack map and a "What changed lately" row.
+
 ## [0.49.1] — 2026-12-01
 
 **Calendly is Week 3, everywhere (Brain 0.9.29 · Lead Magnet 0.12.21 · YouTube 0.13.1 · Conversion & Sales 0.2.13 · Support 0.2.28).** Mike: members set up their Calendly booking page in Week 3, with the brand and Claude Design; the Week 2 sitting never asks for a booking link and never sets one up. Fifty-four files said otherwise in one place or another:

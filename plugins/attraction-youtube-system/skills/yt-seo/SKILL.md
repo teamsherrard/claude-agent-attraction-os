@@ -63,8 +63,8 @@ METHOD; its output always goes into that document and that section.
 > **One chat = one video.** Normally inside `yt-script` Step 6 (the package). By phrase, for a video made outside the
 > system: run it in that video's chat; ask for the title and a two-line rundown in these words, then go — *"What's
 > the video's title, and what is it about in two lines? **Your turn.**"* — and the output still goes into one
-> `Video — [title]` document (PART 2; PART 1 reads one line, *"filmed without a script"*; PART 3 when the thumbnail
-> is made). A video already in the system whose package holds PART 2 → nothing is rewritten; "title and description
+> `Video — [title]` document (PART 2; PART 1 reads one line, *"filmed without a script"*; PART 3, the three thumbnail
+> ideas, written with it). A video already in the system whose package holds PART 2 → nothing is rewritten; "title and description
 > for my attraction video" after the edit is the chapters step (Step 2, Chapters).
 
 ## Step 1 — Gather (never re-ask what the Brain knows)
@@ -191,7 +191,8 @@ if any line becomes an ad, nothing that promises the member's time per partner, 
 — no line says "message me", "DM me" or names Instagram**.
 
 ## Hand-off
-Pairs with `yt-thumbnail` (PART 3 — text ≠ title; the directions go to Higgsfield) inside the one package, and with
+Pairs with PART 3, the three thumbnail ideas (text ≠ title; the finished pictures are made in the chat by "make my
+thumbnail" — `yt-thumbnail`) inside the one package, and with
 `yt-leads` (the Starter Resource fallback only — the two call-to-action lines come from the kit's table; no Lead
 Map is saved for a video). After publish → only on the member's Yes or their phrase "repurpose my attraction video",
 `yt-repurpose` writes the pack — three clip scripts, three conversation starters, an email only when the member has a

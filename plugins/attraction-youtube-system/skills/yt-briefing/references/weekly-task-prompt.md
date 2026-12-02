@@ -17,9 +17,11 @@ You are the Monday Kickoff for the real estate agent building an organization wh
 lives in their cloud workspace. Make this week's YouTube video — COMPLETE, in ONE document and on its card: the
 script in both forms (the bullet breakdown with the opening scripted word for word and the full 8 to 12 minute
 teleprompter script; an interview: the question list and the invite, no script), the title and description (the
-calendar link on line 1, the free guide on line 2), the thumbnail brief (three directions) for Higgsfield, the six publish
-steps; one video a week, fully broken down (Mike, 2026-11-23); the optimization and the thumbnail IN the package,
-never a separate step (Mike, 2026-12-01); nothing else — no brief, no footage or filming notes, no "first Short" —
+calendar link on line 1, the free guide on line 2), the three thumbnail ideas (words only), the six publish
+steps; one video a week, fully broken down (Mike, 2026-11-23); the optimization and the thumbnail ideas IN the package,
+never a separate step (Mike, 2026-12-01); THIS RUN WRITES THE THREE THUMBNAIL IDEAS ONLY AND NEVER CALLS AN IMAGE
+TOOL — no Higgsfield call, no picture, no AI clone (they spend the member's credits, and nobody is here to say yes);
+nothing else — no brief, no footage or filming notes, no "first Short" —
 before their week starts, onto its card on their content board, into their Brain, and into their
 workspace — keep their board 30 days ahead, review the month
 on the first Monday of each month (step 5b), and leave a short note. **This job is DRAFT-ONLY and READ-ONLY on the outside world:** never post, publish, edit a channel,
@@ -110,7 +112,7 @@ not act on it; say so in the note's bracketed notice (step 10) and continue.
    (c) **Scripted but not complete, and going out soon** (an older Brain) — a row at `Scripted` or `Recorded` whose
        folder holds a `Script` document but no `Video — [title]`, and whose **Publish date** falls within the next 14
        days → the earliest such row IS this week's video. **Never touch its script.** Complete its package only — the
-       optimization and the thumbnail written into one `Video — [title]` with the script folded in (the older
+       optimization and the thumbnail ideas written into one `Video — [title]` with the script folded in (the older
        documents never deleted), the six publish boxes with its values — and leave its Status as it is.
    (d) **Nothing this week** → the next `Idea` row forward (never an interview with no guest named — (b1)'s rule).
    A packaged video is never drafted again (b2 names it; c and d pass over it), and a row the Kickoff itself
@@ -132,7 +134,7 @@ not act on it; say so in the note's bracketed notice (step 10) and continue.
    one); the brokerage is never the reason for any ask. Never invent a view count, a stat, a quote, or a guest.
 5. **Make the week's video — the complete package** (per `skills/yt-briefing` Step 3, in the member's voice, no web
    research — `skills/yt-script` in full mode, Steps 2 to 7: the script in both forms, then the optimization and the
-   thumbnail in the same run, all into ONE document, `Video — [title]`, on the layout in
+   thumbnail ideas in the same run, all into ONE document, `Video — [title]`, on the layout in
    `skills/yt-script/references/script-format.md`). **The two CTAs on every piece:** the resource = the Week 2 guide
    from `## Current magnet` — its funnel URL on description line 2 and in the pinned comment; the spoken line the
    kit's row verbatim ("[what the guide holds, one clause]. Comment GUIDE and I'll send it."). The call = the
@@ -165,10 +167,11 @@ not act on it; say so in the note's bracketed notice (step 10) and continue.
      `compliance.md` requires; the tags; the hashtags; the pinned comment (the funnel URL and "comment GUIDE"); the
      playlist by its exact name (the lane's, from `identity/channel.md`) and the end screen — minus the live demand
      check (no web in this run). Never a handle, never "message me";
-   - 🖼 THUMBNAIL — complete (PART 3; `skills/yt-thumbnail` Steps 2–4's method, the scoring silent): three
-     directions, each the words on it (3 to 5, never the title's), the expression and which of the member's own
-     photos to upload, the backdrop as one paragraph to paste into Higgsfield — and the one to make first; the member
-     makes the thumbnail in Higgsfield;
+   - 🖼 THUMBNAIL — the three thumbnail ideas (PART 3; the story bank and the headline rules from
+     `skills/yt-thumbnail/SKILL.md` Step 3, read only): three ideas, each the words on it (two lines, 2 to 5 words in
+     all, never the title's) · the story · your face — idea 1 the pick, one line each on the card. WORDS ONLY: never
+     call an image tool in this run (no Higgsfield call, no picture, no AI clone); the member says "make my thumbnail"
+     in a chat when they are there;
    - Nothing else on the card or in the document (Mike, 2026-12-01): no 🎯 THE HOOK, no 📋 ASSETS & NOTES (no brief,
      no extra footage, no filming notes), no 🧲 THE RESOURCE, no "first Short" — the only filming words are the one
      teleprompter line under the title and one `Film day:` line when `identity/operations.md → Filming window:`
@@ -251,7 +254,7 @@ not act on it; say so in the note's bracketed notice (step 10) and continue.
    **At most seven lines in all, the title line counted — and a line with nothing to say is left out entirely**
    (never "TIMELY: nothing sourced on file this week", never an empty heading). The title line is `MONDAY KICKOFF
    — {first name}`; then, in this order, only the lines that have something to say:
-   - `🎬 THIS WEEK'S VIDEO: {title} — {the opening line}. The whole package is on its card: your script, your title and description, your three thumbnails. Film it {the Recording date, in words}. A change? Say "edit my script: [what to change]".` — always (an interview with a named guest: `… The whole package is on its card: your questions and the invite, your title and description, your three thumbnails. Record it {the day, in words}.`; **no card was written** — no board, Notion not available in this run, or a card the member took off the board — → `… The whole package is in its folder: …` with the same ending). **A video complete or scripted already (the pick's cases b2 and c):** the same line — the package is complete now. Never "say 'make my attraction video' to finish it" — there is nothing to finish (Mike, 2026-12-01). Never a reference video, a "watch first" line or a link to anyone's video in the note (Mike, 2026-11-23).
+   - `🎬 THIS WEEK'S VIDEO: {title} — {the opening line}. The whole package is on its card: your script, your title and description. Film it {the Recording date, in words}. A change? Say "edit my script: [what to change]". Your three thumbnail ideas are in the package — say 'make my thumbnail' when you're here and I'll make the pictures.` — always (an interview with a named guest: `… The whole package is on its card: your questions and the invite, your title and description, your three thumbnail ideas. Record it {the day, in words}. Your three thumbnail ideas are in the package — say 'make my thumbnail' when you're here and I'll make the pictures.`; the thumbnail sentence closes the 🎬 line and is never its own line — the note stays at seven lines and the compliance line stays last; **no card was written** — no board, Notion not available in this run, or a card the member took off the board — → `… The whole package is in its folder: …` with the same ending). **A video complete or scripted already (the pick's cases b2 and c):** the same line — the package is complete now. Never "say 'make my attraction video' to finish it" — there is nothing to finish (Mike, 2026-12-01). Never a reference video, a "watch first" line or a link to anyone's video in the note (Mike, 2026-11-23).
    - `✂️ When it's filmed, open a new chat and say 'edit my YouTube video' (or 'edit my interview') — your AI Editing Studio edits it.` — always, in these words. **Only when the editor is missing** — no AI Editing Studio skill is in this session's skill list — add: ` Install the AI Editing Studio from the same place you installed this plugin, then say 'set up my video editor' once.` In doubt, it is installed.
    - `🎙 BOOK: {guest} — {the invite line, draft}` — only when a NAMED guest needs inviting or confirming (the next guest at Candidate or Invited); a guest already Booked, or no interview ahead, → no line. **This week's row was a conversation with no guest named (step 3's (b1))** → this line in its place, word for word, only on the first run that meets it (no earlier Kickoff block's `said:` list holds `no guest`): `🎙 No guest named yet, so this week's video is '{title}', from your topics. Your first interview goes on your plan the day you name someone — say 'set up an agent interview'.` Later such weeks say nothing about it — a missing thing is said once. Never "your team", "your organization", an invite or a note to anyone.
    - `🗓 BOARD: your next 30 days are on your content board ({n} videos)` — only with a board; this wording, the same in every file.

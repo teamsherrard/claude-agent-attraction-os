@@ -7,7 +7,7 @@ description: >
   hook, the Week 2 guide inside minute one, one step of the method taught in full, the call ask in the
   law's shape a third in, the payoff, the next video); then the optimization (title and two spares;
   the description with the calendar link on line 1 and the guide on line 2; tags; pinned comment);
-  then the thumbnail brief (three directions) for Higgsfield. Interviews get no script. Every CTA is the Week 3
+  then three thumbnail ideas (words, story, face). Interviews get no script. Every CTA is the Week 3
   Kit's; the call is always the calendar link. Saves the package; logs it at Scripted. Also "edit my
   script: [the change]" and "bullets only". Triggers on "write my attraction script", "script my why
   I switched video for agents", "script my pain point video for agents", "script my next attraction
@@ -23,16 +23,18 @@ this skill writes the **content-log row at Scripted**, stamps a story's **Used-w
 **Lazy-load:** `references/format-playbooks.md` (the four formats; an interview has no script) at Step 2;
 `references/script-format.md` (the package's locked layout — the three parts, the conventions, the two CTAs on the
 page) at Step 3; doctrine §8 (structure) and §10 (the two CTAs) only if a line needs re-grounding. Never the whole
-doctrine. `yt-seo` and `yt-thumbnail` are read at Step 6 for their METHOD only — their output is written into this
-document, never into a document of their own.
+doctrine. `yt-seo` (its METHOD) and `yt-thumbnail`'s Step 3 (the story bank and the headline rules only) are read at
+Step 6 — their output is written into this document, never into a document of their own; this skill never makes a
+picture and never calls an image tool.
 
 **Full mode = the whole package (Mike, 2026-12-01: "one document per video, and the card").** Every run of this
 skill delivers ONE document, **`Video — [title]`**, holding in order: **PART 1 THE SCRIPT** (both forms) · **PART 2
 THE OPTIMIZATION** (the title and two spares; the description — line 1 the call with the calendar link, line 2 the
 free guide with its link, the body, the chapters, the disclosure block; the tags; the pinned comment) · **PART 3 THE
-THUMBNAIL** (three directions for Higgsfield — the words, the expression, the backdrop — and the one to make first).
+THUMBNAIL** (the three thumbnail ideas — the words on it · the story · your face — the first one the pick).
 Nothing else on the page: no footage or props list, no notes section, no "first Short", no three ways to open. The
-optimization and the thumbnail are never a separate step the member has to ask for.
+optimization and the thumbnail ideas are never a separate step the member has to ask for; the finished pictures are
+made only by the member's own phrase, "make my thumbnail" (house rules §18).
 
 **Week 5 rules that bind every script** (the rewire brief, 2026-11-14 — where older text disagrees, these win):
 - **Two CTAs, two keywords.** The resource is the Week 2 guide (`memory/magnets.md → ## Current magnet`; keyword
@@ -73,7 +75,8 @@ optimization and the thumbnail are never a separate step the member has to ask f
   being taught carries the section.
 - **Member-facing words:** Week 5; plain and warm; never a skill id or a file path in a sentence to the member;
   "your opening" / "how it opens" (never "the hook"), "your video" / "your video's package" (the document), "your
-  title and description", "your thumbnail brief", "your Game Plan", "a topic video"; never lane, bucket,
+  title and description", "your thumbnail ideas" (the finished pictures: "your three thumbnails"), "your Game
+  Plan", "a topic video"; never lane, bucket,
   pillar, SEO or packaging in a line or a document the member reads; the editor is "your AI Editing Studio" —
   never "Plugin 5", an engine's name or "marketplace". Never a footage list, never "b-roll", never "extra footage"
   — the editor finds its own footage, and the member films themselves.
@@ -117,7 +120,8 @@ optimization and the thumbnail are never a separate step the member has to ask f
   me` is the spine) · `brokerage-model.md` (Model Breakdown only — mechanics; empty → *"say 'explain my model to
   me' first so the breakdown is accurate"* → `attraction-brokerage-model`, stop) · `memory/objections.md` (the
   objection this video answers) · `memory/intel.md` (a dated fact to cite, if relevant). **Opened at Step 6:**
-  `identity/brand-visual.md` (the thumbnail's colours and photos) · `identity/profiles.md → ## YouTube` (the bio
+  `${CLAUDE_PLUGIN_ROOT}/skills/yt-thumbnail/SKILL.md` Step 3 (the story bank and the headline rules — read, never
+  copied here) · `identity/profiles.md → ## YouTube` (the bio
   line the description may close on) · `compliance.md`'s disclosure fields (the description's disclosure block).
 - **Research facts** — only sourced ones from the Brief or the member (`title · outlet · date · link`); anything
   else is left out of the script — never a guess, never a flag for the member to check.
@@ -226,13 +230,13 @@ never `[add your story]`; every line filmable as written.
    compensation figures, rev-share tiers, stock numbers, or income · no earnings implication, and no figure even as
    a labeled example · the former brokerage unnamed · brokerage name and license where `compliance.md` requires
    them (the description's disclosure block, not the script) · AI-likeness disclosure if a clone will read it, and
-   on the thumbnail's rules line where the file asks · recruiting scope respected in the CTA · **the scalable
+   on PART 3's rules line where the file asks (the thumbnails are AI-made pictures of the member) · recruiting scope respected in the CTA · **the scalable
    check:** no line promises the member's time per partner · **the call check:** every written call reads `Book a
    call: [the calendar link]` and no line says "message me", "DM me" or names Instagram. Fix anything flagged;
    never ship it.
 
 ## Step 6 — PART 2 THE OPTIMIZATION and PART 3 THE THUMBNAIL (written now, into the same document — never a separate step)
-The video is written, so its title, description and thumbnail follow from it — built here, in this run, with no
+The video is written, so its title, description and thumbnail ideas follow from it — built here, in this run, with no
 wait between them (inside `yt-make-video` and the Kickoff too: this step IS theirs).
 - **PART 2 — THE OPTIMIZATION: `yt-seo`'s method (its Step 2), the output written as `script-format.md`'s PART 2
   block** — YOUR TITLE (the title the video was written to, word for word) and two SPARE TITLES; the description:
@@ -246,16 +250,17 @@ wait between them (inside `yt-make-video` and the Kickoff too: this step IS thei
   hashtags; the pinned comment (the guide's link + "comment GUIDE and I'll send it" + one real question); the
   playlist by its exact name and the end screen. The live demand check is `yt-seo`'s budget (≤5 searches) — run
   it inside `yt-make-video`; skipped in a scheduled Kickoff (no web there). Never a handle, never "message me".
-- **PART 3 — THE THUMBNAIL: `yt-thumbnail`'s method (its Steps 2–3, the scoring silent), the output written as
-  `script-format.md`'s PART 3 block** — three directions, each: **the words on it** (3–5, never the title's) ·
-  **the expression** and which of the member's own photos to upload (the film-day five when they exist; the
-  expression missing → "take this one first: …") · **the backdrop** — one ready-to-paste paragraph for Higgsfield
-  (the scene, the person in the uploaded photo, their place in the frame, the background, the brand's colours in
-  plain words with the hex in brackets, "16:9, 1280×720, clear space on the [side] for text, no text in the
-  image"); direction 1 is the one to make first, 2 and 3 are spares for YouTube's test. `identity/brand-visual.md`
-  holds the colours and photos; no Final kit yet → a plain dark background and "your best recent headshot", and
-  the one line about it belongs to the chat's close (`yt-make-video`'s "What is missing"; on its own, this
-  skill's Hand-off says it once).
+- **PART 3 — THE THUMBNAIL: the three thumbnail IDEAS, written as `script-format.md`'s PART 3 block** (updated
+  2026-12-01, house rules §18). Read `${CLAUDE_PLUGIN_ROOT}/skills/yt-thumbnail/SKILL.md` **Step 3** for the story bank
+  and the headline rules — by reference, never copied here — and pick three DIFFERENT stories from the bank for this
+  video. Each idea: **the words on it** (two lines, 2 to 5 words in all, a feeling or the stakes, never the title's
+  words; no income, split or cap number, no "#1" or "best", never a put-down of a named brokerage) · **the story**
+  (one sentence: the scene the eye reads in half a second, and what the member does in it; across the three, one
+  dusk, one bright daytime, one indoors) · **your face** (the expression that fits the story). Idea 1 is the pick.
+  Words only: **no picture is made here and no image tool is called** — not in a live chat, not in the scheduled
+  Kickoff. The pictures are made when the member says "make my thumbnail" (`yt-thumbnail`, from their AI clone).
+  The brand's accent colour, the logo and the clone are `yt-thumbnail`'s to read; nothing about them is printed in
+  PART 3.
 Both parts carry the compliance stamp when PART 1 does. Neither gets a document of its own.
 
 ## Step 7 — Save, log, push (write → push → verify)
@@ -298,8 +303,8 @@ Both parts carry the compliance stamp when PART 1 does. Neither gets a document 
 ## Hand-off (a video asked for on its own — inside `yt-make-video` that chat's reply 2, or inside `launch-agent-attraction-youtube`'s close that sitting's Step 5 of 5, says its lines and this skill stays silent — the calendar-link line included: when the Booking line is still not a link, that close says it itself, never silenced)
 The reply is short; the document holds the package — never the whole script in the chat. In this order: *"✓ Your
 video '[title]' is complete — the script in both forms, your title and description, and your three thumbnail
-directions, about [n] minutes on camera."* · where it is saved, in plain words · the opening line · the thumbnail to
-make first, in one line (its words and the expression) · *"Your own opening line always wins — say 'edit my script:
+ideas, about [n] minutes on camera."* · where it is saved, in plain words · the opening line · the thumbnail pick,
+in one line (its words and the story) · *"Your own opening line always wins — say 'edit my script:
 open with …' any time."* · **the two phrases, once:** *"Want a change? Say 'edit my script: [what to change]' and I
 change just that. Say 'bullets only' and I print the breakdown on its own."* · **your first win this week:** *"Film it
 on [the row's Recording date, in words — else the filming day in `identity/channel.md`]. Film on your phone in
@@ -313,8 +318,9 @@ Booking line is not a link** (the one fact the Brain cannot hold): *"One thing I
 piece."* — on the paste, write it to
 `operations.md → Booking:` and `profile.md → Booking link / primary CTA` in their locked shape, replace every `[your
 calendar link]` in the document and on the card, push, say *"✓ Your calendar link is in."* · the compliance line
-when one is due (once — never again in the next reply). Nothing is built after the close: the thumbnail, the title
-and description are already in the package — **never "say Yes and I'll write your thumbnail sheet" (the old split is
-gone)**. Interviews → `yt-interview` for the question list and the invite — no script, ever. The editing step is
+when one is due (once — never again in the next reply) · **and last, always, one line, no question** (house rules
+§18): *"Say 'make my thumbnail' and I'll make the three pictures now (a few of your Higgsfield credits)."* The phrase is the yes — a picture is never made unasked. Nothing else is
+built after the close: the thumbnail ideas, the title and description are already in the package — **never "say Yes
+and I'll write your thumbnail" (the old split is gone)**. Interviews → `yt-interview` for the question list and the invite — no script, ever. The editing step is
 stated as a fact wherever a video has just been written (the owner, 2026-11-14 evening) — never "when you have the
 editor", never a "Not installed yet?" question.

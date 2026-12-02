@@ -106,7 +106,7 @@ YouTube page reads it) — nothing else in the Brain. Every write is pushed thro
   video" (a video from pillar 1 or 2; never "lane" or "bucket"), "your blueprint" (the first video), "your pace"
   (never "cadence"), "your filming day", "your hook, scripted word for word" and "your full script", "your title and
   description" (never "SEO"), "your package" (the one document a video gets — the script in both forms, the title and
-  description, the thumbnail brief), "your thumbnail brief", "your content board" and "its card", "the agents you want to
+  description, the three thumbnail ideas), "your thumbnail ideas" (the pictures: "your three thumbnails"), "your content board" and "its card", "the agents you want to
   attract" (never "your agents", "your team", "your organization" or "your guests" as a fact), "your Channel Page"
   (never a kit).
 - **The first-date rule** (the owner's review, 2026-11-14 — a card never says "record today"). Video 1's Recording
@@ -436,8 +436,8 @@ on the 90-day calendar in the calendar's table, the rest at the end under MORE T
 each pillar's own name. **Hard gates:** no compensation figures or earnings implied · no
 negative word about a brokerage or person · no protected-characteristic targeting · the old brokerage never named
 in Why I Switched · model titles dated with the year · no title or note promises the member's time per partner ·
-every CTA a title's note carries in the law's shape. Thumbnail text given with a title is 3–5 words and differs
-from the title.
+every CTA a title's note carries in the law's shape. Thumbnail text given with a title is 2–5 words in two lines and
+differs from the title.
 
 **No titles of their own?** When `offer.md` carries no `## Content branches`, `memory/ideas.md` holds no open
 `youtube` / `interview` rows, the channel is empty or thin, and research came back thin — seed the bank from
@@ -543,7 +543,7 @@ compliance status in plain words (Step 1b's sentence, never the status code).
 1. Assemble on the **Game Plan skeleton** in `${CLAUDE_PLUGIN_ROOT}/shared/doc-format.md`, in its order —
    Read this first (with the pace line) · **YOUR NEXT 7 DAYS** (its own block: the first video — the blueprint — by
    exact title, with where its complete package is — the script in both forms, the title and description, the
-   thumbnail brief: inside setup "comes at the end of this sitting" (never "is in this video's folder" before Step 9
+   three thumbnail ideas: inside setup "comes at the end of this sitting" (never "is in this video's folder" before Step 9
    has written it); on demand later, "is in this video's folder", or "comes with 'make my attraction video:
    [title]'" when none is written yet; its filming
    day is given in words and may be more than seven days out, so the line never
@@ -634,7 +634,7 @@ compliance status in plain words (Step 1b's sentence, never the status code).
 - [ ] Audit scaled — the member's own channel only, never another channel's videos, numbers or summary; the positioning read present; the two CTAs stated verbatim from the kit (the guide; the call in the CTA law's shape for the register — `yes` or `unknown` join, `no` open)
 - [ ] **Mike's four pillars, stated, never chosen** — the niche named from the Brain (the Problem bucket), "Helping struggling and new agents succeed" verbatim (the Situation · Future buckets), brokerage model breakdowns, agent interviews; never a pillar of the plan's own; each topic title for a named avatar and pain; the content-pillar mapping kept in the Brain's rows and never printed; the titles that teach drawn from the method's steps and the guide's pages
 - [ ] Interviews — anyone successful in the member's upline, downline or brokerage — with hook-and-transformation titles, a guest named only under Phase 4's rule (never a Top 50 prospect; **never a template's example row, an "e.g." line or a placeholder — Mike, 2026-12-01**), **every named guest with the clause saying where from** ("from your organization list" · "from your wins on file" · "the guest you saved"); a question list, never a script; the playlist "Agent interviews"; pipeline rows seeded at `Candidate` in yt-interview's shape; no invented guests; no promise of the member's time; nobody on file → every interview row and card titled exactly "A conversation with an agent — guest to be named", no interview title in the list, no pipeline row, and Phase 8's rule for the week that arrives with no guest
-- [ ] The call in every CTA line the plan writes is the calendar link — "Book a call: [the calendar link]"; never a social channel as the call; YOUR NEXT 7 DAYS line 1 points at the video's complete package (script · title and description · thumbnail brief), never "the script" alone
+- [ ] The call in every CTA line the plan writes is the calendar link — "Book a call: [the calendar link]"; never a social channel as the call; YOUR NEXT 7 DAYS line 1 points at the video's complete package (script · title and description · thumbnail ideas), never "the script" alone
 - [ ] Model videos answer what agents research; mechanics public, compensation private; comparison warning stated
 - [ ] ~50 titles (fewer when nobody is on file to interview — no interview titles then, never a bracket), listed under each pillar's own name; every title passes the hard gates and cites a signal in its note (the Brain's copy only — never a link to another channel's video); the UVP's content branches lead the niche and the bank when the offer carries them
 - [ ] The WHY in the positioning band — three statements in the member's voice from the Brain, drafted and labeled where the Brain is empty, never a question box

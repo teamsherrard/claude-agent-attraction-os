@@ -35,11 +35,13 @@ immediately via `attraction-brain-sync`, and read `identity/compliance.md` befor
 - **An interview's package is ONE document too** (Mike, 2026-12-01): `Video — [title]`, in the video's folder —
   **PART 1 THE GUEST** (the question list and the invite — this skill's) · **PART 2 THE OPTIMIZATION** (the title and
   two spares; the description with the calendar link on line 1 and the free guide on line 2, the body, the chapters,
-  the disclosure block; the tags; the pinned comment thanking the guest by name) · **PART 3 THE THUMBNAIL** (three
-  directions for Higgsfield — two faces, the guest's photo only with consent — and the one to make first), on the
+  the disclosure block; the tags; the pinned comment thanking the guest by name) · **PART 3 THE THUMBNAIL** (the three
+  thumbnail ideas — the words on it · the story · your face, idea 1 the pick; the AI clone is only ever the member's
+  face; the guest's face appears only from the guest's own photo, with the consent noted in the pipeline — otherwise
+  the guest is in the words and the story alone), on the
   layout in `${CLAUDE_PLUGIN_ROOT}/skills/yt-script/references/script-format.md`. This skill writes PART 1 when the
   guest is chosen and completes parts 2 and 3 **at the booking** (Step 6b — the guest has said yes and consent is
-  recorded), by `yt-seo`'s and `yt-thumbnail`'s methods; the Monday Kickoff or `yt-make-video` write them the same
+  recorded), by `yt-seo`'s method and `yt-thumbnail`'s Step 3 (the story bank and the headline rules, read only); the Monday Kickoff or `yt-make-video` write them the same
   way when the interview is the week's video. The card is 🎙 GUEST · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT.
   Nothing else in the document or on the card — no notes, no footage list, no clip section.
 - **The guest's consent** is recorded before anything public names them; **never a dollar, income or commission
@@ -169,7 +171,7 @@ Rules: the result is the guest's own stated milestone or deal count, or none (sa
 than inventing a figure) — never income, commission, GCI or "six-figure", even when the guest says it; the
 mechanism names the method, never the brokerage's compensation; the title speaks to the avatar's pain or desire
 (`08-youtube/97`); three options, one recommended. Thumbnail text differs from the title (`97`) — the thumbnail
-directions are PART 3 of the package, written at the booking (Step 6b).
+ideas are PART 3 of the package, written at the booking (Step 6b).
 
 ## Step 4 — The question list, by guest type (the structure — `08-youtube/95`)
 Mike does not script questions; he knows the outcome and guides in real time. Give the member the outcome
@@ -295,16 +297,18 @@ nobody). The reply opens with the win: *"✓ [First name] said yes — your inte
    package's PART 1 (its WHEN THEY SAY YES band). Push via `attraction-brain-sync` (write → push → verify). No
    board → the pipeline row is the record; nothing is lost.
 6. **Complete the package — parts 2 and 3, now, in the same reply** (Mike, 2026-12-01: the optimization and the
-   thumbnail are in the package, never a separate step): into the same `Video — [title]`, **PART 2 THE OPTIMIZATION**
+   thumbnail ideas are in the package, never a separate step): into the same `Video — [title]`, **PART 2 THE OPTIMIZATION**
    by `yt-seo`'s method (the title as YOUR TITLE and two spares; the description — line 1 the call in the law's shape
    ending `Book a call: [the calendar link]`, line 2 the free guide with its funnel URL, the body, the chapter names
    headed "CHAPTERS — add after your edit", the disclosure block; the tags; the pinned comment thanking [guest] by
-   name; the playlist and end screen) and **PART 3 THE THUMBNAIL** by `yt-thumbnail`'s method (three directions — two
-   faces, the guest's photo uploaded only with the consent recorded in 5; the words the guest's transformation in
-   their own stated words, never a number; the backdrop to paste — and the one to make first). On the card: 🔍
+   name; the playlist and end screen) and **PART 3 THE THUMBNAIL** — the three thumbnail ideas (`yt-thumbnail` Step 3's story
+   bank and headline rules, read only; the words the guest's transformation in their own stated words, never a
+   number; the story and your face — the AI clone is only ever the member's face; idea 1 the pick; words only, no
+   picture made here). On the card: 🔍
    OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT (the six steps with this video's values), under 🎙 GUEST. One line in
    the reply: *"Your video's package is complete — the questions and the invite, your title and description, your
-   three thumbnails — under Content → Long-Form → [video]."* The two phrases, once: *"A change? Say 'edit my script:
+   three thumbnail ideas — under Content → Long-Form → [video]."* — and last, one line, no question: *"Say 'make my
+   thumbnail' and I'll make the three pictures now (a few of your Higgsfield credits)."* The two phrases, once: *"A change? Say 'edit my script:
    [what to change]' — for an interview that is the questions or the invite."* Never a Yes asked for this; nothing
    else is written.
 
@@ -341,14 +345,15 @@ it is not saved, keep the content visible, retry once, stop.
   invite as a copy block — the question list and the opening lines are in the video's package, never repeated in
   the chat (no script is written, for this or any interview); and ends on the one next step: *"Send the invite.
   When [first name] says yes, say 'book my agent interview' and I'll give you two times, a prep note to send them,
-  the recording step — and finish your video's package: your title and description and your three thumbnails."*
+  the recording step — and finish your video's package: your title and description and your three thumbnail ideas."*
   (Step 6b.) Nothing follows it except the compliance line when one is due.
 - **Recording and edit — said at the booking, never hedged** (the owner, 2026-11-14 evening and 2026-11-21): the
   lines of Step 6b, item 3, word for word. The edit cleans both tracks, follows whoever is talking, adds the name
   strips and sends back the section map. Nothing about clips is said here.
 - **The package is complete at the booking** (Step 6b, item 6) — the title and description (the calendar link on
   line 1 in the law's shape, the free guide on line 2, thanks to the guest by name in the pinned comment) and the
-  thumbnail brief (three directions) (the member makes the thumbnail in Higgsfield), in the one document and on the card.
+  three thumbnail ideas (the pictures are made in the chat by "make my thumbnail", from the member's AI clone), in
+  the one document and on the card.
   Never a separate step the member asks for.
 - **After publish, on the member's Yes:** `yt-repurpose` writes the pack — the three clip scripts the member
   films and three conversation starters (an email only when the member has a list); the scripts reach the week's
@@ -379,5 +384,5 @@ promises the member's or the guest's time per partner.
 - One reply, short: the win line, what was built in a few lines, the one next step — the document holds the rest.
 - The output is the question list and the invite — never a script, never a reference video, never a link to
   another channel's interview (Mike, 2026-11-23) — and, at the booking, the rest of the one package (the title and
-  description, the three thumbnails) in the same `Video — [title]`; never a notes or footage section, never a clip
+  description, the three thumbnail ideas) in the same `Video — [title]`; never a notes or footage section, never a clip
   line (Mike, 2026-12-01).

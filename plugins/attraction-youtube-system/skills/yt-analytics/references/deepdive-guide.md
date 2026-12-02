@@ -55,7 +55,7 @@ number the source didn't return.
 - **1.3 Titles & thumbnails** — the automated audit from recipe 1 step 4: title gates (≤70 chars · one promise · the question an agent actually types), booking link + guide in the first 3 description
   lines, chapters, a comment prompt, uploaded captions, best publish day/time by median views. With the
   Studio pack: how many people click on each video against the member's own usual → the title-and-thumbnail verdict. Name the 3
-  re-titles with the rewrite. Thumbnails: judge by the title-and-thumbnail rules (3–5 words, text ≠ title, a real expression, contrast) from the maxres images the member can open; never report the API's custom-thumbnail flag.
+  re-titles with the rewrite. Thumbnails: judge by the title-and-thumbnail rules (2–5 words, text ≠ title, a real expression, contrast) from the maxres images the member can open; never report the API's custom-thumbnail flag.
 - **1.4 Your best openings** — the first 30–60 s of the top 3 videos, word for word, from their own caption
   tracks (recipe 1 step 5; none → the description's opening, labelled). Say why each held in plain words;
   name the next video to use that style on. With the Studio pack: the opening vs the middle, from where people stop watching.

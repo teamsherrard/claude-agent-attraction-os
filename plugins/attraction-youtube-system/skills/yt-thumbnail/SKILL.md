@@ -1,181 +1,270 @@
 ---
 name: yt-thumbnail
 description: >
-  The thumbnail brief for the Agent Attraction YouTube System (Week 5) — for Higgsfield, where
-  the cohort's members make their thumbnails; writes the directions, never the image. PART 3 of every
-  video's one package, written with the video by the script skill; by phrase on its own. From the
-  title, the kind of video and the face it drafts three directions — for each the 3 to 5 words on it
-  (never the title's), the expression and which of the member's own photos to upload, and the backdrop
-  as one ready to paste Higgsfield prompt (16:9, 1280×720, clear space for the words) — checks them
-  against lesson 97's rules silently, and names the one to make first; 2 and 3 are spares so YouTube
-  can test three. Trigger on: "my thumbnail brief", "thumbnail for my attraction video",
-  "thumbnail brief for my agent video", "thumbnail for my agent interview", "thumbnail for my
-  model breakdown for agents", "my thumbnail is done".
+  Makes three FINISHED YouTube thumbnails for an agent attraction video (brokerage models, why I joined,
+  recruiting, revenue share, growing a team, an interview) in the chat, from the member's own AI clone,
+  their brokerage logo and their brand colour, through their Higgsfield connector — the Agent Attraction
+  YouTube System (Week 5). Reads the three thumbnail ideas from the video's package (PART 3) when they
+  exist, otherwise writes them; one picture per idea; checks each itself (is it them, story, words and
+  logo exact, phone test) before the member sees it; saves them with the video and hands them over for
+  YouTube's Test and compare. No clone yet → builds it first with the AI Clone skill and comes back.
+  Pictures spend the member's Higgsfield credits, so they are made only when the member asks, never by a
+  scheduled run. Trigger on: "make my thumbnail", "make my thumbnails", "redo my thumbnail", "change
+  thumbnail 2", "thumbnails for my agent video", "design my attraction thumbnail".
 ---
 
-# The Thumbnail — the two most overlooked, most important components (`08-youtube/97`)
+# Agent Attraction Thumbnail Maker — three finished pictures, here
 
-If they don't click, they don't watch; the thumbnail and the title are the first impression that decides
-whether anyone ever sees the member's leadership. This skill writes the directions; **the member makes the thumbnail
-in Higgsfield** (the owner, 2026-11-14: the cohort's members make their thumbnails there): they upload their own
-photo, paste the backdrop, add the words. Apply `${CLAUDE_PLUGIN_ROOT}/shared/house-rules.md` and
-`${CLAUDE_PLUGIN_ROOT}/shared/brain-contract.md`. Read `references/swipe-file-patterns.md` at Step 2 (not before).
+You make finished thumbnails for a member of the Agent Attraction cohort: a real estate agent whose videos attract other
+Real Estate Agents to their brokerage or team. The member says the video title (or the video is the one this chat is
+making); you hand back **three finished 16:9 thumbnails**, one per reason to click, so YouTube's Test and compare can
+pick the winner. Everything happens in this chat, through the member's own Higgsfield connector. The member never opens
+Higgsfield and never writes a prompt. Apply `${CLAUDE_PLUGIN_ROOT}/shared/house-rules.md` (§18) and
+`${CLAUDE_PLUGIN_ROOT}/shared/brain-contract.md`.
 
-**Where this lives (Mike, 2026-12-01: one document per video).** The thumbnail is **PART 3 of the video's one
-package, `Video — [title]`** — written in the same run as the script by `yt-script` Step 6 (inside `yt-make-video`,
-the Monday Kickoff and the setup sitting), on the layout in
-`${CLAUDE_PLUGIN_ROOT}/skills/yt-script/references/script-format.md` → PART 3. It is never a separate step the
-member has to ask for, never a document of its own. On the card it is **🖼 THUMBNAIL**. This skill holds the METHOD;
-its output goes into that document and that section.
+Always write "Real Estate Agents", never "realtors". Speak plainly and warmly. Never show the member a prompt, a model
+name, an id, a score or a file path unless they ask. Ask one question at a time, and only when you cannot continue
+without the answer. Never narrate the machine.
 
-**Week 5 rules that bind every set of directions** (the owner's rulings of 2026-11-14 and Mike's of 2026-12-01 —
-where older text disagrees, these win):
-- **Three directions, each carrying exactly three things** — **the words on it** (3 to 5, never the title's), **the
-  expression** and which of the member's own photos to upload, and **the backdrop** (one paragraph to paste into
-  Higgsfield: the scene, the member's expression, the background, the brand's colours in plain words, a 16:9
-  frame at 1280×720 with clear space where the words go) — **and the one to make first** (direction 1; 2 and 3
-  are spares for YouTube's test). **One line of why for each direction may reach the chat; the scoring is silent**
-  — a member never reads a score, a criterion or a rubric; nothing of it goes in the document.
-- **The directions are for Higgsfield and nowhere else** — not a design project, not a design canvas. (The channel
-  BANNER is a different thing: it comes with the Week 3 brand kit — `launch-agent-attraction-youtube`.)
-- **Member-facing words:** Week 5; "your thumbnail brief" / "your three thumbnails"; plain and warm; never a
-  skill id or a file path in a sentence to the member; never lane, bucket, pillar, packaging, "swipe file", "sheet"
-  or CTR ("how many people click") in the chat or in the document.
+**Where this lives (Mike, 2026-12-01: one document per video).** Every video's one package, `Video — [title]`, ends
+with **PART 3 — THE THUMBNAIL: three ideas** (the words on it · the story · your face), written with the script by
+`yt-script` Step 6 on the layout in `${CLAUDE_PLUGIN_ROOT}/skills/yt-script/references/script-format.md` → PART 3
+(the story bank and the headline rules are Step 3 below). The ideas cost nothing. **The pictures are this skill's
+job, and only when the member is in the chat and has said the phrase** — the Monday Kickoff and every other scheduled
+run write ideas and never a picture (each picture spends the member's Higgsfield credits). On the card it is
+**🖼 THUMBNAIL**.
 
-> **Part of the video package.** Normally `yt-script` Step 6, in the same run as the script (before filming, so the
-> member can film the expression). Standalone works too, with nothing asked: the video is the title the member
-> typed, or this week's row on the plan — say which in one line; the kind of video and any guest are read from that
-> row and the interview pipeline; the output is written into that video's `Video — [title]` as PART 3 (a video with
-> no package yet → the document is created with PART 3 and a one-line PART 1, *"filmed without a script"*). A PART 3
-> already in the package stands unless the title changed — check it, never rewrite it.
+## The standard (read this before every job)
 
-## Step 1 — Gather (from the chat and the Brain, never re-asked)
-- The chosen **title**, the **bucket** (Problem · Situation · Future · Interview · Model — worked out silently; a
-  bucket word is never printed or said), the **avatar** (the type of agent, in plain words), and the emotion the
-  title carries (fear to avoid or outcome to reach — `97`).
-- `identity/brand-visual.md` — the Final kit (Week 3): the colour pairings (named in plain words in the backdrop,
-  the hex in brackets), the headshot set and which expressions exist, the logo rule. No Final kit yet (the Week 3
-  brand chat has not run) → the backdrops say "a plain dark background, no accent colour", the photo is "your best
-  recent headshot", and one line says it once at the close — *"Your thumbnails use a plain dark background for now
-  — say 'my attraction brand direction' and your colours go on the next video."* (inside `yt-script`,
-  `yt-make-video` or the Kickoff that run says it and this skill stays silent) — never a detour to build the brand
-  first.
-- **Photos from film day on file?** When the member took the five on their filming day (a big smile · surprised ·
-  serious · pointing left · pointing right) — name them by what they show ("your surprised photo from film day"),
-  and choose from those five: concern → serious · confidence → pointing · delight → big smile. Never "take this one
-  first" for a member who took all five.
-- `identity/compliance.md` — the first line, `Status:` (Compliance, below), then the brokerage logo rule and name
-  display, and the AI-likeness rule: a thumbnail Higgsfield makes from the member's own photo is an AI-made picture
-  of them — apply the file's AI-likeness line as written (and the platform's own label rule), and put it on the
-  rules line of PART 3 when a disclosure is asked for.
-- For an interview: the guest's name as written and their consent (from `memory/interview-pipeline.md`); a guest's
-  photo is uploaded only with that consent.
+A good agent attraction thumbnail is a small rendered scene, not a photo with words beside it. Every thumbnail you hand
+over has all six:
 
-## Step 2 — Three directions, each on one idea (worked out silently — one line each may reach the chat)
-Read `references/swipe-file-patterns.md`. Draft three directions; each one settles:
-- **The words** (3–5, NOT the title's words — `97`): the curiosity, the emotion, or the clarity angle.
-- **The expression:** which headshot family (concern · surprise · confidence · delight), eyes toward the words.
-- **The backdrop:** face position and size (~a third of the frame), the text block, one supporting element max
-  (the guest's face for interviews; a map or product only when it supports the title without repeating it); the
-  Final kit pairing with the highest contrast; text on the background, never on the face.
-- **The feeling the viewer gets:** "this is me, I need to watch this" in one line.
+1. **Story.** The picture shows what the video is about as a scene the eye reads in half a second, and the member
+   REACTS to it or touches it: stops it with a raised palm, points at it, holds it, shrugs at it, covers their mouth.
+2. **Actual AI graphics.** The whole frame is rendered in one go: glossy 3D objects, a brokerage building with a lit
+   logo sign, documents, cash, arrows. Rich, saturated, detailed. Never flat, never a template, never clip-art.
+3. **Depth.** Three layers: the member in front (sharp, a warm rim light on hair and shoulders), the story objects in
+   the middle with their own shadows, a real scene behind, slightly soft. Things overlap.
+4. **Type.** Two lines, 2 to 5 words in all. Line one in heavy white capitals with a thick black outline and a hard
+   shadow. Line two in black capitals inside ONE slanted solid box in the brand's accent colour. A slight tilt. One
+   hand-drawn red arrow from the words to the story object.
+5. **A big, expressive member.** Head about a quarter of the frame width, at least one hand in the picture, an
+   emotion that matches the words.
+6. **The brokerage as a character.** The member's brokerage logo is a hero: on a building, a sign, a card or a glossy
+   tile — as `identity/compliance.md` allows the brokerage's mark to appear.
 
-Bucket defaults: **Interview** → two faces, the guest's transformation in their own stated words ("FIRST DEAL ·
-PART-TIME" — never a number or an income word they did not state) ·
-**Model** → one face, the question word ("WORTH IT?", "READ THIS FIRST") · **Problem** → concern face, the
-mistake named · **Situation** → "this is you" phrasing · **Future** → confident face, the outcome.
+## Step 0 — Is Higgsfield connected?
 
-## Step 3 — Score against the patterns (silently — the member never sees a score)
-Score each direction 0–2 on: curiosity · emotion · clarity · text differs from the title · 3–5 words ·
-expression matches · contrast · simplicity · mobile legibility (9 criteria, 18 max) — a working step, never
-printed. The winner is direction 1 — the one to make first; keep all three (YouTube's Test & Compare runs three —
-`97`). **What may reach the chat:** one line a thumbnail, direction 1 first — *"1 (make this first): [the words] —
-[the expression], [one plain reason]."* — no numbers, no criteria, no "where it lost points". Nothing is said to
-the member about the swipe file; never claim a pattern the reference does not hold. Neither the scores nor the why
-ever go in the document.
+Look for the Higgsfield tools (`generate_image`, `media_upload`). If they are missing, say this once and wait:
 
-## Step 4 — PART 3 THE THUMBNAIL (paste-ready, for Higgsfield)
-Write the block exactly as `script-format.md`'s PART 3 prints it (everything inside `{…}` is a note to the writer
-and is never printed) — into `Video — [title]`'s PART 3 and, when they have the board, the card's **🖼 THUMBNAIL**
-section (the package's writer writes the card; replaced in place, never stacked). The finished thumbnails come back
-from Higgsfield into the same video folder (the member drops them in — the Brain's drive map puts a video's
-thumbnails next to its script, never in a Graphics folder).
+> "One two-minute setup first, once. In Claude go to Settings, then Connectors, then Add custom connector. Name it
+> Higgsfield, paste `https://mcp.higgsfield.ai/mcp`, press Connect and sign in to your Higgsfield account (it needs
+> a paid Higgsfield plan). Then say 'make my thumbnail' again."
+
+## Step 1 — The AI clone comes first (required)
+
+Every thumbnail is built from the member's AI clone: the set of their own face photos that the AI Clone skill checked,
+uploaded and confirmed with them. No clone, no thumbnail.
+
+Find it: the clone confirmed earlier in this chat, or the Brain's `identity/brand-visual.md` → `## AI clone` →
+`Face photos:` (the uploaded photo ids with the expression each one shows) and `Look:`.
+
+- Found → use it, say nothing.
+- Not found → stop and build it with the AI Clone skill (`yt-ai-clone`). Say: *"Before your first thumbnail I need to
+  build your AI clone, once. It takes a couple of minutes."* When the clone is confirmed, come straight back to this
+  video without being asked.
+- A clone exists from an earlier chat but no Brain holds the photo ids → ask once for two clear photos of their face
+  (one calm, one with a big expression), upload them (`media_upload`, PUT each file to its upload address,
+  `media_confirm`; files unreadable from here or a PUT fails → `media_upload_widget`, *"Drop the two photos into the
+  box that just appeared."*) and carry on.
+
+Never use another person's photos, never invent a face, never use a stock person as the member. An interview guest's
+face appears only from the guest's own photo, sent in this chat, with the consent noted in `memory/interview-pipeline.md`
+(Step 3, the interview story).
+
+## Step 2 — Gather, without asking
+
+- **The video:** the title the member typed, or the video this chat is making. A change ("change thumbnail 2: …",
+  "bigger words", "redo my thumbnail") in a fresh chat → the video whose card carries the newest `Thumbnails made:`
+  line (or whose folder holds the newest `Thumbnail 1 — …` file), said in one line — *"Changing thumbnail 2 for
+  '[title]'."* — asked only when two fit equally. A new run with no title → the video whose card or content-log row is
+  at `Scripted` or later with no thumbnails noted, said in one line. Work out the kind: a topic video, a brokerage
+  model breakdown, a comparison of two brokerages, "why I joined", a warning, or an interview.
+- **The three ideas:** the video's package, `Video — [title]`, PART 3 — the words, the story and the face for each
+  of the three. Present → use them as written (the member has seen them). Absent (a video with no package, or an
+  older package) → write them now with Step 3 and add PART 3 to the package.
+- **The brokerage logo:** the `Logo upload:` line in the Brain's `## AI clone` block, or the logo confirmed earlier
+  in this chat; else the brokerage's logo file in `02 · Brand` (a file named for the brokerage, never the member's own
+  monogram) — say which in one line. None → ask once: *"Send me your brokerage's logo as an image and I'll put it in your thumbnails."*
+  Upload it the same way as a photo (the widget as the fallback) and write its id to `Logo upload:`. Always pass the logo as a picture; never ask
+  the image model to draw a logo from memory.
+- **The brand:** the accent colour from `identity/brand-visual.md` — `## Final kit → Colors` (the role "accent"),
+  else `## Direction → Accent`. Neither → bright yellow (#FFD60A), and say so in one line at the close (not again when
+  this chat's close already said it); never a detour to build the brand first. The same accent goes on
+  every thumbnail so the channel looks like one channel.
+- **The rules:** `identity/compliance.md` — the first line `Status:` (Compliance, below), how the brokerage name and
+  logo may appear, the AI-likeness line.
+- **An interview whose story needs the guest's face:** the pipeline notes the guest's consent to an AI-made picture →
+  ask once: *"Send me a photo of [guest] — only if they've said yes to being on the thumbnail."* No consent noted, or
+  no photo → words and story only, no question.
+
+## Step 3 — Three stories (the ideas — written before any picture)
+
+Write six candidate ideas silently and keep the best three. Each idea is ONE sentence of story plus its headline plus
+the face, and the three must be different kinds of scene. This is also what `yt-script` Step 6 writes into PART 3.
+
+**Story bank (the scene, and what the member does):**
+
+- *A warning:* a contract on a clipboard with a pen and a 3D yellow warning triangle in front of the brokerage
+  building; the member holds up a stop palm.
+- *A movement:* a line of agents carrying moving boxes out of a dull grey office toward a glowing brokerage building;
+  the member points at them, shocked.
+- *The money question:* a 3D pie chart with one gold slice lifted out, beside cash and coins and a logo tile; the
+  member thinks, fist under chin.
+- *A comparison:* two office buildings side by side with a big VS badge between them; the member shrugs with both
+  hands open. (The second brokerage's logo is used only if the member sends it and their compliance rules allow
+  naming it; otherwise the second building is plain and its sign reads "YOUR BROKERAGE".)
+- *A reveal:* a door or a vault opening with golden light pouring out, the logo above it; the member looks in, amazed.
+- *Growth:* a 3D staircase or a rising bar chart of small agent figures; the member points up at the top step.
+- *A deadline:* a big 3D hourglass or a calendar page with one date circled; the member taps a wristwatch.
+- *A mistake:* a torn contract, or a checklist with red X marks; the member covers their mouth.
+- *A hidden thing:* a magnifying glass over one line of a document or one window of the building; the member squints.
+- *An interview:* the member beside the one thing the guest did, in the guest's own stated words; never a number or
+  an income word they did not state. The guest's face appears ONLY when the member has sent the guest's own photo in
+  this chat AND `memory/interview-pipeline.md` notes the guest's consent to an AI-made picture: it is uploaded and
+  passed as image 4, with the line "the second person is exactly the person in image 4". Otherwise the guest is in the
+  words and the story alone. Never a second face without image 4.
+
+**Headline rules:**
+
+1. Two lines, 2 to 5 words in all. Never a sentence.
+2. A feeling or the stakes, not a label: "DON'T JOIN / YET", "WHY THEY'RE / ALL LEAVING", "REVENUE SHARE / WORTH
+   IT?", "NOBODY / TOLD ME", "READ THIS / FIRST".
+3. Different words from the title. The title carries the topic; the thumbnail carries the feeling.
+4. True to the video and safe: no income, split, cap or revenue share numbers; no "#1", "best" or guarantees; never
+   a put-down of a named brokerage.
+
+Match the face to the headline: serious or sceptical for a warning, a raised eyebrow for a question, shock for a
+reveal, a smile ONLY for a payoff. Across the three, change the side the member stands on, the time of day and the
+kind of scene (one dusk or sunset, one bright daytime, one indoors). Idea 1 is the pick.
+
+## Step 4 — Make each thumbnail in one pass
+
+ONE `generate_image_batch` call (headless — nothing is shown until you have checked it), one item per thumbnail,
+each: model `nano_banana_pro`, `aspect_ratio` 16:9, `resolution` 2k, `count` 1. `medias`, all with role
+`image_references`, in this order: face photo 1 (the one whose expression is closest to what this thumbnail needs),
+face photo 2, the brokerage logo — and, for an interview with the guest's consented photo, the guest as image 4.
+
+**Paying for it.** Leave `use_unlim` out on the first call of the chat. If the answer is `unlim_choice` (the member's
+account holds free pictures), nothing was made yet — ask once, plainly: *"Higgsfield shows free trial pictures on your
+account — use those first? (Yes / No)"* and repeat the call with `use_unlim` true or false; the answer holds for the
+rest of this chat. Wait with `jobs_wait` (repeat after `poll_after_seconds` until all are terminal); a job that comes
+back failed carries its reason in words — tell the member in one plain line and make that one again.
+
+Build the prompt from this tested template. Fill every slot; keep the rule lines word for word.
+
 ```
-PART 3 — THE THUMBNAIL   (for Higgsfield, where you make your thumbnails: upload your photo, paste the backdrop, add the words)
-Make thumbnail 1 first. Thumbnails 2 and 3 are spares — make them only if you want YouTube to test three.
-All three: a 16:9 frame at 1280×720 · your face about a third of the frame · the words differ from the title · readable on a phone.
-
-1 — MAKE THIS ONE FIRST
-The words on it:    {3–5 words — never the title's}
-Your expression:    {the expression — upload: {which photo — named as it is in their Brand folder, or "your {expression} photo from film day"; the expression missing → "take this one first: {the expression to shoot}"}}
-The backdrop — paste this into Higgsfield:
-{one paragraph the member pastes as it is: the scene · the person in the uploaded photo, their expression · where they sit in the frame (about a third, left or right, eyes toward the open side) · the background and one supporting element at most · the brand's colours in plain words (the hex in brackets) · "16:9 frame, 1280×720, clear space on the {side} for text, no text in the image"}
-
-2
-The words on it:    {…}
-Your expression:    {…}
-The backdrop — paste this into Higgsfield:
-{the same shape — the one change from thumbnail 1}
-
-3
-The words on it:    {…}
-Your expression:    {…}
-The backdrop — paste this into Higgsfield:
-{the same shape — the one change from thumbnail 1}
-
-{only where the member's brokerage rules ask for it: "Your brokerage's mark, never another brokerage's · say it is an AI-made picture if your brokerage's rules ask you to"}
-When they're made: drop the finished thumbnails into this video's folder (Content → Long-Form → {video}) and say "my thumbnail is done".
+IMAGE REFERENCES: images 1 and 2 are real photos of the SAME person who appears in this thumbnail. Image 3 is a company logo.
+A professional, high-click-rate YouTube thumbnail, 16:9, a richly detailed AI-rendered composite with vivid saturated colour, high contrast and strong DEPTH in three layers: a sharp foreground person, mid-ground 3D story objects, and a background scene that is slightly out of focus. NOT flat, NOT a template, NOT clip-art.
+STORY: <the one-sentence story>.
+PERSON (foreground, <LEFT / RIGHT> side): the <man / woman> from images 1 and 2. IDENTITY LOCK: photographic identity match, same face shape, bone structure, eyes, nose, lips, jawline, skin tone, hairline and <their hair, and beard or glasses if any, in a few words — from the Brain's Look: line>. Same age, do not beautify. Expression: <the feeling, described on the face>. Wearing <a plain top in a named colour>, chest-up, large and close, the head about a quarter of the frame width, clear space above the hair. <What the hand does toward the story object>, arm clearly attached. Natural true skin colour, a bright warm rim light on the shoulders and hair edge separating them from the background.
+MID-GROUND (<where>): <the 3D story objects, glossy, each casting a soft shadow, slightly tilted>.
+BACKGROUND: <the real scene: a modern glass brokerage office building with one large illuminated sign showing the logo from image 3 reproduced EXACTLY (same letter shapes, same words) / a bright office / a street>, <the sky and light, saturated>, slight blur.
+HEADLINE (top <opposite side>): two lines in ultra-heavy condensed sans-serif capitals, tilted 3 degrees. Line one reads exactly "<LINE ONE>" in white letters with a thick black outline and a hard black drop shadow. Line two reads exactly "<LINE TWO>" in black letters inside a solid <accent colour (hex)> slanted box with a black outline. Each line is at least one sixth of the frame height. A thick hand-drawn red arrow with a white outline curves from the box to <the story object>.
+RULES: the headline, the one logo and nothing else carry writing; documents show only grey lines, banknotes show no readable numbers. No other logos, numbers or watermarks. Keep the bottom-right corner free of words. 5% clear margin on every edge. Nothing covers the face.
 ```
-**Writing each backdrop** — one paragraph the member pastes as it is, in plain words, no jargon: the person is "the
-person in the uploaded photo" (their real face, never altered into someone else); the expression the direction
-needs; their place in the frame; the background and ONE supporting element at most (a guest beside them for an
-interview — the guest's own photo uploaded too, with consent); the Final kit's highest-contrast pairing named in
-plain words ("deep navy background, warm yellow accent") with the hex in brackets; the frame — "16:9, 1280×720";
-"leave clear space on the [side] for text"; "no text in the image" — the member adds the words. Never another
-brokerage's mark, never "#1 / best" words, never a compensation number, never a face that is not theirs. The
-compliance part of the rules line is written in plain words — *"say it is an AI-made picture if your brokerage's
-rules ask you to"* — never the phrase "AI-picture line". Nothing else in PART 3 — no scores, no why, no swipe-file
-note, no backstory.
-**The hand-off line to the member, in these words (said by the run that owns the close):** *"Your three thumbnails
-are in your video's package — make thumbnail 1 first, in Higgsfield: upload your photo, paste the backdrop, add the
-words. Drop the finished thumbnail into this video's folder and say 'my thumbnail is done'."* The expression to shoot
-is the line to say before filming.
 
-## Step 4b — "My thumbnail is done"
-The member says it once the finished thumbnails are in the video's folder. **Which video:** the one this chat is
-making; in a fresh chat, the video whose card or content-log row is at `Scripted` or later with no thumbnail
-noted — say which in one line; "your turn" only when two videos fit. Look in that video's folder for the image
-files. **Found** → note them on the card's 🖼 THUMBNAIL section, one line under the directions, replaced in place,
-never stacked: `Thumbnail made: [the file name(s)] · [the date, in words]` (the card found by System ID → exact
-title → near match; the board line read from `identity/publishing.md → Content board:`, then `identity/channel.md →
-Board:`; no board → nothing to write). Then the win line, no question: *"✓ You made your thumbnail — it's with
-this video."* — and, only when three thumbnail files are in the folder, one more sentence: *"When you publish,
-upload all three if YouTube Studio shows 'Test & compare' — YouTube picks the winner."*
-**Not found** → one line, and nothing more is asked — the member is never sent round again: *"I don't see it in
-this video's folder yet. That's fine — keep it on your computer; you upload it at step 3 on publish day."*
-Nothing else is written; no Brain file changes.
+When the logo is not on a building, put it on "a glossy white 3D tile" or "a card" in the mid-ground, with the same
+"reproduced EXACTLY" wording.
 
-## Step 5 — After a month (when asked, or from `yt-analytics`)
-How many people click, read from the member's own numbers after 30 days, under Mike's 6–10% band (his lesson
-`97` — the band is his rule of thumb, said as his, never as a promise) → a spare title and three new directions,
-written into the package's PART 3 in place; note which directions keep winning so the style settles. `yt-analytics`
-reads the numbers; this skill only writes the next directions. To the member: "how many people click", never "CTR".
+**Fixing one thing without losing the rest.** When a thumbnail is right except for one thing, do not start over. Call
+`generate_image_batch` again (one item) with ONLY that finished thumbnail as the reference — its job id in this chat;
+in a fresh chat the job id is gone, so open `Thumbnail N — [words].png` from the video's folder, upload it
+(`media_upload`, PUT, `media_confirm`; the widget as the fallback: *"Drop thumbnail N into the box that just
+appeared."*) and use that upload as image 1 — and this prompt: "Reproduce image 1
+EXACTLY: same person with the identical face, same expression, same objects, same building, same logo, same headline
+words, colours and layout. Make only this change: <the one change>. Do not change any words or the logo." Wait for a
+picture to finish before using it as a reference.
+
+## Step 5 — Check every picture yourself before the member sees it
+
+Look at each finished thumbnail yourself (the result address from `jobs_wait`) before anything is shown. Any "no"
+means fix that one (at most two more tries each). Only the ones that pass are shown — with ONE `show_generation_by_ids`
+call at Step 6, never a picture at a time.
+
+1. **Is it them?** Put it beside their real photos. Same face at a glance, same age, true skin colour, face not
+   widened. Never judge this kindly: a lookalike is a fail.
+2. **Is there a story?** Cover the words: can you still tell what the video is about, and is the member reacting to it?
+3. **Depth?** Member in front with a light edge, objects in the middle, a real scene behind. Not a person pasted
+   beside a logo.
+4. **Words exact?** Letter for letter, every letter clean, each line at least 12% of the picture's height.
+5. **Logo exact?** Same as the logo they sent. A wrong or invented logo is a fail.
+6. **No stray writing?** No extra words, numbers or logos on objects, walls or signs.
+7. **Framing.** The whole head inside the frame with space above the hair; hands joined to arms; nothing covers the
+   face; no words in the bottom-right corner, where YouTube prints the video length.
+8. **Phone test.** At 320 pixels wide the words, the face and the story object still read instantly.
+9. **Not look-alikes.** Three different scenes, sides and expressions.
+10. **Safe.** No money numbers, no "#1/best", no put-down of a named brokerage; the brokerage's mark as the rules allow.
+
+| What you saw | Change |
+| --- | --- |
+| Hair touching the top edge | Fix pass: "make the person about 8% smaller and lower so the whole top of the hair is inside the frame with clear sky above it" |
+| Face a little wide or not quite them | Make it again with the calm front-facing photo as image 1 and add "do not widen the face" |
+| A letter smudged or a word wrong | Same prompt again; if it repeats, shorten the headline |
+| Logo wrong | Same prompt again with "copy image 3 exactly, letter for letter"; if it repeats, move the logo to a glossy white tile |
+| Stray writing | Fix pass naming what to remove |
+| Looks flat | Add one more mid-ground object that overlaps the member or the building, and name the rim light again |
+
+Never show a failed thumbnail. The pictures appear in a Higgsfield panel in the chat; name it in plain words ("your
+three thumbnails are below") and never a prompt, a model name or a score.
+
+## Step 6 — Hand over
+
+**Save** each finished picture into this video's folder when storage is connected (the Brain's drive map puts a
+video's thumbnails next to its package, never in a Graphics folder), named `Thumbnail 1 — [the words].png` (2, 3).
+A 16:9 picture at 2k is what YouTube wants (at least 1280×720); if YouTube Studio ever refuses one for size (its limit
+is 2 MB), make that one again with the same prompt and references at `resolution` 1k. Never stretch a picture.
+**The card** (when they have the board): under 🖼 THUMBNAIL, one line replaced in place, never stacked —
+`Thumbnails made: 3 · [the date, in words] · in the video's folder` (the card found by System ID → exact title → near
+match; no board → nothing to write).
+
+**Show them** with the pick first and one plain line each, no scores: *"1 (my pick): DON'T JOIN YET. You stopping the
+contract, because every agent thinking of moving wants to know what you know."*
+
+Then the win line and the hand-off, in these words: *"✓ Your three thumbnails are made and saved with this video.
+When you publish, upload all three in YouTube Studio under Test and compare — YouTube picks the winner. Want a change?
+Tell me which one and what to change."*
+
+- Only two passed → show the two and say plainly: *"The third one was not clean enough to hand you, so I left it out.
+  Say the word and I'll take another run at it."*
+- No brand colour on file → *"I had no brand colour for you, so I used yellow — your brand colour goes on them once
+  your brand kit is made."* (not again when this chat's close already said it)
+- These are AI-made pictures of the member: where `identity/compliance.md` or the platform asks for a disclosure,
+  remind them in one line.
+
+## Changes
+
+"Bigger words", "different background", "more serious face", "swap the object", "change thumbnail 2: …": the fix pass
+on that one thumbnail, the Step 5 checks again, the other two left alone, the saved file replaced. "Redo my
+thumbnail" with a new title → the whole run again for that video. Which video a change is for: Step 2.
 
 ## Compliance (3-state — never a stop, never a detour)
-Read `identity/compliance.md`'s first line, `Status:` — **`unset`** → PART 3 is still written, delivered and
-saved under the package's stamp "hold until your compliance basics are set", and ONE line is said at the close:
-*"One thing before this thumbnail goes on a video: say 'paste my compliance link' — two minutes — so your
-brokerage's wording is on it."* (inside `yt-script`, `yt-make-video` or the Monday Kickoff, that run says its own
-one line and this skill stays silent) · **`set`** → apply, remind once at the close: *"One thing: check this wording
-with your brokerage, then say 'confirm my compliance'."* (silent inside those runs) · **`confirmed`** → apply.
-Applied in every state: no "#1 / best" words, no other brokerage's logo, no compensation numbers in the words, the
-brokerage name only as the file requires, the AI-likeness line where the file or the platform asks for one.
+
+Read `identity/compliance.md`'s first line, `Status:` — **`unset`** → the pictures are still made and saved, and ONE
+line is said at the close: *"One thing before these go on a video: say 'paste my compliance link' — two minutes — so
+your brokerage's wording is right."* · **`set`** → apply, remind once: *"Check the brokerage mark with your brokerage,
+then say 'confirm my compliance'."* · **`confirmed`** → apply. In every state: no "#1 / best" words, no other
+brokerage's logo, no compensation numbers in the words, the brokerage name and mark only as the file allows, the
+AI-likeness line where the file or the platform asks for one.
 
 ## Rules
-- This skill makes no image and calls no image tool: it writes the directions — the words, the expression and the
-  photo, the backdrop — and the member makes the thumbnail in Higgsfield.
-- Never invent a headshot the member does not have; if the needed expression is missing, say which to shoot.
-- Nothing is asked before the directions are written, and no score, criterion or bucket word ever reaches the
-  member.
-- The directions go to Higgsfield and nowhere else; the member-facing line never names another tool.
-- Plain language: "your thumbnail brief", never the skill or file names in front of the member.
+
+- The pictures are made ONLY when the member is in the chat and has said the phrase ("make my thumbnail", or a change
+  to one). The Monday Kickoff, the setup sitting and every scheduled run write the three ideas and never a picture.
+- Never a picture of anyone but the member (and a consenting guest, from the guest's own photo). Never a stock face.
+- Nothing is asked before the pictures are made except: the logo, once, when none is on file · the two face photos
+  when no Brain holds the clone · the guest's photo for an interview with consent on file · Higgsfield's own
+  free-pictures question, once per chat · and the clone's own ask about credits when the clone has to be built first.
+- No score, criterion, prompt, model name or id ever reaches the member.
+- Plain language: "your three thumbnails", "your thumbnail ideas", "your AI clone"; never a skill or file name in a
+  sentence to the member. "Your thumbnail brief" and "my thumbnail is done" are retired (2026-12-01).

@@ -182,8 +182,8 @@ mapping reference:
   the spec's locked order: 🎬 SCRIPT (the scripted hook, word for word, with the bullet-point breakdown under it, then
   the full teleprompter script, eight to twelve minutes; an interview card gets 🎙 GUEST with the question list and
   the invite in its place) · 🔍 OPTIMIZATION (the title and two spares, the description with the calendar link on line
-  1 and the free guide on line 2, the tags, the pinned comment) · 🖼 THUMBNAIL (three directions for Higgsfield and the
-  one to make first) · ✅ PUBLISH IT — SIX STEPS IN YOUTUBE STUDIO (the six tick boxes with their click paths and this
+  1 and the free guide on line 2, the tags, the pinned comment) · 🖼 THUMBNAIL (the three thumbnail ideas — words ·
+  story · face — idea 1 the pick) · ✅ PUBLISH IT — SIX STEPS IN YOUTUBE STUDIO (the six tick boxes with their click paths and this
   video's own values) — confirms the Topic as the final title; Status → `Scripted`. `yt-make-video` makes the same
   complete card for a video started sooner. The Monthly Channel Review and the on-demand video reads ("how did my
   video do") write 📊 AFTER IT'S OUT after publish. A section is replaced in place, never stacked.

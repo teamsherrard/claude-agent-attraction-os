@@ -14,8 +14,8 @@ my attraction script" — lands in **ONE document, `Video — [title]`**, in the
 2. **PART 2 — THE OPTIMIZATION**: the title and two spares · the description (line 1 the call with the calendar
    link, line 2 the free guide with its link, then the body, the chapters, the disclosure block) · the tags · the
    pinned comment.
-3. **PART 3 — THE THUMBNAIL**: three directions for Higgsfield — the words on it, the expression, the backdrop — and
-   the one to make first.
+3. **PART 3 — THE THUMBNAIL**: the three thumbnail ideas — each the words on it · the story · your face — the first
+   one the pick; "make my thumbnail" turns them into three finished pictures in the chat, from the member's AI clone.
 **Nothing else on the member's page.** No "extra footage to film", no props, no shopping list, no notes section, no
 "your first Short" or "clip this moment", no three ways to open (the chosen opening is the one on the page). The
 only filming words are the one teleprompter line under the title and — **only when `identity/operations.md →
@@ -187,37 +187,38 @@ Line 1 is always the call with the calendar link; line 2 is always the free guid
 "message me", never "find me on Instagram" anywhere in the description or the pinned comment** — the channel's
 three links carry Instagram; the description carries the call and the guide. Nothing promises the member's time.
 
-## PART 3 — THE THUMBNAIL (`yt-thumbnail`'s method; to the member "your thumbnail brief")
+## PART 3 — THE THUMBNAIL (to the member "your thumbnail ideas"; the story bank and the headline rules are `yt-thumbnail`'s Step 3, read from `${CLAUDE_PLUGIN_ROOT}/skills/yt-thumbnail/SKILL.md`, never copied here)
+Words only — no credits are spent and no picture is made here; the pictures are made by "make my thumbnail" (house
+rules §18). The words: two lines, 2 to 5 words in all, a feeling or the stakes not a label, never the title's words,
+no income, split or cap number, no "#1" or "best", never a put-down of a named brokerage. Three different stories
+from the bank, one per idea.
 ```
 ════════════════════════════════════════════
-PART 3 — THE THUMBNAIL   (for Higgsfield, where you make your thumbnails: upload your photo, paste the backdrop, add the words)
+PART 3 — THE THUMBNAIL   (three ideas; say "make my thumbnail" in our chat and I make all three finished pictures from your AI clone)
 ════════════════════════════════════════════
-Make thumbnail 1 first. Thumbnails 2 and 3 are spares — make them only if you want YouTube to test three.
-All three: a 16:9 frame at 1280×720 · your face about a third of the frame · the words differ from the title · readable on a phone.
+Thumbnail 1 is my pick. YouTube can test all three — upload them all under Test and compare and it picks the winner.
 
-1 — MAKE THIS ONE FIRST
-The words on it:    {3–5 words — never the title's}
-Your expression:    {the expression — upload: {which of the member's own photos, named as it is in their Brand folder, or "your {expression} photo from film day"; the expression missing → "take this one first: {the expression to shoot}"}}
-The backdrop — paste this into Higgsfield:
-{one paragraph the member pastes as it is: the scene · the person in the uploaded photo, their expression · where they sit in the frame (about a third, left or right, eyes toward the open side) · the background and one supporting element at most · the brand's colours in plain words (the hex in brackets) · "16:9 frame, 1280×720, clear space on the {side} for text, no text in the image"}
+1 — MY PICK
+The words on it:    {line one / line two — 2 to 5 words in all, never the title's words}
+The story:          {one sentence: the scene the eye reads in half a second, and what you do in it — stop it, point at it, hold it}
+Your face:          {the expression — serious or sceptical for a warning, an eyebrow up for a question, shock for a reveal, a smile only for a payoff}
 
 2
 The words on it:    {…}
-Your expression:    {…}
-The backdrop — paste this into Higgsfield:
-{the same shape — the one change from thumbnail 1}
+The story:          {… a different kind of scene — one dusk, one bright daytime, one indoors across the three}
+Your face:          {…}
 
 3
 The words on it:    {…}
-Your expression:    {…}
-The backdrop — paste this into Higgsfield:
-{the same shape — the one change from thumbnail 1}
+The story:          {…}
+Your face:          {…}
 
 {only where the member's brokerage rules ask for it: "Your brokerage's mark, never another brokerage's · say it is an AI-made picture if your brokerage's rules ask you to"}
-When they're made: drop the finished thumbnails into this video's folder (Content → Long-Form → {video}) and say "my thumbnail is done".
+When you're ready: say "make my thumbnail" and the three pictures are made here and saved with this video.
 ```
-An interview's thumbnail 1 is two faces — the guest's photo uploaded only with their recorded consent; the words
-are the guest's transformation in their own stated words, never a number or an income word they did not state.
+An interview's ideas: the words are the guest's transformation in their own stated words, never a number or an
+income word they did not state; the AI clone is only ever the member's own face; the guest's face appears only from the guest's own photo,
+and only with the consent noted in the interview pipeline — otherwise the guest is in the words and the story alone.
 
 ## Footer (every package)
 ```

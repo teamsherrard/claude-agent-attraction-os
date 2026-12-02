@@ -125,7 +125,7 @@ whatever the member brings today.
   already run one); say why: ten partners, one leader.
 - **A dig at another brokerage or sponsor slipped in** → cut it, say why (`03-model-positioning/13`), re-record
   if needed.
-- **Few people click after 30 days** → new title and thumbnail, three thumbnails for YouTube to test (`97`); the
+- **Few people click after 30 days** → new title and thumbnail, three thumbnails for YouTube to test (`97`; new pictures: "redo my thumbnail"); the
   words on the thumbnail differ from the title.
 - **Viewers leave after one video** → playlists by topic on the channel page, end screen to the next logical
   video, related links in the description (`99`).
@@ -146,7 +146,7 @@ to the member in plain names ("your four pillars", "how it opens", "how many peo
 Lane balance (niche · model · interview) against 3+1+4 · interview count and quality (steps covered, guest as
 star) · model content accuracy and the cardinal-rules read · hook strength (first 15–30s) · the two CTAs: the
 call in the law's shape, the guide named, nothing promising the member's time, the brokerage never the reason ·
-title and thumbnail quality (3–5 words, text ≠ title, expression) · description order (the call line 1, the guide
+title and thumbnail quality (2–5 words, text ≠ title, expression) · description order (the call line 1, the guide
 line 2, above the fold) · the binge path (playlists, end screens, related links) · cadence (the Game Plan anchor
 — one a week the default, two the step-up — plus interviews inside the count) · the attraction scoreboard (which
 videos produced conversations). Close with the three highest-impact moves, ordered, then the one to start this

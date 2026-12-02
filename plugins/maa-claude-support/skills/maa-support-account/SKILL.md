@@ -6,7 +6,7 @@ description: >
   fetched live from the official pages first, then explained in plain words with a cohort-fit
   recommendation. Also the honest "what does this whole system cost me monthly" answer: a paid
   Claude plan is the only required subscription; Riverside, ManyChat, Metricool, and a CRM are
-  optional bring-your-own (Higgsfield for YouTube thumbnails from Week 5); no Descript. Routes billing/login problems to official
+  optional bring-your-own (Higgsfield from Week 5 for the AI clone and YouTube thumbnails); no Descript. Routes billing/login problems to official
   support (never touches credentials) and program money policy (refunds, pausing) to Mike's team.
   Trigger on: "which plan do I need", "Pro or Max", "what does Claude cost", "I hit my usage limit",
   "which model should I use", "seats", "is my data private", "does Anthropic train on my data",
@@ -56,8 +56,9 @@ money policies: `${CLAUDE_PLUGIN_ROOT}/shared/cohort-kb.md`.
     their CRM or brokerage tools).
   - **Never a cost in this OS:** Descript (never — the editor is Riverside),
     Netlify / Zapier (realtor-cohort build-alongs, not here).
-  - **Higgsfield:** the member's own account, from Week 5, for YouTube thumbnails (the YouTube plugin writes the
-    sheet; nothing here connects to it). Its price is Higgsfield's own site's — never quoted from memory.
+  - **Higgsfield:** the member's own paid account, from Week 5, connected once as a custom connector; their AI
+    clone and their YouTube thumbnails are made from it in the chat, and each picture spends a few of their
+    Higgsfield credits (FAQ Q91). Its price is Higgsfield's own site's — never quoted from memory.
   - Third-party prices: the tool's own site is the authority — never quoted from memory. Optional
     tools are doors that open when needed, never requirements to keep up.
 - **Seats / assistants / "my partner bought an extra seat":** account sharing vs proper
