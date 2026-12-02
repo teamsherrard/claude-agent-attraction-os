@@ -403,6 +403,8 @@ feel "this is me, I need to watch this." Make **three thumbnails per video** and
 winner. The cohort's members make their thumbnails in **Higgsfield** (the owner, 2026-11-14): `yt-thumbnail` writes
 one sheet — for each of the three directions the image prompt to paste, which of the member's own photos to upload,
 and the 3 to 5 words to add — and the member takes it there; this plugin writes words and prompts, never images.
+[2026-12-01: the thumbnails are now made in the chat from the member's AI clone through their Higgsfield connector — yt-ai-clone, yt-thumbnail — the package's third part holds three ideas (the words · the story · the face, 2 to 5 words in two lines),
+and "make my thumbnail" makes the three finished pictures; house rules §18]
 
 **Improving CTR (`/97`):** review monthly; aim for **6–10%**; ignore day-one numbers (subscribers inflate them)
 and read after a month; a low-CTR video gets a new title and thumbnail; note which titles and visuals keep
@@ -586,7 +588,8 @@ in the video must be real; no stock "culture."
   targets, never as benchmarks.
 - **Thumbnail design rules** beyond `/97` (layout, exact placement) belong to Mike's thumbnail swipe file (a YouTube-vault
   input, not yet in the repo). `yt-thumbnail` consumes it when it arrives — its patterns shape the prompts on the
-  thumbnail brief the member takes to Higgsfield.
+  thumbnail brief the member takes to Higgsfield. [2026-12-01: the thumbnails are now made in the chat from the member's AI clone through their Higgsfield connector — yt-ai-clone, yt-thumbnail; the swipe-file reference was retired with the old
+  brief — the story bank and the headline rules now live in `yt-thumbnail`'s Step 3]
 - **Equipment, filming, and editing standards** are not in the YouTube vault (Mike points to the Social Agent
   Academy). The AI Editing Studio owns the edit; this doctrine only says what `/92` says: start with what
   you have, upgrade every year.

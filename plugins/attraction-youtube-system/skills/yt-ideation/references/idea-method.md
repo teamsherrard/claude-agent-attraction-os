@@ -44,8 +44,9 @@ a guest is named. Never two model videos in one cycle; never a batch that is all
 - **Hook:** the pain point in the first line, in the member's voice; what the video delivers in the second (the
   framework's step, or the 90-day outcome as what a partner can show — never a promise of a result). Written out
   word for word later by `yt-script` — here one line.
-- **Thumbnail text:** 3–5 words, **different from the title**; the expression it needs. Surfaces in the video
-  chat for `yt-thumbnail`'s thumbnail brief (the member makes the thumbnail in Higgsfield).
+- **Thumbnail text:** two lines, 2–5 words in all, **different from the title**; the expression it needs. Surfaces
+  in the video chat as PART 3's three thumbnail ideas (the pictures are made in the chat by "make my thumbnail" —
+  `yt-thumbnail`, from the member's AI clone).
 - **Bucket → pillar for the eventual row:** Problem / Situation / Future → Authority · Interview → Proof ·
   Model → Perspective.
 - **Hard gates:** no compensation figures or earnings implied · no negative word about a brokerage, sponsor, or

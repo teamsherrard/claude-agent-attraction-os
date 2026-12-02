@@ -6,7 +6,7 @@ description: >
   video and makes its complete package onto its card and into one document: the script in both forms
   (the breakdown with the opening word for word; the full 8 to 12 minute teleprompter script; an
   interview week gets the question list and invite, no script), the title and description (the
-  calendar link on line 1, the free guide on line 2), the thumbnail brief for Higgsfield, the six
+  calendar link on line 1, the free guide on line 2), three thumbnail ideas (words only), the six
   publish steps. Tops the board up to 30 days, leaves a short note and one email, pushes so the Brain
   Board shows it. Never a reference video or trailer; never posts; runs on demand any day. Trigger on:
   "run my attraction kickoff", "turn on my attraction Monday kickoff", "my attraction content for the
@@ -21,8 +21,8 @@ The leader never sits down to a blank screen: every Monday the week's video is a
 same three parts as the video's one document, `Video — [title]` (Mike, 2026-12-01: one package per video, and the
 card): the whole script in both forms (the bullet breakdown with the opening written word for word, and the full 8
 to 12 minute teleprompter script; an interview week: the guest's question list and the invite, no script), the title
-and description, the thumbnail brief (three directions), the six publish steps — they open the card and film it. Nothing is
-left for them to ask for: no "say 'make my attraction video' to finish it", no separate thumbnail or title step. **One
+and description, the three thumbnail ideas, the six publish steps — they open the card and film it. Nothing is
+left for them to ask for: no "say 'make my attraction video' to finish it", no separate title step. **This run writes the three thumbnail IDEAS only and never calls an image tool** — no Higgsfield call, no picture, no AI clone (they spend the member's credits, and nobody is here to say yes; house rules §18). The pictures are made when the member is in the chat and says "make my thumbnail". **One
 video a week, fully broken down — never a batch of summaries** (Mike, 2026-11-23). **Nothing else on the card or in
 the document**: no three ways to open (nobody is here to choose — the Kickoff chooses), no brief section, no extra
 footage or filming notes beyond the one `Film day:` line when `identity/operations.md → Filming window:` holds a day,
@@ -100,7 +100,7 @@ member's own date moves on the board win — read the card's date first).
    (c) **Scripted but not complete, and going out soon** (an older Brain) — a row at `Scripted` or `Recorded` whose
        folder holds a `Script` document but no `Video — [title]`, and whose **Publish date** falls within the next 14
        days → the earliest such row IS this week's video. **Never touch its script.** Complete its package only — the
-       optimization and the thumbnail written into one `Video — [title]` with the script folded in (the older documents
+       optimization and the thumbnail ideas written into one `Video — [title]` with the script folded in (the older documents
        never deleted), the six publish boxes with its values — and leave its Status as it is.
    (d) **Nothing this week** → the next `Idea` row forward (never an interview with no guest named — (b1)'s rule).
    A packaged video is never drafted again (b2 names it; c and d pass over it), and a row the Kickoff itself
@@ -120,7 +120,7 @@ one compliance line is the note's LAST line (Step 4); `set` → apply, and the n
 ## Step 3 — Make the week's video (the complete package — the whole video, done for them)
 Each piece in the member's voice, on this plugin's own shapes — **`yt-script` in full mode, Steps 2 to 7, run here**:
 the script in both forms (Mike, 2026-11-23: one video a week, fully broken down), then the optimization and the
-thumbnail in the same run (Mike, 2026-12-01: in the package, never a separate step), all into ONE document, `Video —
+thumbnail ideas in the same run (Mike, 2026-12-01: in the package, never a separate step), all into ONE document, `Video —
 [title]`, on the layout in `${CLAUDE_PLUGIN_ROOT}/skills/yt-script/references/script-format.md`. **The two CTAs on
 every piece:** the **resource** is the Week 2 guide from `## Current magnet` — its funnel URL on description line 2
 and in the pinned comment; the spoken line may say "comment GUIDE" (the kit's spoken row verbatim: *"[what the
@@ -163,11 +163,11 @@ bracketed notice carries the one calendar line: `One thing I need from you: your
   guide's funnel URL and "comment GUIDE"); the playlist by its exact name (the lane's, from `channel.md`) and the end
   screen. Minus the live demand check — no web in this run; the knowledge base alone. Never a handle, never "message
   me".
-- **🖼 THUMBNAIL — complete** (`yt-script` Step 6 → `yt-thumbnail`'s method, PART 3; `brand-visual.md` for the
-  brand's colours and photos; `${CLAUDE_PLUGIN_ROOT}/skills/yt-thumbnail/references/swipe-file-patterns.md` for the
-  patterns; the scoring silent): three directions, each the words on it (3 to 5, never the title's), the expression
-  and which of the member's own photos to upload, the backdrop as one paragraph to paste into Higgsfield — and the one
-  to make first. The member makes the thumbnail in Higgsfield — the directions are never pasted anywhere else.
+- **🖼 THUMBNAIL — the three thumbnail ideas** (`yt-script` Step 6, PART 3; the story bank and the headline rules
+  read from `${CLAUDE_PLUGIN_ROOT}/skills/yt-thumbnail/SKILL.md` Step 3): three ideas, each the words on it (two
+  lines, 2 to 5 words in all, never the title's) · the story · your face — idea 1 the pick, one line each on the
+  card. **Words only — this run never calls an image tool** (no Higgsfield call, no picture, no AI clone: the credits
+  are the member's and nobody is here to say yes). The note's 🎬 line ends with the "make my thumbnail" sentence.
 - **No reference video, no competition lines, no trailer** (Mike, 2026-11-23 — this reverses the 2026-11-15
   "one real video on every card" rule): the card carries no other channel's video, no link, no "watch this first",
   no list of what others made, and the plan never holds a trailer. The Kickoff never searches the web and never
@@ -219,7 +219,7 @@ bracketed notice carries the one calendar line: `One thing I need from you: your
      rendered via `render_doc.py`: PART 1 THE SCRIPT (both forms; an interview: THE GUEST) · PART 2 THE OPTIMIZATION ·
      PART 3 THE THUMBNAIL. No Kickoff Brief, no Thumbnail Brief, no separate Script or SEO document (Mike, 2026-12-01:
      one document per video — an older folder's `Script` is folded in, never deleted). The member pastes PART 1 into
-     the teleprompter and takes PART 3 to Higgsfield straight from it.
+     the teleprompter; PART 3's three ideas become pictures when the member says "make my thumbnail" in a chat.
   4. **The export:** the note's text (Step 4) at `~/attraction-brain/exports/youtube-kickoff-YYYY-MM-DD.txt` — one
      name and one meaning in every file: the Kickoff's NOTE (never the brief); the Brain Board reads the last
      Kickoff from it.
@@ -231,7 +231,7 @@ The note is the same on a schedule and on demand — plain text, no file names, 
 **At most seven lines in all, the title line counted — and a line with nothing to say is left out entirely**
 (never "TIMELY: nothing sourced on file this week", never an empty heading). The title line is `MONDAY KICKOFF
 — {first name}`; then, in this order, only the lines that have something to say:
-- `🎬 THIS WEEK'S VIDEO: {title} — {the opening line}. The whole package is on its card: your script, your title and description, your three thumbnails. Film it {the Recording date, in words}. A change? Say "edit my script: [what to change]".` — always (an interview with a named guest: `… The whole package is on its card: your questions and the invite, your title and description, your three thumbnails. Record it {the day, in words}.`; **no card was written** — no board, Notion not available in this run, or a card the member took off the board — → `… The whole package is in its folder: …` with the same ending). **A video complete or scripted already (the pick's cases b2 and c):** the same line — the package is complete now. Never "say 'make my attraction video' to finish it" — there is nothing to finish (Mike, 2026-12-01). Never a reference video, a "watch first" line or a link to anyone's video in the note (Mike, 2026-11-23).
+- `🎬 THIS WEEK'S VIDEO: {title} — {the opening line}. The whole package is on its card: your script, your title and description. Film it {the Recording date, in words}. A change? Say "edit my script: [what to change]". Your three thumbnail ideas are in the package — say 'make my thumbnail' when you're here and I'll make the pictures.` — always (an interview with a named guest: `… The whole package is on its card: your questions and the invite, your title and description, your three thumbnail ideas. Record it {the day, in words}. Your three thumbnail ideas are in the package — say 'make my thumbnail' when you're here and I'll make the pictures.`; the thumbnail sentence closes the 🎬 line and is never its own line — the note stays at seven lines and the compliance line stays last; **no card was written** — no board, Notion not available in this run, or a card the member took off the board — → `… The whole package is in its folder: …` with the same ending). **A video complete or scripted already (the pick's cases b2 and c):** the same line — the package is complete now. Never "say 'make my attraction video' to finish it" — there is nothing to finish (Mike, 2026-12-01). Never a reference video, a "watch first" line or a link to anyone's video in the note (Mike, 2026-11-23).
 - `✂️ When it's filmed, open a new chat and say 'edit my YouTube video' (or 'edit my interview') — your AI Editing Studio edits it.` — always, in these words. **Only when the editor is missing** — no AI Editing Studio skill is in this session's skill list — add: ` Install the AI Editing Studio from the same place you installed this plugin, then say 'set up my video editor' once.` In doubt, it is installed.
 - `🎙 BOOK: {guest} — {the invite line, draft}` — only when a NAMED guest needs inviting or confirming (the next guest at Candidate or Invited); a guest already Booked, or no interview ahead, → no line. **This week's row was a conversation with no guest named (Step 2's (b1))** → this line in its place, word for word, only on the first run that meets it (no earlier Kickoff block's `said:` list holds `no guest`): `🎙 No guest named yet, so this week's video is '{title}', from your topics. Your first interview goes on your plan the day you name someone — say 'set up an agent interview'.` Later such weeks say nothing about it — a missing thing is said once. Never "your team", "your organization", an invite or a note to anyone.
 - `🗓 BOARD: your next 30 days are on your content board ({n} videos)` — only with a board; this wording, the same in every file.
@@ -304,12 +304,13 @@ The kickoff writes the card in the locked order. Never auto-dumped beyond the 30
   what other channels made; never a trailer on the plan or the board. The Kickoff never searches the web, never
   checks a link, never writes a view count, and — scheduled or on demand — never calls the live data connection.
 - **The week's video is complete** — the bullet breakdown with the scripted opening and the full 8 to 12 minute
-  teleprompter script, the title and description, the thumbnail brief (three directions), the six publish steps — on the
+  teleprompter script, the title and description, the three thumbnail ideas, the six publish steps — on the
   card and in the one `Video — [title]` document; an interview week gets the question list and the invite, no
   script. Never a script start, never a summary, never a batch, never a brief or notes section, never a footage
   list.
 - Plain words to the member: "how it opens" (never "the hook"), "your title and description" (never "the SEO
-  start"), "your three thumbnails" / "your thumbnail brief" (made into a thumbnail in Higgsfield), "your Game
+  start"), "your thumbnail ideas" (PART 3 — this run writes them; "your three thumbnails" are the pictures "make my
+  thumbnail" makes later, in a chat), "your Game
   Plan", "your four pillars" / "a topic video", "your pace", "your filming day", "your content board", "its card".
   Never lane, niche, bucket, pillar, cadence, SEO, packaging, "the hook", retention, CTR, "extra footage" or a
   footage list in a line the member reads (the card's own section headings stay as the board prints them).

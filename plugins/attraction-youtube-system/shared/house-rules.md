@@ -93,17 +93,18 @@ partner; his doctrine is the source of truth, and §0 is its newest page).
      (the bullet breakdown with the scripted hook word for word, the full 8–12-minute teleprompter script) · **(b) THE
      OPTIMIZATION** (the title + two spares; the description — line 1 the call with the calendar link, line 2 the free
      guide with its link, then the body, the chapters, the disclosure block; the tags; the pinned comment) · **(c) THE
-     THUMBNAIL** (three directions for Higgsfield — the words on it, the expression, the backdrop — and the one to
-     make first). **NOTHING ELSE on the member's page:** no "ASSETS & NOTES — extra footage to film" (no door hangers,
+     THUMBNAIL** (your thumbnail ideas — three of them, each the words on it · the story · your face, the first one
+     the pick; "make my thumbnail" turns them into three finished pictures in the chat from the member's AI clone,
+     §18). **NOTHING ELSE on the member's page:** no "ASSETS & NOTES — extra footage to film" (no door hangers,
      no B-roll shopping list — "it just gets in their way"), no "your first Short / clip it from the video"; filming
      notes = one line at most (where, what to wear), only when the Brain holds a filming window. **Optimization and
-     thumbnail are IN the package — never a separate step the member has to ask for.** The sitting hands over the
+     the thumbnail ideas are IN the package — never a separate step the member has to ask for.** The sitting hands over the
      first video's COMPLETE package; the Monday Kickoff delivers the complete package for each week's video; "make my
      attraction video: [title]" produces the complete package for a named video in one chat. The member can say
      **"edit my script: [what to change]"** (one targeted change, the document re-saved) and **"bullets only"** (the
      breakdown alone) — both named once, in setup's close. The old split (the script here, "say 'make my attraction
      video' for the thumbnail and the title") is gone. An interview week's package = the same document, its PART 1
-     THE GUEST: the question list + the invite (no script), then the optimization and the thumbnail brief. **The
+     THE GUEST: the question list + the invite (no script), then the optimization and the thumbnail ideas. **The
      card carries the same three parts and nothing else** — 🎬 SCRIPT (🎙 GUEST for an interview) · 🔍 OPTIMIZATION ·
      🖼 THUMBNAIL · ✅ PUBLISH IT; the old 🎯 THE HOOK, 🧲 THE RESOURCE and 📋 ASSETS & NOTES sections are gone, and a
      card is EMPTY at seed.
@@ -142,7 +143,7 @@ skill carries:
 - **The two CTAs — the guide and the call — in the call-to-action law's shape** (§10; rules #14 and #15), never the
   brokerage name. The call line first in the description — "Book a call: [the calendar link]" (§0.8) — the guide's
   funnel URL second.
-- **Titles from the formulas, thumbnails bold and simple, 3–5 words that differ from the title** (§9).
+- **Titles from the formulas, thumbnails bold and simple, 2–5 words that differ from the title** (§9, §18).
 - **Playlists per lane (one per bucket), always point to the next video** (§11).
 - **Correct drift kindly:** waiting for perfect, all-brokerage channels, no CTA, "join me at [brokerage]" as the
   CTA, a CTA that promises the member's time (rule #16), comparison videos that trash a competitor, interviews that
@@ -189,7 +190,8 @@ What "apply" means here (the Brain plugin's compliance doctrine is the source; i
   Brain's compliance doctrine keeps illustrative figures to a private call, never content).
 - Brokerage name and license display where `compliance.md` says; the brokerage disclaimer verbatim.
 - Recruiting scope (states/provinces) respected in titles and CTAs. AI-likeness disclosure on clone content — and
-  on a thumbnail made from the member's photo, where the file or the platform asks for one.
+  on every thumbnail (they are AI-made pictures of the member, from their AI clone), where the brokerage's rules or
+  the platform ask for one.
   Testimonial and interview-guest consent on file. The Meta "Employment" note on anything that becomes an ad.
 - Former brokerages never named in the member's story. Targeting never by a protected characteristic.
 - Append the compliance stamp (section 9 of the Brain plugin's compliance doctrine) to every public-facing package.
@@ -217,8 +219,11 @@ name) · "your Channel Page" (never a kit) · "your four pillars" (Mike's word, 
 video) · "your interviews" · "your model videos" · "your eight-video plan" · "your pace" · "your filming day" · "your
 hook, scripted word for word", "your breakdown", "your full script" (§0.6 — the two forms of one video) · "your
 package" (§0.8 — the ONE document a video gets: the script in both forms, the title and description, the thumbnail
-brief) · "your title and description" · "your thumbnail brief" (three directions, made into a thumbnail in Higgsfield;
-"your thumbnail sheet" was retired on 2026-12-01 — one name, and it is the file's own) · "your calendar link" (the
+ideas) · "your title and description" · "your thumbnail ideas" (PART 3 — three ideas, each the words · the story ·
+your face) · "your three thumbnails" (the finished pictures, made in the chat by "make my thumbnail") · "your AI
+clone" (built once by "build my AI clone") · "make my thumbnail" ("your thumbnail brief", "your thumbnail sheet",
+"the backdrop", "paste this into Higgsfield", "upload your photo" and "my thumbnail is done" were retired on
+2026-12-01 — §18) · "your calendar link" (the
 call — the Brain's field is `Booking:`) · "your content board" and "its
 card" · "your month by pillar" · "your Monday Kickoff", "your Monthly Channel Review" (it runs inside the Kickoff on
 the first Monday) — never "your two workflows" · "your AI Editing Studio" (rule #22).
@@ -332,7 +337,7 @@ the package and nothing else):** 🎬 SCRIPT (an interview card: 🎙 GUEST in i
 invite) · 🔍 OPTIMIZATION · 🖼 THUMBNAIL · ✅ PUBLISH IT — SIX STEPS IN YOUTUBE STUDIO · 📊 AFTER IT'S OUT (the headings
 are the shared spec's labels on the card; in chat, in a note and in a document the member's words are used — rule
 #24). The old 🎯 THE HOOK, 🧲 THE RESOURCE and 📋 ASSETS & NOTES sections are gone ("it just gets in their way"), and
-🖼 THUMBNAIL BRIEF / 🔍 SEO PACKAGE are renamed; an older card's old sections are left alone and never refreshed. **A
+the older 🖼 THUMBNAIL BRIEF / 🔍 SEO PACKAGE headings are renamed; an older card's old sections are left alone and never refreshed. **A
 card seeded from the calendar is EMPTY** — its two dates and its title, nothing on the page; the Monday Kickoff (or
 setup's close, "make my attraction video") fills the three sections with the video's one document, `Video — [title]`
 — PART 1 → 🎬 SCRIPT, PART 2 → 🔍 OPTIMIZATION, PART 3 → 🖼 THUMBNAIL — and lays down the six publish boxes with the
@@ -408,7 +413,7 @@ setting on Medium — the picker beside the model name"). Then:
 5. **The first video — the COMPLETE package, then said as "Step 5 of 5"** (§0.6, §0.8): the blueprint — the first
    row of the plan for every member (no trailer, §0.1) — written by `yt-script`'s full mode inside the close, which
    produces all three parts in ONE document (the script in both forms — the breakdown with the hook word for word,
-   the full 8–12-minute teleprompter script; the title and description; the thumbnail brief for Higgsfield), saved in
+   the full 8–12-minute teleprompter script; the title and description; the three thumbnail ideas), saved in
    the video's folder and on its card; handed over with its exact title, the package's link, its recording and
    publishing days, the two phrases in one line ("edit my script: [what to change]" · "bullets only"), the Monday
    the Kickoff starts delivering each week's package — **said only when the Kickoff was
@@ -421,8 +426,8 @@ the workflows got their Yes) · the first video as Step 5 of 5 · **what you did
 each line beginning "You") · the Board-and-Book line from the sitting's closing push, both links handed over —
 "here they are" (rule #20) · at most three short numbered next steps — **first, always, THIS WEEK: the ONE video to
 film** (§0.6, §0.8 — *"**This week:** film '[title]' — on your phone, in Instagram's free Edits app: it has a
-teleprompter — paste the full script, press record, read. Your title and description are in your package; make your
-thumbnail in Higgsfield from the brief."*; never a batch, never "script my first three videos"), then **the
+teleprompter — paste the full script, press record, read. Your title and description are in your package."* (the thumbnails were named once, right after the Step 5 of 5 line — the Higgsfield row, then the
+"build my AI clone" sentence, §18 — never again here); never a batch, never "script my first three videos"), then **the
 channel win** only when one is due (compliance `unset` → rule #3's line; the channel not created → create it and
 bring the link; the two pieces not pasted → paste them; nothing due → no second step), then **the interview** —
 the third video (*"your third video is an interview with [first name] — from your organization list — say 'set up an
@@ -531,21 +536,50 @@ the YouTube one included. So:
   the piece is built from the Brain's records meanwhile; never a stop. No Starter Resource unless the member skipped
   Week 2 entirely.
 
-## 18. Thumbnails are made in Higgsfield; the banner comes with the brand kit (the owner, 2026-11-14)
+## 18. Thumbnails are made in the chat from the member's AI clone; the banner comes with the brand kit (the owner, 2026-11-14 · updated 2026-12-01)
 
-**Thumbnails.** The cohort's members make their thumbnails in **Higgsfield**. `yt-thumbnail` writes ONE brief, in
-ONE shape — **THE THUMBNAIL, the third part of every video's package (§0.8)** — the same block in the package's
-document and on the card: three directions — the words on it, the expression, the backdrop — and the one to make
-first; for each, **the image prompt to paste** (the scene, the member's
-expression, the background, the brand's colours in plain words, a 16:9 frame at 1280×720 with clear space where the
-words go), **which of the member's own photos to upload**, and **the 3 to 5 words to add**. One line of why for
-each direction stays in the chat; the scoring is silent — a member never reads a score, a criterion or a rubric,
-and none of it goes on the brief. The member-facing line: *"Take this to
-Higgsfield, where you make your thumbnails: upload your photo, paste the prompt, add the words. Drop the finished
-thumbnail into this video's folder and say 'my thumbnail is done'."* **A thumbnail brief is never pasted anywhere
-else** — no design project, no design canvas. This plugin writes words and prompts, never images; finished
-thumbnails land in the video's own folder next to the package. (To the member "your thumbnail brief" — "your
-thumbnail sheet" was retired on 2026-12-01.)
+**Thumbnails (updated 2026-12-01).** The member never opens Higgsfield. The pictures still come from the member's own
+Higgsfield account — through the Higgsfield connector (Settings → Connectors → Add custom connector, name Higgsfield,
+address `https://mcp.higgsfield.ai/mcp`, Connect, sign in; a paid Higgsfield plan) — and they are made here, in the
+chat. Never Claude Design, never a design canvas. Three pieces:
+- **THE THUMBNAIL, the third part of every video's package (§0.8) = the three thumbnail IDEAS** — written with the
+  script by `yt-script` Step 6 (inside the sitting, `yt-make-video` and the Monday Kickoff), the same block in the
+  package's document and on the card: three ideas, each **the words on it** (two lines, 2 to 5 words in all, a
+  feeling or the stakes, never the title's words) · **the story** (the scene the eye reads in half a second, and what
+  the member does in it) · **your face** (the expression), the first one the pick. The story bank and the headline
+  rules live in `skills/yt-thumbnail/SKILL.md` Step 3 and are read from there, never copied. No credits, no picture —
+  words only. (The old block — three directions with a backdrop to paste, the photo to upload, "my thumbnail is
+  done" — and the swipe-file reference were retired on 2026-12-01.)
+- **`yt-ai-clone` — "build my AI clone"**, once: 5 to 20 clear photos of the member (only ever the member), checked
+  and uploaded, 4 to 6 face photos picked (calm front · smile · shocked · sceptical) — no model is trained (a trained
+  character model works only with Higgsfield's own portrait models, which the thumbnails do not use) — proved with two
+  test pictures ("Does this look like you?"), and recorded in `identity/brand-visual.md → ## AI clone` (`Face
+  photos:` · `Face model:` · `Look:` · `Logo upload:`).
+- **`yt-thumbnail` — "make my thumbnail"** (also "make my thumbnails", "redo my thumbnail", "change thumbnail 2:
+  …"): THREE FINISHED 16:9 thumbnails from the clone's face photos + the brokerage logo + the brand accent colour
+  (`brand-visual.md → ## Final kit`; none yet → bright yellow #FFD60A and one line says so, never a detour to build
+  the brand), each checked before it is shown, saved into the video's folder when storage is connected, the pick
+  first, one plain line each, then: *"Upload all three in YouTube Studio under Test and compare — YouTube picks the
+  winner. Want a change? Tell me which one and what to change."* No clone yet → it builds the clone first, then
+  comes straight back to the video.
+**Credits and the yes.** Pictures spend the member's Higgsfield credits, so a picture is made ONLY when the member is
+in the chat and has said the phrase — the phrase is the yes. `yt-make-video` and `yt-script` end a live run with one
+line, no question: *"Say 'make my thumbnail' and I'll make the three pictures now (a few of your Higgsfield
+credits)."* **The scheduled Monday Kickoff writes the three ideas ONLY and never calls an image tool** (nobody is there
+to say yes); its note ends *"Your three thumbnail ideas are in the package — say 'make my thumbnail' when you're here
+and I'll make the pictures."* **The sitting** adds no step and no question: its close, right after the Step 5 of 5
+line, says the Higgsfield row (connected → "✓ Higgsfield connected — your thumbnails get made here"; not connected →
+one line with the two-minute connector steps, never a stop) and then names "build my AI clone" once (§12, the close).
+**The card and the checklist.** 🖼 THUMBNAIL holds the three ideas, one line each; when the pictures are made,
+`yt-thumbnail` adds one line, replaced in place never stacked: `Thumbnails made: 3 · [date in words] · in the video's
+folder`. Publish step 3: "Details → Thumbnail → Upload file: your three thumbnails from this video's folder — all
+three under Test and compare when YouTube Studio shows it."
+**To the member:** "your thumbnail ideas" (PART 3) · "your three thumbnails" (the pictures) · "your AI clone" · "make
+my thumbnail". Never "Soul", a model name, an id, a prompt, a score or a file path in front of the member; still
+never "CTR", "swipe file", "sheet", "bucket". Retired 2026-12-01: "your thumbnail brief", "the backdrop", "paste this
+into Higgsfield", "upload your photo", "my thumbnail is done" (Claude makes the pictures, so there is nothing to
+report done). Compliance is the same three states; the AI-likeness line applies — these ARE AI-made pictures of the
+member.
 
 **The banner.** The channel banner is NOT written here and gets no new brief: the Week 3 brand kit already made it
 (the canonical file `banner-youtube.png` in the member's Brand folder; `identity/brand-visual.md → ## Final kit`
@@ -580,7 +614,7 @@ setup, or their answer to its one question; then `identity/operations.md`'s film
 file → the Saturday after next), **its
 Publishing Date two days after that, and every later row follows from it** — a card never says "record today". Week
 1's video is handed over COMPLETE at setup's close (§0.8 — its package: the script in both forms, the title and
-description, the thumbnail brief); the Monday Kickoff starts at its own next run — the Monday after the sitting — and
+description, the thumbnail ideas); the Monday Kickoff starts at its own next run — the Monday after the sitting — and
 delivers the next video on the plan that is not made yet as the same complete package.
 **To the member it is "your pace"** — every member line says "pace", never "cadence" (2026-11-21); the one phrase that changes it, the same in every file, is "change my YouTube pace" ("go to two videos a week" does the same). The cadence is anchored once as `Cadence:` in `identity/channel.md → ## Game Plan anchors` and read
 there — never assumed; the short-form cadence line (`identity/publishing.md`, `identity/content-pillars.md`) is never
@@ -630,7 +664,7 @@ Monday Kickoff" (its first-Monday review "your month reviewed") and never "your 
 
 | Workflow | Task id | Owner | Switched on | When |
 |---|---|---|---|---|
-| Monday Kickoff — this week's video delivered as its COMPLETE package (§0.8) onto its card and into the video's folder as ONE document: the script in both forms (the breakdown with the scripted hook and the full teleprompter script; an interview: the question list and the invite, no script), the optimization (the title and two spares, the description with the calendar link on line 1 and the guide on line 2, the tags, the pinned comment) and the thumbnail brief for Higgsfield — nothing else on the page; the content-log row at `Scripted`; the board topped up to 30 days; on the first Monday of the month the Monthly Channel Review inside the same run (`yt-triggers`'s prompt: what went out in the month, which videos brought agent conversations, the one next step, the move to two a week when due; a member with nothing published gets the short review; the month's Studio screenshots used when on record; each published card's 📊 AFTER IT'S OUT; a dated YouTube block in the Brain's performance ledger — `Monthly review task:` = `inside kickoff` or `paused`); a note of at most seven lines | `attraction-monday-kickoff` | `yt-briefing` | at setup, with the member's Yes on the workflows card | Mondays, the member's hour (default 9:00 am) |
+| Monday Kickoff — this week's video delivered as its COMPLETE package (§0.8) onto its card and into the video's folder as ONE document: the script in both forms (the breakdown with the scripted hook and the full teleprompter script; an interview: the question list and the invite, no script), the optimization (the title and two spares, the description with the calendar link on line 1 and the guide on line 2, the tags, the pinned comment) and the three thumbnail ideas (words · story · face — the scheduled run writes ideas only and never calls an image tool, §18) — nothing else on the page; the content-log row at `Scripted`; the board topped up to 30 days; on the first Monday of the month the Monthly Channel Review inside the same run (`yt-triggers`'s prompt: what went out in the month, which videos brought agent conversations, the one next step, the move to two a week when due; a member with nothing published gets the short review; the month's Studio screenshots used when on record; each published card's 📊 AFTER IT'S OUT; a dated YouTube block in the Brain's performance ledger — `Monthly review task:` = `inside kickoff` or `paused`); a note of at most seven lines | `attraction-monday-kickoff` | `yt-briefing` | at setup, with the member's Yes on the workflows card | Mondays, the member's hour (default 9:00 am) |
 
 The weekly numbers are the member's on demand ("how did my video do", "which videos brought me agents" —
 `yt-analytics`), never a scheduled report. The rules every task obeys:
@@ -835,8 +869,9 @@ sense and three different "kits". So, in every skill of this plugin:
   neither is ever shown to the member.
 - **The member's words, in every sentence they read or hear** — rule #4 has the list and the words that are never
   said; also "your eight-video plan" (never "the 3-1-4 cycle"), "your month by topic" (never "month by lane"),
-  "your package" (the one document a video gets — §0.8) and "your thumbnail brief" ("your thumbnail sheet" was
-  retired on 2026-12-01, when the brief became the third part of the package). **Machine names stay as they are until
+  "your package" (the one document a video gets — §0.8), "your thumbnail ideas" (its third part) and "your three
+  thumbnails" (the finished pictures — "your thumbnail brief" and "your thumbnail sheet" were retired on 2026-12-01,
+  §18). **Machine names stay as they are until
   they are renamed in every file at once:** the card headings on the board (🎬 SCRIPT · 🔍 OPTIMIZATION · 🖼 THUMBNAIL ·
   ✅ PUBLISH IT — renamed with the package on 2026-12-01) are the shared spec's, the video's one saved document is
   `Video — [title]`

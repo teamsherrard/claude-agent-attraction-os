@@ -108,8 +108,8 @@ closing message and continue.
    a missing thing is said once. Never a number that is not on record.
 4. **The one title to redo:** a video out more than 30 days whose share of people who clicked is on record under
    the 6–10% Mike's lesson 97 gives for a video after its first month (said as Mike's guide, never as an industry
-   number) → one new title and the thumbnail note (the words on the thumbnail differ from the title, 3–5 words; a
-   new thumbnail brief is "thumbnail for my attraction video"). No such number on record → the band and its note
+   number) → one new title and the thumbnail note (the words on the thumbnail differ from the title, 2–5 words; new
+   pictures are "redo my thumbnail", said in a chat — this run never calls an image tool). No such number on record → the band and its note
    line are left out.
 5. **Where momentum slowed — only when the ledgers show it:** name ONE (publishing · interviews, only when a guest
    is named · views that did not turn into conversations) in one kind sentence. A month that went to plan → leave

@@ -125,8 +125,9 @@ optional by design:
 
 Not in this system, so never a cost: Descript, Netlify, Zapier.
 
-- **Higgsfield** — from Week 5, where you make your YouTube thumbnails (your own account; your YouTube plugin
-  writes the sheet you paste in). Its price is on Higgsfield's own site
+- **Higgsfield** — from Week 5, your own paid account, connected to Claude once (Settings → Connectors → Add custom
+  connector). Your AI clone and your three thumbnails are made from it right here in the chat, and each picture uses a
+  few of your Higgsfield credits (Q91). Its price is on Higgsfield's own site
 
 Ask me for today's prices on any of them and I'll check live. **[check live]**
 
@@ -597,8 +598,9 @@ funnel set and the video kit all in Week 3 — nothing in Week 1 or Week 2; the 
 **Q48. What about the Thumbnail Employee / my AI clone? And is Descript part of this OS?**
 Straight answer.
 
-- Thumbnails: you make them in Higgsfield, from the sheet your YouTube plugin writes for each video (Week 5 — Q64).
-  There is no "employee" to install and no clone step in this OS; nothing here connects to Higgsfield
+- Thumbnails: Claude makes them for you, right in the chat, from your AI clone (Week 5 — Q64). Your clone is built
+  once from your own photos — say "build my AI clone" (Q91) — through your own Higgsfield account, connected to Claude
+  as a connector. There is still no "employee" to install
 - Descript is the REALTOR cohort's editor; yours is the AI Editing Studio (Week 4) — it edits in your own Riverside account, and only there (Q81; not in Instagram's Edits app — Q85)
 - If a playbook page or an older video mentions either, the strategy holds — the tool changed
 
@@ -718,8 +720,8 @@ first day, because your first video is at least three days out) — never all ni
 Plan. Every card opens to the same page — your video's complete package, in this order: the script in both forms (the
 bullet breakdown with the scripted hook word for word, then the full teleprompter script; an interview: the question
 list and the invite), the optimization (the title and two spares, the description with the call and your calendar link
-on line 1 and the free guide on line 2, chapters, tags, the pinned comment), the thumbnail brief for Higgsfield, then
-your publish checklist and how it did. Nothing else — no extra footage to film, no first Short. No video to watch first
+on line 1 and the free guide on line 2, chapters, tags, the pinned comment), your three thumbnail ideas (and, once you
+say "make my thumbnail", a line saying your three thumbnails are made and in the video's folder), then your publish checklist and how it did. Nothing else — no extra footage to film, no first Short. No video to watch first
 — your card is about your video (Q66).
 
 **Q61. What does the Monday Kickoff actually do, and will it email me?**
@@ -727,10 +729,10 @@ Every Monday it reads your Game Plan and your board, and delivers this week's ON
 card: the script in both forms (the bullet breakdown with the scripted hook word for word, then the full script of eight
 to twelve minutes you read off the teleprompter; an interview week: the question list and the invite, no script), the
 optimization (the title and two spares, the description with the call and your calendar link first and the free guide
-second, chapters, tags, the pinned comment) and the thumbnail brief for Higgsfield — notes it in your Brain and your
+second, chapters, tags, the pinned comment) and your three thumbnail ideas — notes it in your Brain and your
 video's folder, keeps your next 30 days on the board, leaves a short note in Cowork, and sends you one short email at your own address
 (the same as your short-form notes; nothing if no mail is connected). On an interview week with no guest named yet, it drafts the next video
-from your three topics instead, so no week is ever empty. On the first Monday of each month it also reviews last month — your month in one line and the one next step — so there is no separate monthly task; "run my monthly channel review" runs that review any day. It never posts, publishes or sends anything else. "Make my attraction video: [title]" makes the same complete package for any video on your plan, in one fresh chat (Q70).
+from your three topics instead, so no week is ever empty. On the first Monday of each month it also reviews last month — your month in one line and the one next step — so there is no separate monthly task; "run my monthly channel review" runs that review any day. It never posts, publishes or sends anything else, and it never makes pictures (they use your Higgsfield credits, so they are made only when you are there and say "make my thumbnail"). "Make my attraction video: [title]" makes the same complete package for any video on your plan, in one fresh chat (Q70).
 
 **Q62. Do I switch the workflows on one by one, or pick which ones I want?**
 Neither. Setup tells you what it is switching on — one for short-form (your Monday Week Plan), one for YouTube (your Monday Kickoff, with your monthly review inside it on the first Monday) — and you say Yes to that
@@ -746,10 +748,13 @@ and saves it in your Brand folder; "show my design package brief" reprints it an
 before any design skill.
 
 **Q64. Where do I make my YouTube thumbnails?**
-In Higgsfield, the same place the cohort makes them. You never ask for the brief: it is the third part of every video's
-document (after the script and the optimization) — three directions, each with the words on it, the expression and the
-backdrop, and the one to make first. Make it in Higgsfield, drop the finished picture into that video's folder and say
-"my thumbnail is done". Your channel banner is different: it was made with your brand kit in Week 3 and is already in your Brand folder.
+Right here in the chat — Claude makes them for you, from your AI clone. Every video's document already holds your
+three thumbnail ideas (the third part, after the script and the optimization): the words on it, the story and your
+face for each. Say "make my thumbnail" and the three become finished pictures, shown here and saved in that video's
+folder — the first one is Claude's pick. Upload all three in YouTube Studio under Test and compare, and YouTube picks
+the winner. The first time, Claude builds your AI clone first ("build my AI clone", a couple of minutes — Q91). You
+never open Higgsfield yourself; it is connected to Claude once, and each picture uses a few of your Higgsfield
+credits. Want a change? Q92. Your channel banner is different: it was made with your brand kit in Week 3 and is already in your Brand folder.
 
 **Q65. Does YouTube add to my short-form workload?**
 No, it feeds it. Three short clip scripts are written from each video — on your Yes right after "my video is
@@ -789,7 +794,7 @@ scripts the next one the same way onto its card. The interview needs no script: 
 successful in your upline, downline or brokerage), you get the question list. "Script my first three videos" (the
 old batch) is retired; if you want the second video early, say "make my attraction video: [title]" — it is on your
 plan by title — and you get that video complete in one chat: the script in both forms, the optimization (title, description
-with your calendar link first, chapters, tags, pinned comment) and the thumbnail brief. Film both on your filming day.
+with your calendar link first, chapters, tags, pinned comment) and your three thumbnail ideas. Film both on your filming day.
 Each still goes out on its own week.
 
 **Q70. It built everything while I stepped away. Can it wait for me?**
@@ -799,7 +804,7 @@ It does now. Your short-form setup and your YouTube setup go one step at a time:
 short question along the way — the day you can film (Q71). If you walk away, nothing more
 happens until you are back. If you would rather it ran straight through, say "do it all" — it then stops only for
 your Yes on the workflows. Making a video is different on purpose: "make my attraction video: [title]" hands you the
-whole package in one go — one document with the script in both forms, the optimization and the thumbnail brief — because
+whole package in one go — one document with the script in both forms, the optimization and your three thumbnail ideas — because
 the plan already holds the direction. Then two phrases are yours: "edit my script: [what to change]" changes that one
 thing and re-saves the document; "bullets only" gives you the breakdown alone.
 
@@ -878,7 +883,8 @@ YouTube; a short-form setup that says "about an hour… your car", asks "Metrico
 workflows or names Batch Prep, or opens your calendar with six designed posts before any Reel, is before 0.10.0; a YouTube setup that switches on two
 workflows, says "about an hour" for a full video, or says "two a week comes later" is before 0.11.0; one that hands you
 three channel pieces with upload defaults, writes "message me on Instagram" anywhere, names a guest you never mentioned,
-or makes a video in three steps with the title and thumbnail apart from the script is before 0.13.0 (Q88–Q90). If
+or makes a video in three steps with the title and thumbnail apart from the script is before 0.13.0 (Q88–Q90); one
+that asks you to make your thumbnail yourself in Higgsfield is before 0.14.0 (Q64). If
 yours does any of those, or says "Question 1 of 4" or "Question 1 of 2", it is an older version.) Update your plugins (Customize →
 Plugins), open a new chat and say the setup phrase again — it picks up where you were. A setup you already finished
 is never run again unless you ask: "redo my attraction short-form" or "redo my attraction YouTube setup". Stopped part-way? "Continue my attraction short-form" or "continue my attraction YouTube setup" picks up exactly where you were.
@@ -1046,8 +1052,34 @@ Either an older build, or you said "bullets only". Since 0.13.0 every video is O
 the script in both forms (the bullet breakdown with the scripted hook word for word, then the full eight-to-twelve-minute
 teleprompter script), the optimization (the title and two spares, the description — the call with your calendar link on
 line 1, the free guide on line 2, then the body, chapters and the disclosure block — the tags, the pinned comment), and
-the thumbnail brief for Higgsfield (three directions — the words on it, the expression, the backdrop — and the one to
-make first). Nothing else is on your page: no extra footage to film, no first Short. Your first video comes complete at
+your three thumbnail ideas (the words on it, the story and your face for each — the first is the pick). Say "make my
+thumbnail" and they become your three finished thumbnails, made here from your AI clone (Q64). Nothing else is on your page: no extra footage to film, no first Short. Your first video comes complete at
 the end of the sitting, your Monday Kickoff delivers one complete video a week, and "make my attraction video: [title]"
 makes one in one chat. "Edit my script: [what to change]" changes that one thing and re-saves the document. If yours came
 in three steps with the title and thumbnail separate, update the plugin and say "make my attraction video: [title]" again.
+
+**Q91. How do I build my AI clone — what photos, how long, does it cost? (Week 5)**
+Once, a couple of minutes, in a Cowork chat — and then every thumbnail is made from it.
+
+- First, connect Higgsfield (two minutes, once): Settings → Connectors → Add custom connector, name it Higgsfield,
+  address https://mcp.higgsfield.ai/mcp, then Connect and sign in. It needs your own paid Higgsfield plan
+- Then say "build my AI clone" and send 5 to 20 clear photos of yourself: your face well lit and easy to see, a few
+  different looks (calm, smiling, surprised). Only photos of you — never anyone else, never another member's
+- Claude checks each photo, builds your clone and shows you two test pictures: "Does this look like you?"
+- Cost: building it uses a few of your Higgsfield credits, and Claude asks once before spending them. Each thumbnail
+  after that uses a few more, and pictures are only ever made when you ask
+
+Next step: say "build my AI clone". After that, "make my thumbnail" turns any video's three thumbnail ideas into
+finished pictures (Q64).
+
+**Q92. My thumbnail doesn't look like me — or I want to change one. (Week 5)**
+Easy to fix, and nothing you have is lost.
+
+- To change one: say which one and what to change — "change thumbnail 2: make me smile". Only that one is made again
+- To make all three again: "redo my thumbnail"
+- If you don't look like you in them: say "my clone doesn't look like me" (or "my thumbnail doesn't look like me").
+  Claude asks what is off, asks for five clearer photos, rebuilds your clone — then offers to make that video's
+  thumbnails again
+- Each new picture uses a few of your Higgsfield credits
+
+Next step: when you're happy, upload all three in YouTube Studio under Test and compare — YouTube picks the winner.

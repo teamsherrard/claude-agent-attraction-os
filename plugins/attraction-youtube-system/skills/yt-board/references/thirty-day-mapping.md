@@ -133,8 +133,9 @@ the same three parts as the video's one document. **The shape, every time:**
 - **🔍 OPTIMIZATION** — the title and two spares; the description (line 1 the call with the calendar link, line 2
   the free guide with its link, then the body, the chapters, the disclosure block); the tags; the pinned comment;
   the playlist and end screen.
-- **🖼 THUMBNAIL** — three directions for Higgsfield (the words, the expression, the backdrop) and the one to make
-  first.
+- **🖼 THUMBNAIL** — the three thumbnail ideas, one line each (the words on it · the story · your face), idea 1 the
+  pick; once the pictures are made ("make my thumbnail"), one line replaced in place: `Thumbnails made: 3 · [date in
+  words] · in the video's folder`.
 - **✅ PUBLISH IT — SIX STEPS IN YOUTUBE STUDIO** — laid down with its click paths as the spec writes them, with
   this video's own values.
 - Status → `Scripted`. Nothing else on the page: 📊 AFTER IT'S OUT is the review's, after publish.

@@ -161,7 +161,8 @@ changed was the member's own wording — never an account of edits to a draft th
 - **The myths this answers** — only when `memory/objections.md` or the member's own comments hold what agents keep
   asking: each in their words, with its fact and source. Nothing on file → the band is left out, never invented.
 - **Title set** — three titles from the research list, the viewer's own words first (`97`); thumbnail text
-  different from the title → `yt-thumbnail` (the thumbnail brief; the member makes the thumbnail in Higgsfield).
+  different from the title → PART 3's three thumbnail ideas (the pictures made in the chat by "make my thumbnail" —
+  `yt-thumbnail`, from the member's AI clone).
 - **Re-make line** — one sentence for the document's re-make band, nothing in the chat: "Re-make this video when
   your brokerage changes its model, or in a year — your model notes were last checked [Month YYYY]." (`96`) No
   reminder is promised — nothing here can deliver one — and no phrase is handed over.

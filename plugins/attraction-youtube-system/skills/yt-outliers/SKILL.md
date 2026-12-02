@@ -50,7 +50,7 @@ at Step 3; `${CLAUDE_PLUGIN_ROOT}/shared/idea-templates.md` when translating a p
   version adds [the member's proof, a clearer explanation, the next step]." If a read cannot be written without a
   negative characterization, leave that video out.
 - **Never copy a look.** Patterns, not property: a title *shape* ("Do NOT join X if…"), a hook *move* (the pain
-  point in line one), a structure, a CTA placement, a thumbnail *principle* (face + 3–5 words + contrast) — never a
+  point in line one), a structure, a CTA placement, a thumbnail *principle* (face + 2–5 words + contrast) — never a
   title verbatim, a thumbnail layout, a colour scheme, a branded phrase, or a series name. The member's version is
   in their voice, for their avatar, with their proof, on their branches.
 
@@ -135,8 +135,8 @@ making; its branch, its bucket (Problem · Situation · Future · Interview · M
 (Authority · Proof · Perspective) are working notes handed to ideation silently — never printed. Every list ends
 on the same line as Part B: *"To make one of these, open a new chat and say 'make my attraction video:
 [title]'."* (then the one live-numbers line, when it is due). Thumbnail *principles*
-feed `yt-thumbnail` as observations; the member's thumbnails follow Mike's lesson rules (his swipe-file patterns
-once that file lands) and their own Final kit, never a competitor's look.
+feed `yt-thumbnail` as observations; the member's thumbnails follow Mike's lesson rules (the story bank and headline
+rules in `yt-thumbnail` Step 3) and their own Final kit, made from their own AI clone — never a competitor's look.
 
 ## Modes
 Part A: weekly max, at ideation time + on demand. Part B: monthly or on demand ("evergreen attraction videos").

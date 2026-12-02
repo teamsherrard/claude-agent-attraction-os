@@ -63,3 +63,9 @@ When the kit is finished, drop every file into 02 · Brand so the editor, the th
 
 ## Final kit (filled from `02 · Brand` once it exists — the values every graphic and the editor read)
 **Logo:** `02 · Brand/[file]` · **Colors:** [#hex / role …] · **Fonts:** [Heading / Body] · **Headshot:** `02 · Brand/[file]` · **Locked look:** [name, from the style sheet]
+
+## AI clone (Week 5 — built once with "build my AI clone"; read by every thumbnail · writer: the YouTube plugin)
+**Face photos:** [none yet — each upload id with the expression it shows: calm front · smile · shocked · sceptical]
+**Face model:** [not needed — your thumbnails are built from your face photos]
+**Look:** [none yet — man or woman · rough age · hair · beard or glasses]
+**Logo upload:** [none yet — the brokerage logo's upload id, added the first time a thumbnail is made]

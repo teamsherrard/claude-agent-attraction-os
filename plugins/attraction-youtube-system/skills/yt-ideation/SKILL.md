@@ -117,7 +117,7 @@ Run `references/idea-method.md` (the rubric scored silently, packaging-first) wi
   a dated news item · a captured question or objection · a proven outlier · a gap in their own channel).
 - **Hard gates on every title:** one promise, ≤70 characters; no compensation figures or earnings implied; no
   negative word about a brokerage or person; the former brokerage unnamed; no protected-characteristic
-  targeting; model titles carry the year. The hook and the 3–5-word thumbnail text are prepared behind the
+  targeting; model titles carry the year. The hook and the 2–5-word thumbnail text are prepared behind the
   scenes and surface when the video chat starts.
 
 ## Step 4 — Present a tight list (never a wall)

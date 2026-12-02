@@ -5,7 +5,7 @@ description: >
   question (the filming day) when not on file, plus the calendar link when none is on file. Then the
   Channel Page (two pieces to paste), the Game Plan (four pillars, one video a week), the YouTube tab and
   30 days on the board, the Monday Kickoff (on with a Yes), and the first video's complete package (script,
-  title and description, thumbnail brief).
+  title and description, thumbnail ideas).
   Trigger on: "Launch Agent Attraction YouTube Plugin", "launch the agent attraction YouTube plugin",
   "launch my YouTube", "set up my YouTube for agents", "set up my attraction channel", "set up my channel
   for agents", "start my YouTube attraction system", "continue my attraction YouTube setup", "redo my
@@ -51,8 +51,9 @@ is never a "want me to…?" and never a menu:
    bullet breakdown with the hook scripted word for word, and the full teleprompter script, 8 to 12 minutes; (b) THE
    OPTIMIZATION — the title with two spares, the description (line 1 the call with the calendar link, line 2 the free
    guide with its link, then the body, the chapters, the disclosure block), the tags, the pinned comment; (c) THE
-   THUMBNAIL — three directions for Higgsfield (the words on it, the expression, the backdrop) and the one to make
-   first. Nothing else on the page. The close names the ONE video to film this week.
+   THUMBNAIL — the three thumbnail ideas (the words on it · the story · your face), the first one the pick. Nothing
+   else on the page. The close names the ONE video to film this week, and names "build my AI clone" once (the
+   finished thumbnails are made in the chat from the member's AI clone — no new step, no new question).
 
 **Mike's rulings of 2026-11-23 bind this sitting** (`${CLAUDE_PLUGIN_ROOT}/shared/house-rules.md` §0): the FOUR
 pillars are the same for every channel and are stated, never chosen — their niche (named from the Brain) · helping
@@ -68,7 +69,7 @@ calendar link — the one extra line asks for it, Step 4); the channel descripti
 who they help → what the channel gives → the guide and the call as help), at most 1,000 characters; exactly three
 links — "Book a call" · "Free guide" · "Instagram"; the Upload-defaults piece is gone (every video's description
 comes with its package); a person is named only from the member's own Brain rows, with where they come from, never
-a template example; the first video is handed over as ONE complete package — script, optimization, thumbnail brief.
+a template example; the first video is handed over as ONE complete package — script, optimization, thumbnail ideas.
 
 Apply `${CLAUDE_PLUGIN_ROOT}/shared/house-rules.md` (the doctrine #1, the Brain first #2, 3-state compliance
 #3, plain talk #4, docs #7, usage #8, the board #11, demo mode #13, told not asked #23). The Brain Contract:
@@ -118,8 +119,10 @@ ask about their niche, who they attract, their offer, their resource, or their v
   member never hears), "your blueprint" (the first video), "your hook, scripted word for word", "your full script",
   "your title and description" (never "the SEO start" or "the SEO package"), "your month by pillar" (never "month by
   lane"), "your package" (the ONE document a video gets — the script in both forms, the title and description, the
-  thumbnail brief), "your thumbnail brief" (three directions for Higgsfield; the member makes the thumbnail there — a
-  brief is never pasted anywhere else).
+  thumbnail ideas), "your thumbnail ideas" (PART 3 — three ideas: the words · the story · your face), "your three
+  thumbnails" (the finished pictures, made in the chat by "make my thumbnail"), "your AI clone" ("build my AI clone").
+  Retired 2026-12-01: "your thumbnail brief", "the backdrop", "paste this into Higgsfield", "upload your photo", "my
+  thumbnail is done" (house rules §18).
 - **Every write ends with a push** via `attraction-brain-sync` (write → push → verify); a PULL is the whole Brain;
   every push re-renders the member's Brain Board. The text of every document is kept beside it in
   `~/attraction-brain/exports/` so the Brain Board can read it.
@@ -252,7 +255,7 @@ ask about their niche, who they attract, their offer, their resource, or their v
 - *"What's a workflow?"* → *"Something I do for you on a schedule: every Monday I draft that week's video in full; on the first Monday of each month I review your month. I only draft — nothing is posted."*
 - *"I don't have Notion"* → *"It's a free app that holds your content board. Make a free account when you click Connect; your 30 days stay in your Game Plan."*
 - *"What's the Game Plan?"* → *"One document: your four pillars, your first videos with their dates, and your titles."*
-- *"What is Higgsfield?"* → *"An image-making tool. You make your thumbnail there from the brief in your video's package."*
+- *"What is Higgsfield?"* → *"The image-making tool behind your AI clone and your thumbnails. You connect it once; everything is made here in the chat."*
 - *"Why do you need my calendar link?"* → *"It's the call in every piece — your channel, every video's description, your pinned comments. Agents book straight into it."*
 
 ## What the member sees — one step a reply, short, and the one caveat line (the owner, 2026-11-14 and 2026-11-15)
@@ -329,7 +332,7 @@ attraction YouTube system"):
     Monday Kickoff is on — this week's video is '[title]', drafted and waiting on its card."* (say only what is
     true: the board clause only with a board link on file, the Kickoff clause only while its task line holds a
     task id, the "this week's video" clause only when the Kickoff has drafted one — and "drafted" means its complete
-    package: the script in both forms, the title and description, the thumbnail brief). Then the breadcrumb, told not
+    package: the script in both forms, the title and description, the three thumbnail ideas). Then the breadcrumb, told not
     asked: *"Its package is complete — film it, then say 'edit my YouTube video'. Say 'what's my next attraction
     video' to see what else to film."* (`yt-ideation`; nothing drafted yet → *"say 'make my attraction video: [the
     next title on your plan]' and I write its complete package, or 'what's my next attraction video'…"* —
@@ -455,7 +458,8 @@ for the third link) · `brand-visual.md` (the Design Package status and the `## 
 the Week 3 brand kit, and the YouTube banner in it, is made) · `compliance.md` (its first line, `Status:` — it
 decides the hold stamp and the close's one line, never a stop; the disclosure fields below it for the channel
 description). **Opened at Step 5:** `config.md` ·
-`memory/interview-pipeline.md` — and, once, there, whether the member's mail is connected (Step 5 writes `Email me:` from it).
+`memory/interview-pipeline.md` — and, once, there, whether the member's mail is connected (Step 5 writes `Email me:` from it)
+and whether the Higgsfield connector's tools are in the session (Step 9's thumbnail line reads it — never asked, never written).
 
 ## Step 3 — The one fact question: the channel
 **Before asking, read `profile.md → Social handles:` and `brain.md`'s Quick reference `Socials:` for a YouTube handle
@@ -749,7 +753,8 @@ a correction about themselves noted in their Brain).
    `paused` or `later`); `Monthly review task:` as `inside kickoff` (the review rides in the Kickoff's first-Monday
    run since 2026-11-22 — never its own task; an older task id here → delete that task, write `inside kickoff`;
    `paused` stays `paused`); and `Email me:`
-   from the facts — check once, here, whether the member's mail is connected (Gmail or Outlook tools present); Step
+   from the facts — check once, here, whether the member's mail is connected (Gmail or Outlook tools present) and,
+   in the same look, whether the Higgsfield connector's tools are present (Step 9's 1a reads it; nothing is written); Step
    8 reads the line (`references/workflows-consent.md`: the Short-Form block's line mirrored; else `yes YYYY-MM-DD`
    when mail is connected, else `no (no mail connected)` — never asked); no brackets in the block (a bracket hides
    a line from the Brain Board). **`identity/profiles.md`
@@ -1013,8 +1018,8 @@ Yes" — and it is **at most 70 words before "Say Yes"**. Said once, in the refe
 > It only drafts; nothing posts or publishes on its own. I'll email you a short note when it's ready. Say **Yes**
 > and I'll set it up."
 ("Drafted" means the complete package — the breakdown with its hook and the full script, the title and description,
-the thumbnail brief; an interview week: the question list, the invite, the title and description, the thumbnail brief —
-Mike, 2026-11-23 and 2026-12-01; the card's words stay as printed, under 70.) The email sentence is one of the reference's four, by the facts. Nothing is asked: not the times, not the email,
+the three thumbnail ideas (words only — the Kickoff never makes a picture); an interview week: the question list, the
+invite, the title and description, the three thumbnail ideas — Mike, 2026-11-23 and 2026-12-01; the card's words stay as printed, under 70.) The email sentence is one of the reference's four, by the facts. Nothing is asked: not the times, not the email,
 not "all or some". **ONE workflow (Mike, 2026-11-22: "one scheduled task a week") — the Monthly Channel Review is
 no longer its own task; it rides inside the Kickoff's first-Monday run.**
 **The card's Yes is the consent the one scheduled task needs.** On the **Yes** provision the Monday Kickoff
@@ -1038,8 +1043,8 @@ of its own — its reply lines are this close's). **Its full mode produces all t
 order:** **(a) THE SCRIPT** — the bullet-point breakdown with the hook scripted word for word, and the full
 teleprompter script, 8 to 12 minutes · **(b) THE OPTIMIZATION** — the title and two spares; the description (line 1
 the call with the calendar link, line 2 the free guide with its link, then the body, the chapters' names, the
-disclosure block); the tags; the pinned comment · **(c) THE THUMBNAIL** — three directions for Higgsfield (the words
-on it, the expression, the backdrop) and the one to make first. **Nothing else on the page** — no "assets and notes",
+disclosure block); the tags; the pinned comment · **(c) THE THUMBNAIL** — the three thumbnail ideas (the words on
+it · the story · your face), the first one the pick — words only; no picture is made in the sitting. **Nothing else on the page** — no "assets and notes",
 no extra footage to film, no "your first Short"; filming notes are one line at most (where, what to wear), and only
 when the Brain holds a filming window. Saved as the video's one document, **`Video — [title]`**, in its folder
 (`YYYY-MM-DD · [Title]/`, created now — `references/drive-structure.md`), the content-log row at `Scripted`, the
@@ -1061,8 +1066,8 @@ block's line. "You switched on" is said only of a workflow that was.
 the title, the complete package, its two days, the two phrases, and what comes next:
 > "**✓ Step 5 of 5 — your first video: your blueprint, '[title]'.** Your complete package — one document, "Video —
 > [title]" — is in your video's folder[ and on its card]: your script in both forms — the breakdown with your hook word for word, and the full
-> teleprompter script, about [n] minutes — then your title and description, then your thumbnail brief for
-> Higgsfield: [the link]. You record it [the day, in words — "Sat, Nov 28"] and you post it [the day]. Say
+> teleprompter script, about [n] minutes — then your title and description, then your three thumbnail ideas:
+> [the link]. You record it [the day, in words — "Sat, Nov 28"] and you post it [the day]. Say
 > **'edit my script: [what to change]'** for one change, or **'bullets only'** for the breakdown alone. [From [the
 > Kickoff's next run, in words — "Mon, Nov 30"], your Monday Kickoff delivers each week's video as the same
 > complete package.] When it's filmed, open a new chat and say 'edit my YouTube video' (or 'edit my interview') —
@@ -1077,13 +1082,20 @@ next run, read back after it was created — never a guess**; the Kickoff never 
 is complete) and drafts the next video on the plan, as a complete package, from that Monday. **The Monday Kickoff
 sentence is said only when the Kickoff's task line holds a task id** — never when the card got no Yes for it, never
 on a demo Brain (the sentence is left out; the line above has said the rest). **Never the old split** — never "say
-'make my attraction video' for the thumbnail sheet and the title and description": they are in the package.
+'make my attraction video' for the thumbnail and the title and description": they are in the package.
 (One chat = one video — house rule #8.) **The editing sentence is said in exactly those words, stated, never
 hedged** (the owner, 2026-11-14 evening — the AI Editing Studio was installed in Week 4; it is part of the
 process), and never a "not installed yet?" question. **Only when
 no AI Editing Studio skill is in this session's skill list**, one sentence follows it: *"Install the AI Editing
 Studio from the same place you installed this plugin, then say 'set up my video editor' once."* In doubt it is
 installed, and the sentence is left out.
+
+**1a · Your thumbnails — the connector row, then one sentence; no new step, no question (2026-12-01, house rules
+§18).** Right after the Step 5 of 5 line, said once in the whole sitting. **The connector row first**, by what Step 5
+found: the Higgsfield connector's tools are in the session → *"✓ Higgsfield connected — your thumbnails get made
+here."* · not connected → *"Your thumbnails are made through your own Higgsfield account, connected once (a paid Higgsfield plan): Settings → Connectors → Add custom connector — name it Higgsfield, address https://mcp.higgsfield.ai/mcp — then Connect and sign in. Two minutes."* — one line, never a stop, never a question. **Then, always:** *"Your thumbnails are made from your AI clone, here in the chat — one thing to do once: say 'build my AI clone' (5 to 20 clear photos of you, a couple of minutes). After that, 'make my thumbnail' turns the three ideas in any video's package into three finished pictures."*
+No picture is made in the sitting and no clone is built here — the member says the phrase in their own time. Never
+"Soul", a model name, an id or a prompt; never "upload your photo" or "my thumbnail is done".
 
 **1b · WHAT YOU DID TODAY — the member's own decisions, listed back to them** (the owner, 2026-11-15: the student
 has to feel the win was theirs). Three to five short lines, each beginning "You", each true to this sitting (a step
@@ -1095,7 +1107,7 @@ what you did:"):
 > • You approved your Game Plan — your four pillars, your blueprint first: '[title]', [one video a week to start | two videos a week — your call].
 > • You put your next 30 days on your content board.
 > • You switched on your Monday Kickoff.
-> • You have your first video's complete package — the script in both forms, your title and description, your thumbnail brief.
+> • You have your first video's complete package — the script in both forms, your title and description, your three thumbnail ideas.
 (Line 1: "how to reach you" with no calendar link on file; "— and you put them live" only when `Pasted:` no longer
 lists the two and compliance is not `unset`. A calendar link given at the channel step adds its clause to line 1:
 "…and you gave me your calendar link — it's the call in every piece". Line 2: "chose" when they answered the question, "kept" when the day
@@ -1123,7 +1135,7 @@ one is always the ONE video to film, headed by its filming day (Mike, 2026-11-23
 second is the member's channel win when one is due; the third the interview guest.**
 1. **Always, first, in these words:** *"**[The filming day, in words — e.g. Tuesday, Dec 8]:** film '[title]' — on
    your phone, in Instagram's free Edits app: it has a teleprompter — paste the full script, press record, read. Your
-   title and description are in your package; make your thumbnail in Higgsfield from the brief."* (The day is the
+   title and description are in your package."* (Your thumbnails were named once, at 1a — never again here.) (The day is the
    plan's first row's Recording date, in words; "**This week:**" only when that date is inside seven days. ONE
    video; never a batch, never a second
    title. "script my first three videos" is retired — Mike, 2026-11-23 — and is never said.)
@@ -1193,10 +1205,10 @@ rebuilt, nothing is researched; the Game Plan and the rest of the journey never 
 ## Completion checklist
 - [ ] Brain read and reflected — **nothing re-asked**; pulled first if missing; a value still in [brackets] read as empty; the welcome named only what is on file (never this plugin's own starter line as "your bios") and counted no questions; the usage tip first, fresh session only
 - [ ] Compliance 3-state — **never a stop, never a detour**: `unset` → built, saved and stamped on hold, the two pieces shown to read, never to paste, the one line said once, at the close, as the first win; `set` → one reminder at the close; `confirmed` → nothing
-- [ ] **MIKE'S RULINGS OF 2026-12-01 KEPT:** the calendar link is the call in every piece ("Book a call: [the calendar link]"); never "message me on Instagram", "DM me" or "text me" as a call — a `Booking:` value that is not a link read as empty; the ONE extra line asked at the start of the channel step only when the Brain holds no link, word for word, the answer written to the Brain in the locked shape and pushed; the channel description in Mike's four-part shape, one box, ≤1,000 characters counted; exactly three links — Book a call · Free guide · Instagram; no Upload-defaults piece and no third paste block — TWO to paste today; a guest named only from the member's own rows with the source clause, never a template's example; the first video handed over as ONE complete package (script in both forms · title and description · thumbnail brief), the two phrases said once, never the old split
+- [ ] **MIKE'S RULINGS OF 2026-12-01 KEPT:** the calendar link is the call in every piece ("Book a call: [the calendar link]"); never "message me on Instagram", "DM me" or "text me" as a call — a `Booking:` value that is not a link read as empty; the ONE extra line asked at the start of the channel step only when the Brain holds no link, word for word, the answer written to the Brain in the locked shape and pushed; the channel description in Mike's four-part shape, one box, ≤1,000 characters counted; exactly three links — Book a call · Free guide · Instagram; no Upload-defaults piece and no third paste block — TWO to paste today; a guest named only from the member's own rows with the source clause, never a template's example; the first video handed over as ONE complete package (script in both forms · title and description · the three thumbnail ideas), the two phrases said once, never the old split
 - [ ] The channel — the one fact question, asked once: never when a link or handle is on file, never on a start-over (stated; "you're starting fresh" when none exists yet), never "is that still your channel?"; a name with no link taken without a second ask; "starting fresh" → the create-your-channel line, and the close says how to bring the link back
 - [ ] **THE ONE BLANKET QUESTION — ASKED ONLY WHEN NO FILMING DAY WAS ON FILE**, word for word, in its own reply, with its one-line reason; a day on file read back, never asked; "skip" taken the first time; nothing asked about who the member is, what they like or who they have helped, nothing about the machine; the blueprint's title chosen by the first-video rule, read back, written on the Yes; a guest named only when the Brain holds one
-- [ ] **MIKE'S RULINGS OF 2026-11-23 KEPT:** the four pillars stated, never chosen (the niche named from the Brain, the other three verbatim); the first three videos exactly the blueprint · why I joined my brokerage · an interview with anyone successful in the upline, downline or brokerage — three, never four; no trailer in any line, piece, card or close; no reference video anywhere — no search for one, no link, no "watch first"; no competitor video, channel or summary in front of the member; the first video's COMPLETE package at Step 9 — the script in both forms, the title and description, the thumbnail brief — and the close names ONE video to film this week in the Edits app
+- [ ] **MIKE'S RULINGS OF 2026-11-23 KEPT:** the four pillars stated, never chosen (the niche named from the Brain, the other three verbatim); the first three videos exactly the blueprint · why I joined my brokerage · an interview with anyone successful in the upline, downline or brokerage — three, never four; no trailer in any line, piece, card or close; no reference video anywhere — no search for one, no link, no "watch first"; no competitor video, channel or summary in front of the member; the first video's COMPLETE package at Step 9 — the script in both forms, the title and description, the three thumbnail ideas — and the close names ONE video to film this week in the Edits app
 - [ ] **THE MEMBER FELT THE WIN WAS THEIRS** — every reply after the first opened with a true win line ("✓ …") naming what the member said, decided or did (a "not now" at the card has none), and named ONE thing that was theirs; the close listed WHAT YOU DID TODAY and the first win of the week
 - [ ] **ONE STEP PER REPLY, AND EVERY REPLY ENDED ON ITS STOP** — nothing of the next step read, built, saved or said before the member answered; silence or a question never read as a Yes; a question answered in one plain line ("If the member asks"); "do it all" only when the member said it; no "ready?", "confirm?" or "paste it now?"; the question, proposal, hand-over and board replies about 120 words outside the copy blocks; at most ONE caveat line
 - [ ] **A CHANGE WAS CARRIED ALL THE WAY** — made, shown, followed by the same stop line; a saved document saved again, its NEW link given; a correction about themselves noted in their Brain; a renamed niche's pasted piece named and set back to pending; two a week handed to the plan and said in every later line; the member's own niche name or title passed the gate; a different pillar never taken — the one plain line instead
@@ -1206,7 +1218,7 @@ rebuilt, nothing is researched; the Game Plan and the rest of the journey never 
 - [ ] The board: the line said by what is true; the next 30 days as dated Idea cards (no reference video on any of them); the count read back; Notion not connected → the one stop line that says it all once; never blocked
 - [ ] The workflows: the card its own message under one win line, at most 70 words before "Say Yes"; created only on the Yes, verified, recorded (a task id · `paused` · `later`); never a menu, never created without a Yes; `Email me:` never asked
 - [ ] A demo Brain: its one line at the first build step; no research, no task; after the card no sentence about Mondays or the 1st; the close claimed no workflow and named the Board's YouTube page only when the Board shows one
-- [ ] The close, in this order: what happened at the card (the Step 4 of 5 win line when it got a Yes) · the first video's COMPLETE package (the script in both forms · the title and description · the thumbnail brief — one document, saved, pushed) handed over as Step 5 of 5 (its exact title, the package's link, its two days in words, the two phrases "edit my script: [what to change]" and "bullets only" in one line, the Kickoff sentence only when its task line holds a task id, the editing next step in its fixed words — never "say 'make my attraction video' for the thumbnail and the title") · WHAT YOU DID TODAY · the Board-and-Book line — only what the sync returned · at most three next steps — the one video to film in the Edits app, headed by its filming day in words, with "your title and description are in your package; make your thumbnail in Higgsfield from the brief", first · the ONE line for later · the `set` compliance reminder when due — and nothing after it; `Setup: complete` stamped
+- [ ] The close, in this order: what happened at the card (the Step 4 of 5 win line when it got a Yes) · the first video's COMPLETE package (the script in both forms · the title and description · the three thumbnail ideas — one document, saved, pushed) handed over as Step 5 of 5 (its exact title, the package's link, its two days in words, the two phrases "edit my script: [what to change]" and "bullets only" in one line, the Kickoff sentence only when its task line holds a task id, the editing next step in its fixed words — never "say 'make my attraction video' for the thumbnail and the title") · the thumbnails at 1a — the Higgsfield connector row (✓ connected, or the one two-minute connector line, never a stop) then the "build my AI clone" sentence, once, no picture made, no question · WHAT YOU DID TODAY · the Board-and-Book line — only what the sync returned · at most three next steps — the one video to film in the Edits app, headed by its filming day in words, with "your title and description are in your package", first · the ONE line for later · the `set` compliance reminder when due — and nothing after it; `Setup: complete` stamped
 - [ ] "Start over": the one line, `Setup: not started`, the full journey; what the member already decided kept and stated, never asked again (the channel or "starting fresh", the filming day, the blueprint's title, the niche's name); everything else updated in place (a same-day document replaced, no second board or tab, existing tasks adopted)
 - [ ] The walk-through: one piece per message with its click path, never a question about content; compliance `unset` → its one line and a stop
 - [ ] Every call ask in the CTA law's shape; nothing promised the member's time per partner; every write followed by a push

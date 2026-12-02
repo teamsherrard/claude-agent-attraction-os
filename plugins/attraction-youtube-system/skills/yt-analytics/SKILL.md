@@ -220,7 +220,7 @@ with the source in the same line ("from your live numbers, read today" · "from 
 agents who named it in a comment, a conversation, a Top-50 source or a booked call; nobody yet → *"Nobody has named
 it yet — when an agent books, ask which video made them reach out."* (4) **ONE THING TO CHANGE** — only when a
 number on record supports it (a video out more than 30 days whose share of people who clicked is on record under the
-6–10% Mike's lesson `97` gives → one new title and the thumbnail note: the words differ from the title, 3–5 words);
+6–10% Mike's lesson `97` gives → one new title and the thumbnail note: the words differ from the title, 2–5 words — new pictures by "redo my thumbnail");
 nothing on record → leave the line out. (5) the next video on the plan and its phrase — *"say 'make my attraction
 video: [title]'"*. "Which videos brought me agents" → lines 3 and 5 only, one line a video named. The interview
 line, the drafts line and the two-a-week proposal belong to the Monthly Channel Review and the deep dive — never

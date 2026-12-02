@@ -81,9 +81,11 @@ place, never stacked; **nothing else on the page**):
   call: [link]`, in the law's shape), line 2 the free guide with its link**, then the body, the chapters, the
   disclosure block; the tags; the hashtags; the pinned comment; the playlist and end screen. Never "message me",
   never a handle — the calendar link is the way in.
-- **🖼 THUMBNAIL** — three directions for Higgsfield, where the cohort's members make their thumbnails
-  (`yt-thumbnail`): for each, the words on it, the expression and the photo to upload, the backdrop to paste — and
-  the one to make first. Never a brief for Claude Design.
+- **🖼 THUMBNAIL** — the three thumbnail ideas, one line each (the words on it · the story · your face — the first one
+  the pick), written with the script (`yt-script` Step 6). When the pictures are made ("make my thumbnail" —
+  `yt-thumbnail`, in the chat, from the member's AI clone through their Higgsfield connector), one line is added,
+  replaced in place never stacked: `Thumbnails made: 3 · [date in words] · in the video's folder`. Never Claude
+  Design.
 - **✅ PUBLISH IT — SIX STEPS IN YOUTUBE STUDIO** (the owner, 2026-11-14: uploading is where older members get
   stuck) — six tick boxes, written as real to-do items (`- [ ]`) so the member ticks them on the card, each with the
   click path and exactly what to paste or upload for THIS video:
@@ -94,8 +96,8 @@ place, never stacked; **nothing else on the page**):
   2. **Description** — Details → Description: paste the description from 🔍 OPTIMIZATION (line 1 the call and the
      calendar link, line 2 the free guide, then the body, the chapters and the disclosure block). *"If the box already
      holds anything, select everything in it and paste this over it."*
-  3. **Thumbnail** — Details → Thumbnail → Upload file: the thumbnail made in Higgsfield, from this video's folder.
-     All three made, and Studio shows **Test & compare** there → use it and upload the three; YouTube picks the winner.
+  3. **Thumbnail** — Details → Thumbnail → Upload file: your three thumbnails from this video's folder — all three
+     under Test and compare when YouTube Studio shows it.
   4. **Playlist** — Details → Playlists: tick the playlist named here (this video's topic playlist, by its exact
      name). *"If it is not in the list yet, create it there, with this exact name."* Then, lower on the same screen,
      Audience: *"No, it's not 'Made for Kids'"* — YouTube will not go on without an answer.
@@ -104,7 +106,7 @@ place, never stacked; **nothing else on the page**):
   6. **Pinned comment** — first make it public: Visibility → Public, then the button at the bottom right (Publish or
      Save); then, on the video's own page: post the pinned comment from 🔍 OPTIMIZATION, then ⋮ → Pin.
   (Click paths checked against YouTube Help, 2026-11-21. To the member the 🔍 section is always "your title and
-  description" and the 🖼 section "your thumbnail brief" — the headings are the card's labels, never said in chat.)
+  description" and the 🖼 section "your thumbnail ideas" (the finished pictures are "your three thumbnails") — the headings are the card's labels, never said in chat.)
   Under the six: one line — *"All six ticked? Say 'my video is published' and I'll move this card to Published."*
   Laid down with the package, with this video's own values, by whichever writer makes the video (the Monday
   Kickoff, `yt-make-video`, the setup sitting). Never ticked by the system: the boxes are the member's.

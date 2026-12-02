@@ -82,15 +82,16 @@ is fictional and tagged. The week's date is still to be confirmed; the plugin is
   day in words, in this order: (a) THE SCRIPT in both forms — the bullet breakdown with the scripted hook word for word,
   then the full 8–12-minute teleprompter script; (b) THE OPTIMIZATION — the title + two spares, the description (line 1
   the call with the calendar link, line 2 the free guide with its link, then the body, chapters, the disclosure block),
-  the tags, the pinned comment; (c) THE THUMBNAIL — three directions for Higgsfield (the words on it, the expression, the
-  backdrop) and the one to make first. NOTHING ELSE on the page: no "ASSETS & NOTES", no extra footage to film, no
+  the tags, the pinned comment; (c) THE THUMBNAIL — three thumbnail ideas (the words on it, the story, the face; the first
+  is the pick), followed by one line, no question: "Say 'make my thumbnail' and I'll make the three pictures now (a few of
+  your Higgsfield credits)." No picture is made unasked. NOTHING ELSE on the page: no "ASSETS & NOTES", no extra footage to film, no
   door hangers or B-roll list, no "your first Short"; filming notes one line at most (where, what to wear) and only when
   the Brain holds a filming window. The close names the two phrases — `edit my script: [what to change]` (one change,
   the document re-saved) and `bullets only` (the breakdown alone) — and the editing step in these words: *"When it's
   filmed, open a new chat and say 'edit my YouTube video' (or 'edit my interview') — your AI Editing Studio edits
   it."* (no "Plugin 5", no "Riverside", no install question). The first video is the member's blueprint — never a
   trailer. **Flag as a defect:** "say 'make my attraction video' for the thumbnail and title" (the old split), a script
-  without its optimization or thumbnail brief, or a thumbnail brief "for Claude Design".
+  without its optimization or thumbnail ideas, a backdrop to paste into Higgsfield, or a thumbnail "for Claude Design".
 - [ ] **The close:** *"Your Brain Board and your Brain Book are updated — here they are: [the Board link] · [the Book
   link]"*, then at most three numbered next steps (paste the two channel pieces · film your first video from its package · invite
   your first interview guest — only when the Brain names one; otherwise the line about naming someone), then ONE plain line for later: *"…when you want your real view counts read for you: open
@@ -101,10 +102,10 @@ is fictional and tagged. The week's date is still to be confirmed; the plugin is
 - `run my attraction kickoff` — this week's ONE video delivered **complete** — one document and its card: the script in
   both forms (the breakdown with the scripted hook word for word, the full eight-to-twelve-minute teleprompter script —
   an interview week: the question list and the invite, no script), the optimization (title + two spares, the description
-  with the calendar link on line 1 and the guide on line 2, chapters, tags, pinned comment), the thumbnail brief — and
-  the six publish boxes; the board topped up, the short note; the same thing Monday's workflow does.
+  with the calendar link on line 1 and the guide on line 2, chapters, tags, pinned comment), the three thumbnail ideas — and
+  the six publish boxes (never a picture: the scheduled run spends no credits); the board topped up, the short note; the same thing Monday's workflow does.
   **Flag as a defect:** a summary instead of the full script, several videos' summaries, a "watch first" line, a script
-  with no optimization or thumbnail brief, an extra-footage list, a first Short. On the first Monday of the month the note also carries last month in one
+  with no optimization or thumbnail ideas, a picture made by the scheduled run, an extra-footage list, a first Short. On the first Monday of the month the note also carries last month in one
   line and the one next step.
 - `run my monthly channel review` — on demand, any day: last month in one line and the one next step (short when nothing
   is published yet). It is not a task of its own; it rides inside the first Monday's Kickoff.
@@ -115,7 +116,7 @@ is fictional and tagged. The week's date is still to be confirmed; the plugin is
   and its card: the script in both forms in the member's voice (its filming line names **Instagram's free Edits app** —
   "it has a teleprompter built in: paste the script, press record, read"), the optimization (title + two spares, the
   description with "Book a call → [calendar link]" on line 1 and the free guide on line 2, chapters, tags, pinned
-  comment), the thumbnail brief for Higgsfield (three directions and the one to make first), and **the publish checklist
+  comment), the three thumbnail ideas (the words on it, the story, the face; the first is the pick), and **the publish checklist
   filled with this video's own title, description, playlist, end screen and pinned comment.** The close names `edit my
   script: [what to change]` and `bullets only`. **Flag as a defect:** a stop after "the direction" or after the script
   (the three-reply shape is before 0.13.0), "message me on Instagram" anywhere, a person named who is not in the Brain.
@@ -135,10 +136,10 @@ is fictional and tagged. The week's date is still to be confirmed; the plugin is
 - "Week 4" for anything YouTube · PARTNER/SCALE/GROWTH · "join [brokerage]" as a reason · a compensation figure or an
   income promise · a Saturday beside the member, a group chat or a 1:1 in any script or CTA · two videos a week as the
   default · the whole 90-day plan on the board · nine copy blocks in one chat message · a first video dated today · a
-  reference video, a "watch first" link or another channel's video anywhere · a channel trailer · competitor videos or summaries · three scripts in one sitting, or a Kickoff that drafts a summary instead of the full script · a first-three order other than blueprint, why I joined my brokerage, an interview · a thumbnail brief "for
-  Claude Design" · "message me on Instagram", "DM me" or "text me" as a call to action anywhere · a third channel piece (upload
+  reference video, a "watch first" link or another channel's video anywhere · a channel trailer · competitor videos or summaries · three scripts in one sitting, or a Kickoff that drafts a summary instead of the full script · a first-three order other than blueprint, why I joined my brokerage, an interview · a thumbnail "for
+  Claude Design", a backdrop to paste into Higgsfield, or "my thumbnail is done" · "message me on Instagram", "DM me" or "text me" as a call to action anywhere · a third channel piece (upload
   defaults) or a fourth link · a person named who is not in the Brain's own rows ("Priya") · "ASSETS & NOTES", extra footage to
   film, door hangers, a B-roll list or "your first Short" on a video's page · a script handed over without its optimization and
-  thumbnail brief, or "say 'make my attraction video' for the thumbnail and title" · a date for Week 5 · the filming-day question on a Brain that already holds a filming day · "Plugin 5", "Riverside" or an install question in the editing line · an interview week left empty, or an invite drafted to nobody · a question about connecting live numbers during setup · a task created without the Yes on the Kickoff card · two workflows on the card, or a Monthly Channel Review task of its own · "about an hour" · "(two a week comes later)" or the brokerage-model line in the proposal · two steps in one reply, or anything built before you answered · a
+  thumbnail ideas, or "say 'make my attraction video' for the thumbnail and title" · a date for Week 5 · the filming-day question on a Brain that already holds a filming day · "Plugin 5", "Riverside" or an install question in the editing line · an interview week left empty, or an invite drafted to nobody · a question about connecting live numbers during setup · a task created without the Yes on the Kickoff card · two workflows on the card, or a Monthly Channel Review task of its own · "about an hour" · "(two a week comes later)" or the brokerage-model line in the proposal · two steps in one reply, or anything built before you answered · a
   question about email, a posting tool or which workflows · a close without the Board and Book links · anything that
   posts, sends or publishes on its own · a skill name or a file path spoken to the member.
