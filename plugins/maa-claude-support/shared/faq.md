@@ -1078,6 +1078,9 @@ Easy to fix, and nothing you have is lost.
 
 - To change one: say which one and what to change — "change thumbnail 2: make me smile". Only that one is made again
 - To make all three again: "redo my thumbnail"
+- Your thumbnails are in your own brand's look (your Week 3 colours and type), worked out once and kept the same on
+  every video. Want it bolder, calmer or a different colour? Say "change my thumbnail style". Finished your brand
+  after your first thumbnails? "Redo my last thumbnails in my brand"
 - If you don't look like you in them: say "my clone doesn't look like me" (or "my thumbnail doesn't look like me").
   Claude asks what is off, asks for five clearer photos, rebuilds your clone — then offers to make that video's
   thumbnails again

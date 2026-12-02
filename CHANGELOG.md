@@ -2,6 +2,10 @@
 
 All notable changes to the Agent Attraction OS marketplace. Versions are per plugin; the repo `VERSION` is the marketplace release.
 
+## [0.50.3] — 2026-12-02
+
+**Each member's own thumbnail style (YouTube 0.14.3 · Brain 0.9.31 · Support 0.2.32).** The owner's patch of 2026-12-02 ("the three brands, one idea: that looks good"): with one fixed look, every member's thumbnails looked the same, above all members at the same brokerage. Now four things, and only four, follow the brand the member built in Week 3 — the colour world (their dominant colour tints the scene, their accent is the box), the type feel (classic serif · modern rounded · bold condensed italic), the box and arrow shape, and the scene mood (from their Creative direction's Photos and Energy). Worked out once from the Brain, written as one line in the brand file, the same on every thumbnail so the channel looks like one channel and like nobody else's. The member does nothing: no upload, no toggle. Brand files dropped into the chat win over an empty Brain. "Change my thumbnail style" rewrites the line; "redo my last thumbnails in my brand" remakes the last three in the style (asked once, credits). No brand yet → the bold yellow default and one line that says so. Tested on one story in three brands.
+
 ## [0.50.2] — 2026-12-02
 
 **The Higgsfield Connect card pops up in the chat (YouTube 0.14.2 · Support 0.2.31).** The owner: "They don't have to go around searching for it." When a member says "build my AI clone" or "make my thumbnail" and Higgsfield is not connected, the skill puts the Higgsfield card with its Connect button right under its message and says "press Connect on the card below and sign in". The sitting's close does the same. The Settings path is spoken only when no card can be shown; the custom-connector address only when Higgsfield is not listed at all.

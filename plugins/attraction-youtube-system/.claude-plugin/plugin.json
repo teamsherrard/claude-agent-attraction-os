@@ -1,7 +1,7 @@
 {
   "name": "attraction-youtube-system",
   "displayName": "Agent Attraction YouTube System (Plugin 6)",
-  "version": "0.14.2",
+  "version": "0.14.3",
   "description": "PLUGIN 6 — the Long-Form Authority Engine for agent attraction (Week 5). One sitting: channel → Game Plan → board → the Monday Kickoff → your first video, complete. Your channel: TWO pieces to paste — a description that opens with who you are, then who you help, then the four pillars; and three links in order: Book a call (your calendar link — the call in every piece) · Free guide · Instagram. The four pillars: your niche, helping struggling and new agents succeed, brokerage model breakdowns, agent interviews. First three videos: your blueprint, why you joined your brokerage, an interview. ONE video a week as ONE complete package: the script in both forms (the breakdown, the full teleprompter script), the optimization (title + two spares, description, chapters, tags, pinned comment), three thumbnail ideas. Your AI clone, built once, makes them three finished thumbnails in the chat. Nothing else. No trailer, no reference videos. One draft-only workflow: the Monday Kickoff. Requires Plugin 1.",
   "author": {
     "name": "Team Sherrard"

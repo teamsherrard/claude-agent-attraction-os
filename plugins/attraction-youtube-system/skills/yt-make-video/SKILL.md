@@ -378,7 +378,7 @@ primary CTA` in their locked shape, replace every `[your calendar link]` in the 
 *"✓ Your calendar link is in."*; this line is never dropped for the three-or-more rule below) · the kit (*"Your two
 spoken lines come from your offer for now — say 'rebuild my kit' to replace them."*) · the offer's word (*"One more
 piece comes with your offer — say 'build my partner offer' when you're ready."*) · the brand colours (*"Your
-thumbnails use bright yellow as the accent for now — your brand colour goes on them once your brand kit is made."*;
+thumbnails will use a bold yellow look for now — once your Week 3 brand is done, they take your colours and style."*;
 never a detour to build the brand). The guide's one mention is reply 1's line (Step 1). **Three or more missing** (the calendar link not
 counted) → ONE general line in their place: *"A few earlier pieces aren't in your Brain yet, so I built this video
 from what is there. Say 'check my attraction brain' and I'll show you the one to add first."* `yt-script`,

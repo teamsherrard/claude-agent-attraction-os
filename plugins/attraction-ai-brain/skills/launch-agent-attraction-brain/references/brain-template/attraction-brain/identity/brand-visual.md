@@ -69,3 +69,4 @@ When the kit is finished, drop every file into 02 · Brand so the editor, the th
 **Face model:** [not needed — your thumbnails are built from your face photos]
 **Look:** [none yet — man or woman · rough age · hair · beard or glasses]
 **Logo upload:** [none yet — the brokerage logo's upload id, added the first time a thumbnail is made]
+**Thumbnail style:** [none yet — worked out once from the Final kit, Direction and Creative direction above when the first thumbnail is made: colour world · type feel · box and arrow · scene mood]
