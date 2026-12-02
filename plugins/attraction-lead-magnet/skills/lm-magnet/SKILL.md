@@ -203,14 +203,13 @@ never a `[` bracket token. The parts, in order:
    everything [Brokerage] provides — I walk you through that on a call") · `Proof:` one real, consented point
    if there is one (else omit the label) · the third `Call to action:`, ending **"Book a call → [the calendar
    link]"** — the member's calendar link from `brain.md` → `Booking link:` / `operations.md` → `Booking:` (house
-   rules #2: the calendar link is THE call; never "message me on Instagram" or "DM me" once it exists). **No
-   calendar link on file** → ask for it once, before writing the close, unless the intake already asked this
-   sitting: *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here and it
-   goes into every piece."* — write it to the Brain, push, use it. **The "no calendar link yet" branch** (the member
-   said "later" or has no page): the close ends "email me at [the address in profile.md]" or "message me on
-   Instagram @[handle]" — never "reply", a guide has nothing to reply to — and the delivery line tells them once
-   that the calendar link replaces it: *"paste your calendar link any time with 'my booking link is …' and your
-   guide's close points at it."* The call belongs here, in the page's Book-a-call area and on the thank-you page. No compensation, no
+   rules #2: the calendar link is THE call; never "message me on Instagram", "DM me" or "email me"). **No
+   calendar link on file** (the member's Calendly comes in Week 3; this Week 2 plugin never asks for it) → the close
+   ends **"Book a call → [your calendar link]"**, the held place, and the delivery line tells them once (unless the
+   intake already said it this sitting): *"Your Calendly comes in Week 3 — until then the button points at your
+   calendar's place, and the moment you say 'my booking link is …' every piece fills in."* — a pasted link is written
+   to the Brain, pushed, and the held place replaced. Never "reply" (a guide has nothing to reply to), never an
+   Instagram or email line as the call. The call belongs here, in the page's Book-a-call area and on the thank-you page. No compensation, no
    "join [brokerage]," no invented urgency (the offer's honest why-now may appear once, verbatim). **At
    `Join-gated package allowed: no`** the close is what the member teaches, their story and how
    they mentor — offered to any agent who wants to learn it; nothing reads "join me and get X". The shape is

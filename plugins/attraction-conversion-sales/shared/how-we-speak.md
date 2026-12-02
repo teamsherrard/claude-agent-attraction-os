@@ -59,7 +59,7 @@ These are unbuilt **by design** after a perfect first run. They are never "missi
 flagged unprompted, and never counted against a Brain's completeness:
 
 - `prospect-intel.md`, `brokerage-model.md` — researched in Week 2 or on demand.
-- `operations.md` — set in Week 2 (the booking page, the CRM, the rhythm); `leadership.md`,
+- `operations.md` — set in Week 2 (the CRM, the rhythm; the booking link is the Calendly set up in Week 3); `leadership.md`,
   `execution-framework.md` — on demand; `content-pillars.md` — written by the Short-Form System in Week 4.
 - `compliance.md` at `unset` — set on demand ("paste my compliance link", two minutes); it is the one thing
   that blocks public output, so it is always the first *recommendation*, never a defect.
@@ -83,8 +83,8 @@ Week 3 items once the brand chat and the Design Package have run — nudges, nev
 Later-week deliverables are never demanded early and never described as absent. Say which week builds it,
 in one line, and move on: *"That's Week 2's session."* Week 1 skills collect raw material; they never ask for
 the offer, the UVP, or the value proposition as if it should exist (the Week 1 rule: Brain setup's second
-conversation collects the seeds and says Week 2 builds the offer). The same goes for the booking link, the CRM
-and the tools — Week 2 — and the brand, which is its own Week 3 chat.
+conversation collects the seeds and says Week 2 builds the offer). The same goes for the CRM and the tools — Week 2 —
+and the booking link (Calendly) and the brand, which are Week 3.
 
 ## 5. Housekeeping goes LAST, in one line
 

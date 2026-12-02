@@ -150,7 +150,7 @@ CHAPTERS (planned — the real times come from your edit):
    description's line 1, the pinned comment, an end card): `Book a call: [the calendar link]`. **Never "message me
    on Instagram", never "DM me", never "text me"** — a Brain whose Booking line is not a link (empty, or the
    template's placeholder) gets a held place, `[your calendar link]`, and the one line at the close that asks for
-   it, once (`yt-script` Step 7): *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."*
+   it, once (`yt-script` Step 7): *"One thing I need from you: your calendar link (the Calendly page you set up in Week 3) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."*
 Both spoken lines come from the Week 3 Kit's chapter 7 CALLS TO ACTION table (the newest `exports/week3-kit-*.txt`),
 verbatim; `identity/channel.md`'s CTA line mirrors them. A light reminder at the close is fine; never a third
 pitch. Both feel like invitations, which is why they work.

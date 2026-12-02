@@ -16,7 +16,7 @@ days; `Status: seeds` → "what you have to give so far", already said once at S
 per type from the member's materials; empty → one line, "and everything [brokerage] provides — walked through on the
 call") · `identity/avatars.md` (the primary type; the secondary types for the table below) · `identity/journey.md →
 ## Why join me` · `identity/proof.md` (real, cleared) · `identity/story-bank.md` (one story; stamp `Used-where`) ·
-`identity/operations.md` (the booking link, the Week 2 page — never re-done, never asked about) ·
+`identity/operations.md` (the booking link, the Week 3 Calendly page — never re-done, never asked about) ·
 `identity/offer.md → ## Week 3 Kit` (`Status: built YYYY-MM-DD` → the Kit exists: read its text, the newest
 `~/attraction-brain/exports/week3-kit-YYYY-MM-DD.txt`, at CHAPTER 7 — THE JOIN MY TEAM ONE-PAGER and THE CALL DECK,
 SLIDE BY SLIDE — the Kit rule below) · `identity/compliance.md` (the gate, below).

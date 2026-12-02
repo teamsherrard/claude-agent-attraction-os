@@ -322,8 +322,8 @@ duplicates — your agents can copy it.
   is the whole CRM. (This OS keeps the same idea in the Brain's pipeline and Top-50; the member's real CRM, if
   any, stays the system of record.)
 
-In this OS the booking page, Zoom and the sheet are Week 2's (the Brain's `identity/operations.md`); this
-plugin reads them and never rebuilds or asks about them. No CRM is part of the method.
+In this OS Zoom and the sheet are Week 2's and the booking page is the Calendly set up in Week 3 (all in the Brain's
+`identity/operations.md`); this plugin reads them and never rebuilds or asks about them. No CRM is part of the method.
 
 ---
 

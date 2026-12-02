@@ -18,7 +18,7 @@
 - **Attracts in:** anywhere — a cloud brokerage attracts agents anywhere; this is never asked and never a limit (the owner's ruling, 2026-11-02). Licensing rules, if any, live in `compliance.md` once set.
 - **Organization today:** [N agents] *(the roster lives in memory/organization.md)*
 - **Upline:** [sponsor's first name and the value they provide, in the member's breakdown — "none that I know of" is a real answer; the detail lives in offer.md's upline layer]
-- **Booking link / primary CTA:** [your calendar link — none yet — the Calendly page the member set up; the primary CTA is "Book a call: [calendar link]" in every piece; `attraction-operations` records the link here and in operations.md → Booking, or the first sitting that finds "none yet" asks for it once and writes both]
+- **Booking link / primary CTA:** [your calendar link — none yet — set in Week 3 — Calendly, the page the member sets up that week; the primary CTA is "Book a call: [calendar link]" in every piece; `attraction-operations` records the link here and in operations.md → Booking, or the first sitting that finds "none yet" asks for it once and writes both]
 - **Social handles:** [Instagram / YouTube / TikTok / LinkedIn / Facebook — only if given or imported]
 - **Credentials worth mentioning:** [awards, designations, production milestones — only if provided (Conversation 3), never invented]
 

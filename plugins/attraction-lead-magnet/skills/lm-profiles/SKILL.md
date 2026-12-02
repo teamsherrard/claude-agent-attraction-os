@@ -34,8 +34,8 @@ deletes one.
 **Why this matters (`07-instagram/87`):** the profile is the "recruiting landing page" — agents check it
 before they ever reach out, and a poorly optimized profile is a missed conversation. The bio formula Mike
 teaches: who you are and how you help → who you help → credibility → a call to action with free resources →
-one link. From Week 2 that link is the funnel (the booking link until the page is live); the Week 3 and
-Week 4 content engines send their traffic through it.
+one link. From Week 2 that link is the funnel page (its "Book a call" button fills in with the Calendly the member
+sets up in Week 3); the Week 3 and Week 4 content engines send their traffic through it.
 
 ## Step 0 — Load, never ask
 Pull the Brain (house rule 2 — pull before concluding anything is missing), then read: `brain.md` quick-ref,

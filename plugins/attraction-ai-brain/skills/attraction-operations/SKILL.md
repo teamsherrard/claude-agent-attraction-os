@@ -3,7 +3,7 @@ name: attraction-operations
 description: >
   The Week 2 tools conversation (never part of Brain setup): how the member runs their attraction
   business, so the AI Admin and the Daily Debrief can run it with them — working hours, the booking
-  link (the page itself is built in Week 2 with the funnel; this records the
+  link (the Calendly page itself is set up in Week 3; this records the
   link), the CRM and how contacts are tagged, the partner-call cadence, the filming window, the
   follow-up rhythm, a new agent's first steps, the tech stack, and who else sees the workspace.
   Writes identity/operations.md and the CRM line in config.md; hands the Daily Debrief time to the
@@ -21,10 +21,10 @@ what a new agent walks through today, and who else is in the workspace. **Most m
 ~3 minutes by accepting proven defaults**; it only gets long if they want to customise everything.
 
 **Where this runs.** On demand, from Week 2 — **never inside Brain setup** (the owner's ruling, 2026-11-02:
-CRM choices, calendar and booking links, scheduled tasks and the rhythm are a Week 2 topic, when the member
-has context; in Week 1 they have none). The Week 2 lesson and the Lead Magnet session point here. The AI
+CRM choices, scheduled tasks and the rhythm are a Week 2 topic, when the member
+has context; in Week 1 they have none; the calendar link is the Calendly the member sets up in Week 3 — owner, 2026-12-01). The Week 2 lesson and the Lead Magnet session point here. The AI
 Admin (Week 5) reads `identity/operations.md`; the Daily Debrief reads it whenever it is on. **The booking
-page is built with the member in Week 2, with the offer and the funnel — this skill never builds a booking page; it records the calendar link (the Calendly page the member set up) once it exists. Until then `Booking:` reads `[your calendar link — none yet]` — never an Instagram or text fallback: the calendar link is the main call to action in every piece ("Book a call → [calendar link]"), and the first sitting that finds "none yet" asks for it once and records it here and in `profile.md`.** Simple scales: Mike built the top organization at his brokerage with Google Workspace,
+page is the Calendly the member sets up in Week 3 (Week 2's funnel's "Book a call" button points at `[your calendar link]` until then) — this skill never builds a booking page; it records the calendar link (the Calendly page the member set up in Week 3) once it exists. Until then `Booking:` reads `[your calendar link — none yet]` — never an Instagram or text fallback: the calendar link is the main call to action in every piece ("Book a call → [calendar link]"), and the first sitting that finds "none yet" asks for it once and records it here and in `profile.md`.** Simple scales: Mike built the top organization at his brokerage with Google Workspace,
 Zoom, Loom, a booking link, and a sheet (`12-simple-tech-stack/83`) — this skill never adds a tool the
 member does not already use.
 
@@ -120,7 +120,7 @@ defaulting anything they are unsure of.
 - **The simple tech stack** (`12-simple-tech-stack/83`) — what they actually use: Google Workspace or
   Microsoft 365 · Zoom (paid, if they run calls) · Loom or equivalent for personal video follow-ups ·
   the booking tool · the CRM or a sheet · Claude. Nothing is recommended beyond what they name except
-  a booking page if they have none (the Week 2 funnel).
+  a booking page if they have none (the Calendly set up in Week 3).
 - **A new agent's first steps today** — day 1, week 1, day 30: the welcome message, the resources
   handed over, the call they join, the check-in. Collect **what exists**; "nothing yet" is a normal
   answer. Say plainly: *"The full 30-day onboarding experience is built in Week 6 with the Retention &

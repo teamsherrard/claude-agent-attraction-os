@@ -78,13 +78,13 @@ outranks complex and clever. Then the mechanics:
 
 ## Description (doctrine §10 is the source of truth)
 - **Line 1 = the call** — **the calendar link** (`identity/operations.md → Booking:` — the Calendly page the member
-  set up in Week 2) with the kit's call line, verbatim, in the call-to-action law's shape (the person · their help ·
+  set up in Week 3) with the kit's call line, verbatim, in the call-to-action law's shape (the person · their help ·
   free · to run this; the join register when `identity/offer.md`'s `Join-gated package allowed:` is `yes` or
   `unknown`, the open register only on `no` — house rules #15), written **"Book a call: [the calendar link]"** —
   above the fold, before anything. Never "join [brokerage]", never a word about compensation, **never "message me on
   Instagram", "DM me" or "text me" as the call (Mike, 2026-12-01)** — a `Booking:` value that is not a link is empty,
   and line 1 then carries the held place — `Book a call: [your calendar link]` — never a channel, never left out; the
-  chat says the one line, once: *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."*
+  chat says the one line, once: *"One thing I need from you: your calendar link (the Calendly page you set up in Week 3) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."*
 - **Line 2 = the guide** — the Week 2 guide's funnel URL (`memory/magnets.md → ## Current magnet`; the spoken line
   in the video may say "comment GUIDE"); only if the member skipped that session, the Starter Resource "Questions to
   Ask Before You Choose a Sponsor" that `yt-leads` builds once in Week 5 as the fallback; never the call twice.

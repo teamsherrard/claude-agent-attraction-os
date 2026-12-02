@@ -79,7 +79,7 @@ Nothing after. No housekeeping, no suggestions, no re-telling what the sitting b
 - Told, not asked: never an offer phrased as a question, never "or not yet", never a menu. "Your turn" only
   after a real question (a name nobody has heard of, a channel that matters), never after the ready brief or the
   nothing-matches statement.
-- Week rule: the Partner Offer (Week 2), the booking page (Week 2) and content (Weeks 4–5) are never
+- Week rule: the Partner Offer (Week 2), the booking page (Week 3 — Calendly) and content (Weeks 4–5) are never
   "missing"; if `offer.md` is at seeds, say the script sharpens once Week 2's offer is built, and build from
   what exists. This is Week 6.
 - Never route to anything that sends, posts, or schedules on its own. The one thing that runs for the member

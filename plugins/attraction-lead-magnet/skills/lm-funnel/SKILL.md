@@ -89,11 +89,13 @@ Brain** (house rules #2). Then:
 - `identity/operations.md` — the booking link, the call's length and where (Book a Call), the follow-up
   cadence (the pop-up's honest contact line), the weekly call and onboarding steps (the Organization; How it
   works step three), the email signature (the footer's contact lines). **The calendar link is the
-  funnel's main call to action ("Book a call → [calendar link]"). `Booking:` at `[your calendar link — none yet]` → ask for it
-  ONCE, at the start of the Book-a-call step, as the one fact the Brain cannot hold: *"One thing I need from you: your calendar
-  link (the Calendly page you set up) — paste it here and it goes on the page and into every piece."* Record it in
-  `operations.md → Booking:` and `profile.md → Booking link / primary CTA` in their locked shape. Nothing to paste yet → the
-  no-link rule in §10; never stop, and never "Message me on Instagram" or an email line as the call to action.**
+  funnel's main call to action ("Book a call → [calendar link]"). `Booking:` at `[your calendar link — none yet]` → **do not
+  ask** (owner, 2026-12-01: the member sets up Calendly in Week 3; the Week 3 Kit asks for the link once). The button says
+  "Book a call" and points at the held place `[your calendar link]` (the no-link rule in §10); the close tells the member
+  once: *"Your Calendly comes in Week 3 — until then the button points at your calendar's place, and the moment you say
+  'my booking link is …' every piece fills in."* A link on file, or one pasted at any time, is recorded in
+  `operations.md → Booking:` and `profile.md → Booking link / primary CTA` in their locked shape and used. Never stop,
+  and never "Message me on Instagram" or an email line as the call to action.**
 - `memory/objections.md` — the questions agents actually ask (the three questions the call answers; the FAQ).
 - `memory/content-log.md` (read only) — a logged why-join-me video or a video sales letter with its URL, if
   one exists, pre-fills the Video line.
@@ -179,7 +181,7 @@ bracket token. The floors are words of copy (labels, the footer and the appendix
     Day 1, from the Partner Offer's Day 1 sequence) · `What we'll cover:` five or six bullets (your business
     and your week · the training and the weekly call · onboarding · your 90-day game plan · your questions
     about the model, answered on the call, never on a page · what happens next if it's a fit) · `Booking
-    embed:` the calendar link (asked for once, above, when the Brain had none) — or, when the member has nothing to paste yet, exactly `none yet`: the design step builds the
+    embed:` the calendar link (from the Brain, never asked for — Calendly is Week 3) — or, when the Brain has none yet, exactly `none yet`: the design step builds the
     area with its words and HOLDS the button back — no fallback button, never "Message me on Instagram", never "Email me", never "reply" (a page has nothing to reply to); the build notes say the button becomes the Calendly embed the day the link is pasted ("my booking link is …") · `CTA button: "Book a call with me"` → the calendar link (the member's own primary CTA phrase from
     the Brain wins when they set one; the KB's phrase bank supplies the headline or the line above the
     button). No pressure, no countdown, no "spots."

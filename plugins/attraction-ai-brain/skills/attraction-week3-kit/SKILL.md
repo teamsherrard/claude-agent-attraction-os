@@ -58,14 +58,14 @@ error is never "no Brain"). Then:
 - `identity/proof.md` (the only source of proof; consent per row) · `identity/operations.md` → `Booking:` and `brain.md`
   quick reference → `Booking link:` — **the calendar link, THE call to action in every piece of the kit (Mike,
   2026-12-01): every call line reads "Book a call → [calendar link]"; "message me on Instagram" / "DM me" is never the
-  call once the link exists. No calendar link on file** (the line reads "set in Week 2", is empty or a bracket) → it is
-  the one fact the Brain cannot hold, so ask for it once before assembling, in these words: *"One thing I need from
-  you: your calendar link (the Calendly page you set up) — paste it here and it goes into every piece."* — write it to
+  call once the link exists. No calendar link on file** (the line reads "set in Week 3 — Calendly", is empty or a bracket) → it is
+  the one fact the Brain cannot hold — the member set up Calendly this week (Week 3) — so ask for it once before assembling, in these words: *"One thing I need from
+  you: your calendar link (the Calendly page you set up this week) — paste it here and it goes into every piece."* — write it to
   `brain.md`'s `Booking link:` and `operations.md`'s `Booking:`, push, assemble. When another skill calls this one
   silently (Step 3) the caller has already asked this sitting; never ask twice. **The "no calendar link yet" branch
-  (the member said "later"):** every call line carries "email me at …" / "message me on Instagram @…" exactly as the
-  Brain holds it — never substituted silently — and the close adds one line: *"paste your calendar link any time with
-  'my booking link is …' and I rebuild the kit with it."* · `identity/profile.md` (name, brokerage as required, handles,
+  (the member said "later"):** every call line reads "Book a call → [your calendar link]", the held place — never
+  "email me" or "message me on Instagram" as the call (Mike, 2026-12-01) — and the close adds one line: *"paste your
+  calendar link any time with 'my booking link is …' and I rebuild the kit with it."* · `identity/profile.md` (name, brokerage as required, handles,
   email, headshot location) · `identity/compliance.md` (the first line `Status:`; the stamp; the license display) ·
   `identity/brand-visual.md` (the Final kit, the Direction, the `## Design Package brief` block — normally empty
   before Week 3, which is fine) · `memory/magnets.md` → `## Current magnet` (the live guide; "none yet" is fine).

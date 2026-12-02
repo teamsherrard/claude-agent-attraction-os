@@ -95,7 +95,7 @@ ask about their niche, who they attract, their offer, their resource, or their v
   the weekly group call only when the member already runs one.
 - **Two CTAs, two keywords.** The resource = the Week 2 guide (`memory/magnets.md → ## Current magnet`; its funnel
   URL on description line 2 and in the pinned comment; the spoken line may say "comment GUIDE"); the call = **the
-  calendar link** (`operations.md → Booking:` — the Calendly page the member set up in Week 2) on description line 1,
+  calendar link** (`operations.md → Booking:` — the Calendly page the member set up in Week 3) on description line 1,
   in the law's shape, written "Book a call: [the calendar link]". **Never "message me on Instagram", "DM me" or
   "text me" as a call** (Mike, 2026-12-01) — a `Booking:` value that is not a link is read as empty. Every other
   default keyword is retired; nothing here proposes a third word.
@@ -502,11 +502,11 @@ into the `## Channel` block, a one-line edit, pushed. No step asks for it as a q
 **FIRST — THE CALENDAR LINK: the one allowed extra line (Mike, 2026-12-01 — "we've already shown them how to set it
 up in Calendly"), at the start of this step, only when the Brain holds none.** Read `identity/operations.md → Booking:`
 (and `brain.md`'s Quick reference `Booking link:`). **A URL there → on file; nothing is asked.** Blank, still in
-brackets, "set in Week 2", or **a channel instead of a link** ("DM me on Instagram", "text me" — the Brain template's
+brackets, "set in Week 3 — Calendly", or **a channel instead of a link** ("DM me on Instagram", "text me" — the Brain template's
 old placeholder) → **no calendar link**: the reply is the win line for what the member just gave (below), then this
 one line, word for word, and the reply ENDS there — the stop IS the question; nothing of the Channel Page is built,
 saved or shown yet:
-> "One thing I need from you: your calendar link (the Calendly page you set up) — paste it here, or say 'my
+> "One thing I need from you: your calendar link (the Calendly page you set up in Week 3) — paste it here, or say 'my
 > booking link is …' any time, and it goes into every piece. **Your turn.**"
 **On the link:** write it to the Brain in the locked shape — through the Brain's operations skill
 (`attraction-operations`, "my booking link") when it is in the session, since it records the link in every place at
@@ -672,7 +672,7 @@ placeholder link in a block the member pastes today.
 **No calendar link after the one line** (the member skipped it) → every pasteable piece carries the held place
 `[your calendar link]`: the description's help part ends "Book a call: [your calendar link]", the links block's first
 bullet reads "Book a call — [your calendar link]" — never a channel in the call's place, never the call left out — and
-the ONE caveat line is the calendar line itself: *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."* (on the paste, the Brain write above, every held place in the pieces replaced, the two
+the ONE caveat line is the calendar line itself: *"One thing I need from you: your calendar link (the Calendly page you set up in Week 3) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."* (on the paste, the Brain write above, every held place in the pieces replaced, the two
 blocks shown again). **No Instagram link on file** (`profile.md → Social handles:` empty) → the third link is
 left out and the caveat line names it the same way (*"…your Instagram isn't on file — say 'repair my channel for
 agents' with your Instagram link and I add it."*); two things missing → one line naming both; three or more → the
@@ -1066,7 +1066,7 @@ the title, the complete package, its two days, the two phrases, and what comes n
 > **'edit my script: [what to change]'** for one change, or **'bullets only'** for the breakdown alone. [From [the
 > Kickoff's next run, in words — "Mon, Nov 30"], your Monday Kickoff delivers each week's video as the same
 > complete package.] When it's filmed, open a new chat and say 'edit my YouTube video' (or 'edit my interview') —
-> your AI Editing Studio edits it.[ One thing I need from you: your calendar link (the Calendly page you set up) — paste it here, or say 'my booking link is …' any time, and it goes into every piece.]"
+> your AI Editing Studio edits it.[ One thing I need from you: your calendar link (the Calendly page you set up in Week 3) — paste it here, or say 'my booking link is …' any time, and it goes into every piece.]"
 ("and on its card" only with a board on file; **the bracketed calendar line is said only when `operations.md →
 Booking:` is still not a link at the close** — the member skipped it at the channel step; it is the same one line, and
 on the paste the Brain write of Step 4 follows, every `[your calendar link]` in the package and the Channel Page is

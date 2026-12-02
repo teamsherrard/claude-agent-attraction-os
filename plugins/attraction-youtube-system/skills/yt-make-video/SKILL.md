@@ -46,7 +46,7 @@ your thumbnail sheet and your title and description") is gone.
   call: [the calendar link]`; spoken, "the link's in the description". **Never "message me on Instagram", never
   "DM me", never "text me"** — in a script, a description, a pinned comment or an end card. The Booking line is not
   a link (empty, or the template's placeholder) → every piece carries the held place `[your calendar link]` and
-  the close says the one line that asks for it, once ("What is missing", below): *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."* — the one fact the Brain cannot hold.
+  the close says the one line that asks for it, once ("What is missing", below): *"One thing I need from you: your calendar link (the Calendly page you set up in Week 3) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."* — the one fact the Brain cannot hold.
 - **The call ask follows the law** — the person · their help · free · to run the method; never the brokerage as
   the reason, never compensation. Join register (`offer.md → Join-gated package allowed: yes` or `unknown`):
   *"If you want my help running this — the lessons, the templates, the community — partner with me and it's
@@ -369,7 +369,7 @@ file; a workflow that is not on is never promised:
 ## What is missing — said once, at the close (never a list, never an apology)
 A piece from an earlier week that this video had to work around is said ONCE in the whole chat, in reply 2's
 close, with its one phrase: **the calendar link** (the Booking line is not a link — the one fact the Brain cannot
-hold; Mike, 2026-12-01: *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it
+hold; Mike, 2026-12-01: *"One thing I need from you: your calendar link (the Calendly page you set up in Week 3) — paste it
 here, or say 'my booking link is …' any time, and it goes into every piece."* — on the paste, write `operations.md → Booking:` and `profile.md → Booking link /
 primary CTA` in their locked shape, replace every `[your calendar link]` in the document and on the card, push, say
 *"✓ Your calendar link is in."*; this line is never dropped for the three-or-more rule below) · the kit (*"Your two

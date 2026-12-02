@@ -66,7 +66,7 @@ partner; his doctrine is the source of truth, and §0 is its newest page).
      channel instead of a link (the Brain template's old placeholder) is read as EMPTY, never copied, spoken or pasted.
      A Brain with no calendar link → **the ONE allowed extra line**, stated at the start of setup's channel step, the
      only exception to the one-question rule (a fact the Brain cannot hold): *"One thing I need from you: your
-     calendar link (the Calendly page you set up) — paste it here and it goes into every piece."* The answer is written
+     calendar link (the Calendly page you set up in Week 3) — paste it here and it goes into every piece."* The answer is written
      to `identity/operations.md → Booking:` and `identity/profile.md → Booking link / primary CTA:` (and `brain.md`'s
      Quick reference) through the Brain's operations skill or directly in their locked shape, pushed, and the step
      continues. No link after the line → the call is left out, never a channel in its place.

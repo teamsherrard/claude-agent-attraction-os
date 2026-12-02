@@ -22,8 +22,8 @@ what you are doing (no "loading", "listing what the setup needs", skill or file 
 The existing welcome (the steps, "Say Yes…") follows in the NEXT reply, once the Brain is read, unchanged.
 
 A warm onboarding that switches on the member's conversion system as a **layer on their Agent Attraction Brain**.
-Conversion is **Week 6**: the member holds the Brain (Week 1), the Partner Offer and the booking page (Week 2 —
-never re-done, never asked about), the brand (Week 3) and their content systems (Weeks 4–5). By the end they hold
+Conversion is **Week 6**: the member holds the Brain (Week 1), the Partner Offer and the funnel (Week 2 —
+never re-done, never asked about), the brand and the booking page — Calendly (Week 3) and their content systems (Weeks 4–5). By the end they hold
 five things, in this order: **their enrollment call → their presentation → their objection playbook → their
 Morning Call Prep → Stacy, their Sales Trainer, in this project, by voice or by text.** One sitting, about twenty minutes; one step per
 reply; every reply ends by waiting for the member. The first training round never happens inside the sitting.
@@ -67,7 +67,7 @@ the Brain Contract is `${CLAUDE_PLUGIN_ROOT}/shared/brain-contract.md`. The meth
   sound-wave icon, "Stacy, train me" — a voice session loads no skill but reads the project's Instructions and
   Context, which is what makes her talk back; verified by the owner 2026-11-23) or by text ("Launch Stacy, my sales
   trainer"). Her introduction, her first question and her first score happen there, never here.
-- **NO CRM anything; the booking page and the funnel are Week 2's** — never built, checked or asked about here.
+- **NO CRM anything; the funnel is Week 2's and the booking page (Calendly) is Week 3's** — never built, checked or asked about here.
   ONE scheduled task in this plugin, and this skill never creates it: the Yes hands to `cv-call-prep`.
 - **Compensation answered, never led with. No income claims. Nothing against any brokerage or person. Never a
   protected characteristic. Zero fabrication.** The brokerage's onboarding document (`06 · Materials`) and anything

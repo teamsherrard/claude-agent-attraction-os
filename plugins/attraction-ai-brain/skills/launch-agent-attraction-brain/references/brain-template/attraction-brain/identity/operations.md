@@ -1,7 +1,7 @@
 # [Name] — Attraction Operations
-*identity · how the member runs their organization · owner: `attraction-operations` (on demand — set in Week 2, never at Brain setup; the owner's ruling, 2026-11-02: CRM, booking links and the rhythm are a Week 2 topic) · the AI Admin and the Daily Debrief read this · set [date]*
+*identity · how the member runs their organization · owner: `attraction-operations` (on demand — set in Week 2, never at Brain setup; the owner's ruling, 2026-11-02: CRM, booking links and the rhythm are a Week 2 topic [Calendly is set up in Week 3 — owner, 2026-12-01]) · the AI Admin and the Daily Debrief read this · set [date]*
 *Shape LOCKED by the owner (`attraction-operations` → "Write identity/operations.md") — every label below is one the Admin, the Debrief, the Conversion plugin (`launch-agent-attraction-conversion` mirrors the 3-way partner and call length), and the content plugins (the filming window, the Friday time) read by name. Empty rows are a promise, not a bug. Timezone lives in `config.md` only. `CRM:` mirrors `config.md → CRM`.*
-*Status at setup: every line below reads "set in Week 2". The booking page is built WITH the member in Week 2, alongside the offer and the funnel; `attraction-operations` records the link here. `Booking:` ships as `[your calendar link — none yet]` and stays so until the member's calendar link (the Calendly page they set up) is on file — never an Instagram or text fallback: the calendar link is the main call to action in every piece ("Book a call: [calendar link]"). A reader that finds "none yet" asks for the link ONCE, as the one fact the Brain cannot hold, and writes it here and in `profile.md → Booking link / primary CTA` in their locked shape.*
+*Status at setup: every line below reads "set in Week 2", except the booking line, which is "set in Week 3 — Calendly": the member sets up Calendly in Week 3 (Week 2's funnel's "Book a call" button points at `[your calendar link]` until then); the Week 3 Kit asks for the link once and `attraction-operations` records it here. `Booking:` ships as `[your calendar link — none yet]` and stays so until the member's calendar link (the Calendly page they set up in Week 3) is on file — never an Instagram or text fallback: the calendar link is the main call to action in every piece ("Book a call: [calendar link]"). A reader that finds "none yet" asks for the link ONCE, as the one fact the Brain cannot hold, and writes it here and in `profile.md → Booking link / primary CTA` in their locked shape.*
 
 **Working hours:** [set in Week 2 — e.g., Mon–Fri 9–6, one evening block for calls] · **Working days:** [set in Week 2 — the Debrief's daily slice divides by this; default 5] · (timezone in config.md)
 **Response commitment:** prospects [set in Week 2] · agents in the org [set in Week 2]
@@ -27,7 +27,7 @@
 [set in Week 2 — where they are active for prospects — Instagram stories/DMs daily · YouTube · a group · an email list — recorded, not built; the content plugins build them in Weeks 3–4]
 
 ## Tech stack
-[set in Week 2 — what they actually use — Google Workspace or Microsoft 365 · Zoom · Loom or equivalent · the booking tool · the CRM or a sheet · Claude — nothing added beyond what they name]
+[set in Week 2 — what they actually use — Google Workspace or Microsoft 365 · Zoom · Loom or equivalent · the booking tool (Calendly, set up in Week 3) · the CRM or a sheet · Claude — nothing added beyond what they name]
 
 ## A new agent's first steps today
 Day 1: [set in Week 2 — the welcome message, the resources handed over] · Week 1: [the call they join, the 1:1] · Day 30: [the check-in] (full onboarding: Week 6)

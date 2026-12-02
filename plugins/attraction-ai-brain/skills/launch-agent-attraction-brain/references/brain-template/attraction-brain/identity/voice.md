@@ -22,6 +22,6 @@
 **What they want an agent to FEEL after their content:** [drafted from the first spoken answer — e.g., "seen, and clear on the next step"]
 **Tone reference (calibration only, never copied):** [a leader or creator they named, if any came up]
 
-**Primary CTA:** [set in Week 2 — "Book a call with me — [link]" once the booking page exists]  *(the guide / keyword CTA is never stored here — readers take the live magnet from `memory/magnets.md → ## Current magnet` first, `identity/offer.md` second; the keyword itself lives in `identity/publishing.md`)*
+**Primary CTA:** [set in Week 3 — Calendly — "Book a call: [calendar link]" once the Calendly page exists]  *(the guide / keyword CTA is never stored here — readers take the live magnet from `memory/magnets.md → ## Current magnet` first, `identity/offer.md` second; the keyword itself lives in `identity/publishing.md`)*
 **Topics most confident on:** [from Conversation 2 — what they can teach] · **Topics to avoid:** [ ]
 **The one thing they wish struggling agents understood:** [from "the biggest mistakes agents are making" — often their best content angle]

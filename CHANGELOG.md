@@ -2,6 +2,15 @@
 
 All notable changes to the Agent Attraction OS marketplace. Versions are per plugin; the repo `VERSION` is the marketplace release.
 
+## [0.49.1] — 2026-12-01
+
+**Calendly is Week 3, everywhere (Brain 0.9.29 · Lead Magnet 0.12.21 · YouTube 0.13.1 · Conversion & Sales 0.2.13 · Support 0.2.28).** Mike: members set up their Calendly booking page in Week 3, with the brand and Claude Design; the Week 2 sitting never asks for a booking link and never sets one up. Fifty-four files said otherwise in one place or another:
+
+- **The Week 2 intake's booking question is gone.** The lead magnet's "Reach" answer and the funnel's "Book a call" button point at a held place for the calendar link until Week 3; the Instagram and email fallback branch is removed from the Lead Magnet plugin entirely.
+- **The Week 3 Kit asks for the link once** — "your calendar link (the Calendly page you set up this week)" — and writes it to the Brain, where every later piece reads it. Fifteen quoted asks in the YouTube plugin, the Monday Kickoff and the Game Plan now say "the Calendly page you set up in Week 3".
+- **The Brain template** marks the booking line "set in Week 3 — Calendly" in its status text; the held place `[your calendar link — none yet]` stays as the cross-plugin value every reader recognises as "no link yet". The Week 1 close no longer promises the booking link in Week 2.
+- Support: FAQ Q89, the stack map (a dated bracket on the historical rows; a "What changed lately" row), the cohort knowledge base's Week 2 and Week 3 homework, the onboarding table. Docs: setup guide, Brain contract, demo checklists.
+
 ## [0.49.0] — 2026-12-01
 
 **Mike's second YouTube review, applied — and the two root causes fixed in the Brain (YouTube 0.13.0 · Brain 0.9.28 · Lead Magnet 0.12.20 · Support 0.2.27).** "Let's make sure we get it right this time."

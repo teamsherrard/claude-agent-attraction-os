@@ -80,7 +80,7 @@ and writes the first-run **twelve**: `profile` · `journey` · `strategy` · `st
 `positioning` (the seed line) · `goals` (seeds: today · 12 months · long term · hours, plus a proposed weekly rhythm)
 · `voice` · `voice-samples` · `voice-print` · `avatars` (derived). It does NOT write `compliance` (on demand —
 `attraction-compliance`, incl. "paste my compliance link"), `operations` (Week 2 — `attraction-operations`; the
-booking page is built with the member in Week 2 with the funnel), or `brand-visual` (the second
+booking page is the Calendly the member sets up in Week 3, and the Week 3 Kit asks for the link once), or `brand-visual` (the second
 Week 1 chat — `attraction-brand-direction`, its direction derived from the Brain and the three spoken answers); it
 never offers the Debrief, never runs the money math, never renders the Scorecard. Its one document is the Brain Book
 (nine sections, at most fifteen pages).
@@ -93,8 +93,9 @@ Conversion, Short-Form, YouTube, Events, the design skills) keeps reading it exa
 **No location, ever:** where the member can attract is never asked anywhere in the Brain. The local market is captured
 once as a fact in `profile.md`; `compliance.md`'s recruiting scope is a doctrine default ("anywhere the brokerage
 operates and the agent is licensed") that never gates; no skill writes a place as a limit.
-**The Week 2 moves:** the booking link, the CRM, the working hours and the follow-up rhythm are set in Week 2
-(`attraction-operations`; the booking page is built in Week 2 with the funnel); the targets lock on
+**The Week 2 moves:** the CRM, the working hours and the follow-up rhythm are set in Week 2
+(`attraction-operations`); the booking link is the Calendly set up in Week 3 (the Week 3 Kit asks for it once and
+writes `operations.md → Booking:`; until then Week 2's funnel's "Book a call" button points at `[your calendar link]`); the targets lock on
 demand (`attraction-goals` — "set my attraction goals"); the money is on demand (`attraction-rev-share-calculator`).
 
 ## The read protocol
@@ -203,7 +204,7 @@ setup's voice stop writes `voice.md` first (from the three spoken answers plus h
 `attraction-brand-persona`'s update path owns later edits; `attraction-voice-print` owns only `voice-print.md`
 (distilled at setup from the three spoken answers); `attraction-prospect-radar` owns `prospect-intel.md` and
 `memory/intel.md` (its news scan, on demand); `attraction-operations` owns `operations.md` in its locked shape (set in
-Week 2, never at setup: hours, booking link, the 3-way call partner, the weekly model call, the filming window, CRM, follow-up rhythm; the Friday note time line is unused since 2026-11-14);
+Week 2, never at setup: hours, booking link (Week 3 — Calendly), the 3-way call partner, the weekly model call, the filming window, CRM, follow-up rhythm; the Friday note time line is unused since 2026-11-14);
 `attraction-goals` owns the scorecard's Targets block, the Debrief appends daily rows, the weekly check-in appends
 weekly rows (then `admin-recruiting-scorecard`). **`brain.md`:** `launch-agent-attraction-brain` owns it;
 `attraction-brain-health` refreshes its quick-reference fields; `attraction-offer` writes the `Offer status:`,

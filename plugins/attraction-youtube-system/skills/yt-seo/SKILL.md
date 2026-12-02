@@ -41,7 +41,7 @@ METHOD; its output always goes into that document and that section.
   never "DM me", never a handle as the way in** — in a description, a pinned comment or an end card. The Booking
   line is not a link (empty, or the template's placeholder) → line 1 ends `Book a call: [your calendar link]` as a
   held place, and the one line that asks for it is the chat's close, once (`yt-make-video` "What is missing"; on its
-  own, the close below): *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."*
+  own, the close below): *"One thing I need from you: your calendar link (the Calendly page you set up in Week 3) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."*
 - **The call line follows the law** — the person · their help · free · to run the method; never the brokerage as
   the reason, never compensation. Join register (`identity/offer.md → Join-gated package allowed: yes` or
   `unknown`): *"If you want my help running [the method] — the lessons, the templates, the community — partner
@@ -173,7 +173,7 @@ said out loud, retried once, never silent).
 lines and this skill stays silent): one line, never the document's contents again — *"Your title and description are
 in your video's package. Paste them into YouTube Studio on publish day — your six steps are on its card."* (no board:
 *"…your six steps are at the end of the document."*) — then, only when the Booking line is not a link: *"One thing I
-need from you: your calendar link (the Calendly page you set up) — paste it here and it goes into every piece."* (on
+need from you: your calendar link (the Calendly page you set up in Week 3) — paste it here and it goes into every piece."* (on
 the paste: `operations.md → Booking:` and `profile.md → Booking link / primary CTA` written in their locked shape,
 every `[your calendar link]` replaced, pushed, *"✓ Your calendar link is in."*).
 
