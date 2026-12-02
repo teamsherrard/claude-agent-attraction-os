@@ -2,6 +2,10 @@
 
 All notable changes to the Agent Attraction OS marketplace. Versions are per plugin; the repo `VERSION` is the marketplace release.
 
+## [0.50.1] — 2026-12-02
+
+**Higgsfield is in Claude's connector directory (YouTube 0.14.1 · Support 0.2.30).** Members connect it with Settings → Connectors → Higgsfield → Connect → sign in; no address to paste. The custom-connector address stays in every instruction as the fallback for an account where it is not listed. Nothing else changes.
+
 ## [0.50.0] — 2026-12-01
 
 **Thumbnails are made for the member, in the chat, from their own AI clone (YouTube 0.14.0 · Brain 0.9.30 · Short-Form 0.10.4 · Support 0.2.29).** The drop-in of 2026-12-01, applied on the owner's go. Until now every video's package ended with a thumbnail brief — three directions the member took to Higgsfield themselves: upload a photo, paste a backdrop, add the words, drop the file back. Members in their sixties and seventies did not. Now:
