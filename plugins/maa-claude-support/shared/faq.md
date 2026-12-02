@@ -1061,9 +1061,9 @@ in three steps with the title and thumbnail separate, update the plugin and say 
 **Q91. How do I build my AI clone — what photos, how long, does it cost? (Week 5)**
 Once, a couple of minutes, in a Cowork chat — and then every thumbnail is made from it.
 
-- First, connect Higgsfield (two minutes, once): Settings → Connectors → find Higgsfield in the list → Connect → sign
-  in. It needs your own paid Higgsfield plan. (Not in your list? Add custom connector, name it Higgsfield, address
-  https://mcp.higgsfield.ai/mcp, then Connect.)
+- First, connect Higgsfield (two minutes, once): say "build my AI clone" and a Higgsfield card with a Connect button
+  appears in the chat — press Connect and sign in. It needs your own paid Higgsfield plan. (No card? Settings →
+  Connectors → Higgsfield → Connect. Not in that list either? Add custom connector, address https://mcp.higgsfield.ai/mcp.)
 - Then say "build my AI clone" and send 5 to 20 clear photos of yourself: your face well lit and easy to see, a few
   different looks (calm, smiling, surprised). Only photos of you — never anyone else, never another member's
 - Claude checks each photo, builds your clone and shows you two test pictures: "Does this look like you?"
