@@ -134,7 +134,7 @@ link]"*); `no` → *"I'll walk you through it, free, no strings. Book a call: [t
 call line, the pop-ups and the end cards are the kit's CALLS TO ACTION rows verbatim. Never a new join line of this
 plugin's own; never the brokerage as the reason; compensation never; **never "message me on Instagram", never "DM
 me"** — a Booking line that is not a link → the held place `[your calendar link]` on every piece and the note's
-bracketed notice carries the one calendar line: `One thing I need from you: your calendar link (the Calendly page you set up) — paste it here, or say 'my booking link is …' any time, and it goes into every piece.` (the one fact the Brain cannot hold; the paste, in any chat, writes it into every piece).
+bracketed notice carries the one calendar line: `One thing I need from you: your calendar link (the Calendly page you set up in Week 3) — paste it here, or say 'my booking link is …' any time, and it goes into every piece.` (the one fact the Brain cannot hold; the paste, in any chat, writes it into every piece).
 - **🎬 SCRIPT — both forms, the card's first section** (`yt-script`'s PART 1, `script-format.md`): the chosen opening
   written word for word (the scripted hook — the one the member reads to camera), then the bullet-point breakdown of
   the video — each of the 3 to 5 sections as bullets (what it covers · the point · the move), the RESOURCE line and

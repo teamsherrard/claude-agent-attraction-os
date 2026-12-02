@@ -96,37 +96,26 @@ brokerages are never named.*
 ### Q5 — What the reader should do next (every shape)
 
 *The last page points at one next step: **"Book a call → [calendar link]"**. The member's calendar link (the Calendly
-page set up in the program) is THE call to action everywhere a member pastes something public (Mike, 2026-12-01) —
+page they set up in Week 3) is THE call to action everywhere a member pastes something public (Mike, 2026-12-01) —
 the guide's close, the page's Book-a-call area and thank-you page, the DMs, the package. "Message me on Instagram" /
-"DM me" is never offered as the call once a calendar link exists.*
+"DM me" / "email me" is never offered as the call.*
 
 - **Pre-fill from:** `brain.md` quick reference → `Booking link:` · `operations.md` → `Booking:` ·
   `offer.md` → "How to talk about it" (the call: "30 minutes, about your business, no pitch").
 - **Calendar link on file → no question.** `Reach:` is the calendar link; confirm it inside Q1's or Q4's line at most
   (*"…and the last page says book a call, with your calendar link"*). Never ask where an agent should reach them.
-- **No calendar link on file** (the line reads "set in Week 2", is empty or a bracket) → **this is the one fact the
-  Brain cannot hold, so Q5 is the ONE ask of the intake, in these words:** *"One thing I need from you: your calendar
-  link (the Calendly page you set up) — paste it here and it goes into every piece."* A member with no page yet gets
-  the five-minute set-up in the same message (Mike, 2026-11-10 — a real link, never an email address as the design):
-  *"Five minutes, free, and it's set for good: calendly.com → one event, 'Partner Call with [First Last]', 30 minutes
-  on Zoom → five required questions: 1. Do you acknowledge this is a conversation about partnering with me at
-  [brokerage]? (Don't book if you're already there or have chosen a sponsor.) 2. Which brokerage are you with?
-  3. Where are you located? 4. New agent, experienced, team leader or broker-owner? 5. Anything to help me prepare,
-  including why you're interested? → reminders at 24 hours, 1 hour and 10 minutes → paste the link here."* A pasted
-  link is written to `brain.md`'s quick reference `Booking link:` line and `operations.md`'s `Booking:` (and
-  `profile.md`'s Booking link when the label exists), pushed, and used everywhere; `Reach:` is that link. Asked once
-  per sitting — the magnet writer, the funnel and the package read the answer and never ask again. **Never substitute
-  Instagram silently.**
-- **The "no calendar link yet" branch (labelled; the only place an Instagram line stands as the call):** the member
-  said "later" or cannot make the page now. Then `Reach:` is the email in `profile.md` or the Instagram handle in the
-  Brain, written as `Reach: no calendar link yet — [the email · @handle]`, and every public line uses it for now —
-  "email me at [address]" / "message me on Instagram @[handle]" — and the finish line tells them once that the
-  calendar link replaces it: *"paste your calendar link any time with 'my booking link is …' and every page points at
-  it."* No email and no handle in the Brain either → one plain line asking for the handle (with the @) or the email,
-  the same branch. Never print "message me on Instagram" without the handle or "email me" without the address: a
-  line nobody can act on is not a call to action.
+- **No calendar link on file** (the line reads "set in Week 3 — Calendly", `[your calendar link — none yet]`, is empty or a bracket) →
+  **Q5 is NOT asked** (owner, 2026-12-01: members set up Calendly in Week 3 — "we've already shown them how to set it
+  up properly in Calendly in week 3" — and the Week 3 Kit asks for the link once). `Reach:` is the held place
+  `[your calendar link]`; every public line keeps its words — "Book a call → [your calendar link]" — and the funnel's
+  button is HELD BACK until the link exists. The member is told once, in the finish line, never as a question:
+  *"Your Calendly comes in Week 3 — until then the button points at your calendar's place, and the moment you say
+  'my booking link is …' every piece fills in."* A link pasted at any time is written to `brain.md`'s quick reference
+  `Booking link:` line and `operations.md`'s `Booking:` (and `profile.md`'s Booking link when the label exists),
+  pushed, and every held place is replaced. The magnet writer, the funnel and the package read `Reach:` and never ask.
+  **Never substitute Instagram or an email line for the call**: the calendar link is the call everywhere, as a link.
 - **Default:** the calendar link. **Never:** "join [brokerage]," a second kind of ask, compensation, invented urgency,
-  an Instagram or DM line while a calendar link exists.
+  an Instagram, DM or email line as the call, a question about the calendar link in this Week 2 sitting.
 
 ### Shape-specific swaps (take Q2's or Q3's slot — never a sixth question)
 
@@ -180,7 +169,7 @@ locked shape in `shared/brain-contract.md` if the Brain predates it; if the temp
 ## Intake · [Magnet Name] (written by launch-agent-attraction-lead-magnet so a wiped session never re-asks)
 - Shape: [system guide · checklist · plan/template · calendar · questions guide · comparison guide · mini-course · math worksheet · case study · 5-day challenge] · Lane: [tool · plan · decision or proof] · Built from: [the framework step and its tool or template — or, for the plan lane, the program's phases — or, on an older offer, the UVP mechanism or Teach-first lesson]
 - For: [the type, by stage] · The promise: [Q1] · Draws from: [Q2, or the shape swap] · Opening story: [Q3, or "off the page"] · Proof (consented): [Q4, or "none — written qualitatively"] · Next step: [Q5]
-- Materials on file: [the documents in 06 · Materials cited in brokerage-model.md, with dates — or the templates named in the Teach-first table — or "none yet; structure only, numbers on the call"] · Mike's lesson: [module/lesson — title, from the recommender; the citation lives here and in the document's appendix, never in chat] · Reach: [the calendar link — or, on the no-link branch, "no calendar link yet — the email · @handle"] · Funnel doc: — · Kit doc: — · Taken: [YYYY-MM-DD]
+- Materials on file: [the documents in 06 · Materials cited in brokerage-model.md, with dates — or the templates named in the Teach-first table — or "none yet; structure only, numbers on the call"] · Mike's lesson: [module/lesson — title, from the recommender; the citation lives here and in the document's appendix, never in chat] · Reach: [the calendar link — or, with none on file, "[your calendar link] — held until Week 3 (Calendly)"] · Funnel doc: — · Kit doc: — · Taken: [YYYY-MM-DD]
 ```
 
 Then **attraction-brain-sync PUSH** (write → push → verify). Never narrate this or name the file (house rules #1).
@@ -194,7 +183,7 @@ FOCUS (locked): [Magnet Name] — the [shape], [lane] · for [the type of agent 
 Q2 draws from:          [the lesson + the template handed over — or the shape swap: my model's trade-off verbatim + the model types · the questions · the mistake · the week-one activity · the three lessons · the worksheet rows · the consented partner · the five tasks]
 Q3 opening story:       [one line, or "off the page"]
 Q4 proof (consented):   [the results, as proof.md states them — or "none — qualitative"]
-Q5 next step:           [Book a call → the calendar link + the call line — or, ONLY on the labelled no-calendar-link branch, the Reach: answer: the email or the @handle, never a bare "message me on Instagram", and the member told the calendar link replaces it]
+Q5 next step:           [Book a call → the calendar link + the call line — or, with none on file, "Book a call → [your calendar link]" (held until the member's Week 3 Calendly; the member told once that "my booking link is …" fills every piece in — never asked, never an Instagram or email line)]
 Materials on file:      [cited documents + dates · the Teach-first templates · or "structure only — numbers on the call"]
 Compliance:             [set / confirmed — the policy line on public compensation numbers, quoted]
 ```

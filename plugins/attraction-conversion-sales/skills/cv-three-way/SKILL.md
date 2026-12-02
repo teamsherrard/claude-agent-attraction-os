@@ -50,7 +50,7 @@ not be your sponsor," `02-prospect-targeting/19`); if the Brain names several, t
 - The calendar invite copy (title, two-line description, the Zoom link slot) with the **time zone written out
   twice** ("10:00 am MDT / 12:00 pm ET") — Mike's own mistake, "tons of times."
 - The check list: both accepted? If not, the one-line confirmation text to the prospect. Reminders come from
-  the booking page's own settings (built in Week 2, `identity/operations.md`); this pack names them, never rebuilds them.
+  the booking page's own settings (the Calendly set up in Week 3, `identity/operations.md`); this pack names them, never rebuilds them.
 
 **DURING — the edification scripts (both directions)**
 1. **Edify the guest FIRST** — even a brand-new agent: something true and specific that makes them feel

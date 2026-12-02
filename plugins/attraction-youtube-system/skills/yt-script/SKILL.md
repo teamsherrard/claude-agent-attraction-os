@@ -45,7 +45,7 @@ optimization and the thumbnail are never a separate step the member has to ask f
   never "DM me", never "text me"** — not in a spoken line, a description, a pinned comment or an end card. The
   Booking line is not a link (empty, or the template's placeholder) → every piece carries the held place `[your
   calendar link]`, and ONE line is said at the close, once per chat (the Hand-off; inside the setup sitting, its
-  close says it): *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."* — the one fact the Brain cannot hold.
+  close says it): *"One thing I need from you: your calendar link (the Calendly page you set up in Week 3) — paste it here, or say 'my booking link is …' any time, and it goes into every piece."* — the one fact the Brain cannot hold.
 - **The call ask follows the law** — the person · their help · free · to run the method; never the brokerage as
   the reason, never compensation. Join register (`identity/offer.md → Join-gated package allowed: yes` or
   `unknown`): *"If you want my help running this — the lessons, the templates, the community — partner with me
@@ -309,7 +309,7 @@ file: *"Film it this week. …"*) · **the editing line**, word for word: *"When
 only when no AI Editing Studio skill is in this session's skill list (*"Install the AI Editing Studio from the same
 place you installed this plugin, then say 'set up my video editor' once."*) · **the calendar-link line, only when the
 Booking line is not a link** (the one fact the Brain cannot hold): *"One thing I need from you: your calendar link
-(the Calendly page you set up) — paste it here, or say 'my booking link is …' any time, and it goes into every
+(the Calendly page you set up in Week 3) — paste it here, or say 'my booking link is …' any time, and it goes into every
 piece."* — on the paste, write it to
 `operations.md → Booking:` and `profile.md → Booking link / primary CTA` in their locked shape, replace every `[your
 calendar link]` in the document and on the card, push, say *"✓ Your calendar link is in."* · the compliance line

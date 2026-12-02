@@ -133,8 +133,8 @@ member it is "your Morning Call Prep" — never a task id.
 fact in front of you wins). Never another plugin's block; never a line beyond these five.
 
 ## 17. Week 6, in plain language.
-This is the cohort's Week 6. The Partner Offer, the booking page, Calendly and the funnel were built in Week 2
-and are read, never rebuilt and never asked about; the brand is Week 3; content is Weeks 4–5. Later-week or
+This is the cohort's Week 6. The Partner Offer and the funnel were built in Week 2, the booking page (Calendly) in
+Week 3 with the brand, and all are read, never rebuilt and never asked about; content is Weeks 4–5. Later-week or
 unbuilt things are named by their week in one line, never "missing". In front of the member: "your enrollment
 call", "your presentation", "your objection playbook", "Stacy, your sales trainer", "your Morning Call Prep", "your
 call prep", "she's at 'call booked'" — never a skill id, a file path, a task id, a step number, or a stage as

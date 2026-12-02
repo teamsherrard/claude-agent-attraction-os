@@ -81,7 +81,7 @@ If `~/attraction-brain/` is missing, pull it with **attraction-brain-sync** firs
 - `identity/goals.md` — the four numbers from setup (today · 12 months · long term · hours), then the 12-month milestones, 30-60-90 targets and weekly activity once locked; the money scenarios (illustrative, on demand, never in the Book)
 - `identity/execution-framework.md` — the 12-month plan, weekly KPIs, monthly metrics, the CEO rhythm (built after goals lock)
 - `identity/leadership.md` — From Agent to Leader readiness score + fix-first list (written by the Leadership Audit)
-- `identity/operations.md` — hours, CRM, booking link, call cadence, onboarding steps (set in Week 2; the booking page is built in Week 2 with the funnel; the AI Admin reads this)
+- `identity/operations.md` — hours, CRM, booking link, call cadence, onboarding steps (set in Week 2; the booking link is the Calendly set up in Week 3 — the Week 3 Kit asks for it once; the AI Admin reads this)
 - `identity/compliance.md` — the 3-state gate: license display, brokerage name rule, rev-share marketing policy, earnings disclaimer, AI-likeness disclosure (set on demand — "paste my compliance link"; recruiting scope is a doctrine default: anywhere)
 
 **memory/** — what the member has done (grows daily)

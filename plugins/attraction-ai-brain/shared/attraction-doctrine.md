@@ -362,7 +362,9 @@ call.* Rules for every skill that writes the offer, the magnet or anything that 
   program leads.
 - **A real booking link, with Mike's five qualifying questions.** The Week 2 sitting sets up a free Calendly with the
   member: one 30-minute Zoom event, the five required questions, reminders at 24 hours, 1 hour and 10 minutes.
-  "Email me" is the fallback only until the link exists, never the design.
+  "Email me" is the fallback only until the link exists, never the design. [Calendly is set up in Week 3 — owner,
+  2026-12-01: Week 2's funnel's "Book a call" button points at `[your calendar link]` until then; the Week 3 Kit
+  asks for the link once and writes it into every piece.]
 - **The lead magnet is the whole method, not one step.** The guide is a complete blueprint of the member's
   framework — prepare · do · capture · follow up — with every script, template and checklist inside it, the step an
   agent can use tonight first. A single tactic ("3 texts") is one page of the blueprint, never the magnet.

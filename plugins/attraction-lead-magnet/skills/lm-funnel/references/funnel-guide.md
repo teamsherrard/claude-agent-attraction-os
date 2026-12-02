@@ -251,12 +251,13 @@ call's length, where, the slots) and `offer.md` ("what the call is"):
   90-day game plan · your questions about the model, answered on the call — never on a page · what happens
   next if it's a fit. Compensation stays "on the call."
 - **`Booking embed:`** the calendar link (`operations.md` → Booking; `profile.md`) — the funnel's main call to action,
-  the Calendly page the member set up in Week 2. The design step embeds it when it embeds (Calendly, GoHighLevel,
-  Cal.com), else a button to it. `Booking:` at `[your calendar link — none yet]` → the session asks for it ONCE, at the
-  start of this step, as the one fact the Brain cannot hold (*"One thing I need from you: your calendar link (the
-  Calendly page you set up) — paste it here and it goes on the page and into every piece"*) and records it in
-  `operations.md → Booking:` and `profile.md → Booking link / primary CTA`. Nothing to paste yet → `none yet`: the area
-  keeps its words and the button is HELD BACK until the link arrives ("my booking link is …") — never "Message me on
+  the Calendly page the member sets up in Week 3. The design step embeds it when it embeds (Calendly, GoHighLevel,
+  Cal.com), else a button to it. `Booking:` at `[your calendar link — none yet]` → the session does NOT ask (owner,
+  2026-12-01: Calendly is Week 3; the Week 3 Kit asks for the link once): `none yet` — the area keeps its words, the
+  button says "Book a call" and is HELD BACK at the held place `[your calendar link]` until the link arrives ("my
+  booking link is …"), and the member is told once: *"Your Calendly comes in Week 3 — until then the button points at
+  your calendar's place, and the moment you say 'my booking link is …' every piece fills in."* A link on file is
+  recorded in `operations.md → Booking:` and `profile.md → Booking link / primary CTA` and used — never "Message me on
   Instagram", never "Email me", never "reply" as the call to action.
 - **`CTA button:` "Book a call with me"** — the Book's primary CTA, the only button on the page that isn't the
   opt-in's; the member's own primary CTA phrase from the Brain wins when they set one. The KB's CTA phrase

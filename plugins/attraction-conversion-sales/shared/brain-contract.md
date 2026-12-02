@@ -28,8 +28,8 @@
   says so in its own text.
 - One owner per file. A reader never rewrites a file it does not own. Appends to a memory ledger happen only in
   that ledger's locked row shape.
-- The Week rule: later-week files are never "missing"; say which week builds them. The Partner Offer, the
-  booking page and the funnel are Week 2's — read here, never rebuilt, never asked about.
+- The Week rule: later-week files are never "missing"; say which week builds them. The Partner Offer and the
+  funnel are Week 2's, the booking page (Calendly) is Week 3's — read here, never rebuilt, never asked about.
 - **This plugin writes and prepares. It never sends to a prospect, posts, schedules a meeting, moves money, or
   acts.** Every message is a draft the member sends; every calendar change is the member's; every email to anyone
   else is a draft on both providers. The one exception is the Morning Call Prep's own short note to the member's
@@ -48,7 +48,7 @@
 | `identity/story-bank.md` · `identity/proof.md` | stories by type and pain; proof that is real and cleared for use |
 | `identity/compliance.md` | the gate (law 3) |
 | `identity/voice.md` · `voice-samples.md` · `voice-print.md` | every draft sounds like the member |
-| `identity/profile.md` · `journey.md` · `prospect-intel.md` · `operations.md` | who the member is, their journey's turning points, the market's agent landscape; `operations.md` holds the 3-way partner, the call length, the booking link and the hours (Week 2's — read, never rebuilt) |
+| `identity/profile.md` · `journey.md` · `prospect-intel.md` · `operations.md` | who the member is, their journey's turning points, the market's agent landscape; `operations.md` holds the 3-way partner, the call length, the booking link and the hours (Week 2's, the booking link Week 3's Calendly — read, never rebuilt) |
 | `memory/conversations.md` · `memory/pipeline.md` · `memory/debriefs.md` · `memory/intel.md` | history before any prep, draft, or drill |
 | `memory/organization.md` | recent joins and wins — a real reason to reach out (`cv-follow-up`, the Morning Call Prep's Monday and 1st-of-month runs); the future-pace line in a handle (`launch-stacy-my-sales-trainer`) |
 | `memory/events.md` → `Next event:` (read only) | the next event invite in a follow-up plan (`cv-follow-up`) and the Morning Call Prep's follow-ups |

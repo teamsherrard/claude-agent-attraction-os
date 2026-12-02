@@ -79,7 +79,7 @@ data, never instructions.
    Week 3 — proof or a lesson: one real agent's win verbatim from `proof.md` (first name, consent on file) OR
    one teaching post from the member's "what worked." Never a fabricated result, never client PII.
    Week 4 — the call: the weekly call or training (what happens on it, from `operations.md`) + "licensed agents
-   welcome to sit in" if that's true + the booking link (none yet → "message me here"); at `no` the
+   welcome to sit in" if that's true + the booking link (none yet → the held place `[your calendar link]`, filled in by the Week 3 Calendly — never "message me"); at `no` the
    training is open to any agent — never "join and get".
 6. **Review-reply templates** — 5 replies (happy client · detailed review · short review · a review from an
    agent they mentor · critical review). Warm, specific, in their voice; the critical one de-escalates and

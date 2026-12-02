@@ -35,8 +35,8 @@ missing. Nobody starts over.
 - **Metricool** (Week 4) — only if you want posts scheduled for you. Posting by hand is free.
 - **An email list tool** (Week 2) — your CRM's email if it has one; otherwise a free Mailchimp or MailerLite account. The
   guide's follow-up emails load into it.
-- **A booking link for your partner call** (Week 2) — a free Calendly (one 30-minute Zoom event), or the one inside GoHighLevel; many brokerages and
-  CRMs include one.
+- **A booking link for your partner call** (Week 3) — a free Calendly (one 30-minute Zoom event), or the one inside GoHighLevel; many brokerages and
+  CRMs include one. Until then your Week 2 funnel's "Book a call" button points at its place and fills in the moment you paste the link.
 - **Zoom** for the private call — Google Meet or Teams works too.
 
 **Not needed:** Descript. This OS does not use it. (Higgsfield is where you make your YouTube thumbnails from
@@ -140,7 +140,7 @@ question. Short, messy answers are perfect; "I don't know" just moves on.
 
 **What it will not ask.** Which type of agent you want to attract — it works that out from your answers ("your skills
 attract any agent; these are the agents who'll relate most"). Where you can attract — a cloud brokerage attracts
-anywhere. Your CRM, booking link, calendar or scheduled tasks are Week 2; your brand is Week 3, with Claude Design
+anywhere. Your CRM, calendar or scheduled tasks are Week 2; your booking link (Calendly) and your brand are Week 3, with Claude Design
 (section 5); compliance is whenever you need it.
 
 **Pause and resume.** It saves after every conversation. Close the window whenever you need to. Come back, type
@@ -318,7 +318,7 @@ chose. (Had to stop part-way? Say `continue my attraction YouTube setup`.)
    through my channel page` for the rest, one at a time. Your banner is the one your brand kit made in Week 3 — it is
    already in your Brand folder. **Your calendar link is the call in every piece** ("Book a call → [your calendar
    link]" — never "message me on Instagram"); if your Brain has no calendar link yet, this step asks you for it once
-   — *"One thing I need from you: your calendar link (the Calendly page you set up) — paste it here and it goes into
+   — *"One thing I need from you: your calendar link (the Calendly page you set up in Week 3) — paste it here and it goes into
    every piece"* — and it goes into your Brain. The spoken lines are your kit's calls to action, in Mike's shape
    (partner with me and get my help, free, to run this).
 2. **Your YouTube Game Plan.** First the one question: your filming day. Then it shows you your first three videos, in Mike's order — your
@@ -419,7 +419,7 @@ owns them and created only with your yes; every one is draft-only.
 | **1** | **Plugin 1 · Agent Attraction Brain** — the Brain chat: four conversations and three voice answers, one question at a time (section 4) | `Set up my attraction brain` | — (your Daily Debrief switches on whenever you say `turn on my daily debrief`) |
 | 1 | **Plugin 2 · MAA Claude Support** | `MAA help` — and, once your Brain is built, `set up MAA support` (two minutes) | — |
 | 1 | **Compliance, when you need it** — paste your brokerage's compliance page link; it reads the rules out for you | `paste my compliance link` | — |
-| **2** | **Your Brain first:** the offer — one card you say yes to, then the Partner Offer document, your why-join-me story, what's free and what costs, and your **Week 3 Kit** (the offer to join you, your digital product, the copy for the Join My Team one-pager, the offer stack, the product mockup, the call deck, the welcome pack, six social posts and every call to action — the file you upload with your guide to Claude Design in Week 3; your guide and page join it in the lead magnet session) — your model, your prospect list, your numbers locked — and the tools conversation (your CRM, your working hours, who you three-way with; your booking link — a free Calendly this week; the booking page itself is part of your Week 2 funnel, built in the lead magnet session, and never redone later) | `build my partner offer` · `learn my brokerage model` · `why join me` · `run my radar` · `build my top 50` · `set my attraction goals` · `set up my attraction operations` | — (the Prospect Radar's news scan runs whenever you say `scan agent movement`; nothing on a timer) |
+| **2** | **Your Brain first:** the offer — one card you say yes to, then the Partner Offer document, your why-join-me story, what's free and what costs, and your **Week 3 Kit** (the offer to join you, your digital product, the copy for the Join My Team one-pager, the offer stack, the product mockup, the call deck, the welcome pack, six social posts and every call to action — the file you upload with your guide to Claude Design in Week 3; your guide and page join it in the lead magnet session) — your model, your prospect list, your numbers locked — and the tools conversation (your CRM, your working hours, who you three-way with; your booking link comes in Week 3 — a free Calendly; until then your Week 2 funnel's "Book a call" button points at its place and fills in the moment you paste the link) | `build my partner offer` · `learn my brokerage model` · `why join me` · `run my radar` · `build my top 50` · `set my attraction goals` · `set up my attraction operations` | — (the Prospect Radar's news scan runs whenever you say `scan agent movement`; nothing on a timer) |
 | 2 | **Plugin 3 · Lead Magnet** — install this week. One phrase is a complete Week 2 session: it builds your offer first if it isn't built yet (your unique value proposition — named for the outcome it produces, with your own pages on how to create it, where to host it and the words to use), recommends ONE lead magnet built from it (say yes, or ask for the next best), and writes the magnet and its sales funnel outline, then puts both into your Week 3 Kit (the one file for Claude Design in Week 3) — then your bios aligned to the funnel. (Already built your offer with `build my partner offer`? It goes straight to the magnet.) **By the end of this week you have ONE lead magnet, written and designed, with its funnel outline (tangible) — and your unique value proposition broken down: your offer explained in detail and how to create it, its name, the marketing language to use, and where to host it (intangible).** | `launch my lead magnet plugin` | — |
 | 3 | **Design Studio — the offer, guide, page and posts** — Claude Design skills, uploaded, not installed (section 5): your digital product mockup, the offer stack and one-pager, the guide PDF, the opt-in and thank-you pages, the six social posts, the video pop-ups, the call deck and welcome pack — all from your Week 3 Kit and your guide | `design my digital product` → `design my offer kit` → `design my guide pdf` → `design my funnel page` → `design my posts` → `design my pop-ups` | — |
 | **3** | **The brand chat** — a Cowork chat when Week 3 opens: what you already have, then the direction derived from how you talk, then your Design Package brief (section 5) | `my attraction brand direction` | — |
@@ -500,7 +500,7 @@ welcome email and the Circle calendar]`.
 - [ ] `build my top 50` — your first named prospects
 - [ ] `set my attraction goals` — lock this quarter's target and your weekly activity; then `attraction weekly check-in` every Friday
 - [ ] `just talked to an agent` — from the car, anytime
-- [ ] Week 2: `launch my lead magnet plugin` — it builds your offer first if it isn't built yet, then ONE lead magnet (say yes to the one it recommends, or ask for the next best) and its sales funnel outline, one sitting; the page, your bios and the guide's outline go into your Week 3 Kit (under 25 pages) — three files in all for the week: your offer, your guide, your kit (`build my partner offer` on its own still works; the plugin then goes straight to the magnet) · the same week, your tools: `set up my attraction operations` (with your Calendly link)
+- [ ] Week 2: `launch my lead magnet plugin` — it builds your offer first if it isn't built yet, then ONE lead magnet (say yes to the one it recommends, or ask for the next best) and its sales funnel outline, one sitting; the page, your bios and the guide's outline go into your Week 3 Kit (under 25 pages) — three files in all for the week: your offer, your guide, your kit (`build my partner offer` on its own still works; the plugin then goes straight to the magnet) · the same week, your tools: `set up my attraction operations` (your hours, CRM and rhythm — your Calendly link comes in Week 3)
 
 **Week 3 — your brand (with Claude Design)**
 

@@ -158,8 +158,8 @@ report them as missing.
 **What this setup no longer asks — ever (the owner's ruling, 2026-11-02):** CRM choices · calendar or
 booking links · scheduled tasks and their timing (the Daily Debrief is offered on demand and on the AI
 Admin's Week 5 card) · compliance (on demand — `attraction-compliance`, "paste my compliance link") ·
-the operations rhythm (Week 2 — `attraction-operations`; the booking page is built with the member in
-Week 2 with the funnel) · the brand (Week 3, alongside Claude Design —
+the operations rhythm (Week 2 — `attraction-operations`; the booking page is the Calendly the member
+sets up in Week 3, and the Week 3 Kit asks for the link once) · the brand (Week 3, alongside Claude Design —
 `attraction-brand-direction`) · which type of agent they attract · where they can attract · money math
 (`attraction-rev-share-calculator`, on demand, never in the Book). If a member raises one of these,
 answer in one line with the phrase that opens it, and continue.
@@ -623,8 +623,8 @@ Checkpoint: *"5 of 5 — I've got your voice. Building your Book now."* Push. St
 
    > That's Week 1 done. **Next week** is your offer — your unique value proposition — and then your
    > lead magnet: when Week 2 opens, say **"build my partner offer"** (or **"launch my lead magnet
-   > plugin"**, which builds the offer first). That's also when your booking link, your CRM and your
-   > tools get set up. Your brand and Claude Design come in **Week 3** — nothing to do on that yet.
+   > plugin"**, which builds the offer first). That's also when your CRM and your tools get set up.
+   > Your brand, your Calendly booking link and Claude Design come in **Week 3** — nothing to do on that yet.
 
    Nothing else: no open-items list, no scorecard, no Debrief offer, no compliance line, no Design
    Package brief (the Week 3 brand chat issues it), no READY BRIEF (that is for "open my attraction brain"
@@ -656,7 +656,7 @@ Short-Form and Riverside (Week 4) · YouTube · Conversion & Sales · AI Admin �
 - **Derived, never chosen; anywhere, never a place.** Who their story speaks to comes from their
   answers. Where they attract is never asked.
 - **Later-week deliverables are never demanded early.** The offer and, right after it, the lead
-  magnet are Week 2 (with the booking link, the CRM and the tools); pillars Week 3; the channel Week
+  magnet are Week 2 (with the CRM and the tools; the Calendly booking link is Week 3); pillars Week 3; the channel Week
   4; the pipeline Week 5; onboarding Week 6. Collect raw material, say which week builds it, never
   imply a gap.
 - **The brand is its own chat in Week 3.** Setup names Week 2 at the close and never runs the brand chat.

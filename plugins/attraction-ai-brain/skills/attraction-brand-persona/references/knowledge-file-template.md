@@ -26,7 +26,7 @@ Licensed: [year] ([N] years)
 Before real estate: [one specific line — "former high-school teacher", "nine years selling cars"]
 Building: [a revenue share organization at a cloud brokerage / a local team / a local brokerage / a mix — and why, from "why do you want to build a revenue share organization?"]
 Attracts in: anywhere (never asked, never a limit)
-Booking link / primary CTA: [set in Week 2]
+Booking link / primary CTA: [set in Week 3 — Calendly]
 Social handles: [Instagram / YouTube / TikTok / LinkedIn / Facebook — as known]
 
 ## Their brokerage and why

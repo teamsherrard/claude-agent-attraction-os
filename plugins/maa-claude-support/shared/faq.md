@@ -1034,10 +1034,10 @@ name. If a real Priya is in your Top-50, she stays.
 
 **Q89. My channel description (or my video description) says "message me on Instagram". I thought the call was the main thing. (Week 5)**
 It is. That line came from an older build, on a Brain with no calendar link on file — it filled the gap with Instagram.
-Since 0.13.0 the calendar link — the Calendly page you set up in Week 2 — is the call in every copy-and-paste piece:
+Since 0.13.0 the calendar link — the Calendly page you set up in Week 3 — is the call in every copy-and-paste piece:
 "Book a call: [your calendar link]", never "message me on Instagram". If your Brain has no link yet, the channel step
-asks you for it once, at the start — "One thing I need from you: your calendar link" — and it goes into your Brain and
-every piece. The channel's links are exactly three, in this order: Book a call · Free guide · Instagram. To fix yours:
+asks you for it once, at the start — "One thing I need from you: your calendar link (the Calendly page you set up in
+Week 3)" — and it goes into your Brain and every piece. The channel's links are exactly three, in this order: Book a call · Free guide · Instagram. To fix yours:
 update the plugins, tell it "my booking link is …" in a new chat, then say "repair my channel for agents" with the link — the
 description and the links come back with the link in; your next video's description has it on line 1.
 
