@@ -227,9 +227,9 @@ ChatGPT-era "Minimum Tech Stack" video; ChatGPT prompt assets were updated for C
   (set up in Week 3 — the Week 3 Kit asks for the link once; many brokerages/CRMs include one) · Notion (optional content board).
 - **Not in this OS (so never a cost):** Descript (never — the editor is
   Riverside), Netlify/Zapier/Bitly build-alongs (those belong to the realtor cohort's funnel week).
-- **Higgsfield** is the member's own paid account, from Week 5, connected to Claude once as a custom connector
-  (Settings → Connectors → Add custom connector · name Higgsfield · address https://mcp.higgsfield.ai/mcp · Connect
-  and sign in). The member's AI clone and their YouTube thumbnails are made from it in the chat; each picture spends
+- **Higgsfield** is the member's own paid account, from Week 5, connected to Claude once from the connector
+  directory (Settings → Connectors → Higgsfield → Connect → sign in; the custom-connector address
+  https://mcp.higgsfield.ai/mcp only if it is not listed). The member's AI clone and their YouTube thumbnails are made from it in the chat; each picture spends
   a few of their Higgsfield credits, and its price is Higgsfield's own.
 - Third-party prices: their own sites are the authority — never quoted from memory.
 - Positioning rule: optional tools are presented as doors that open when needed, never as

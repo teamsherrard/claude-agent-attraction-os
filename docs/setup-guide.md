@@ -38,8 +38,8 @@ missing. Nobody starts over.
 - **A booking link for your partner call** (Week 3) — a free Calendly (one 30-minute Zoom event), or the one inside GoHighLevel; many brokerages and
   CRMs include one. Until then your Week 2 funnel's "Book a call" button points at its place and fills in the moment you paste the link.
 - **Zoom** for the private call — Google Meet or Teams works too.
-- **Higgsfield** (from Week 5, your own paid account, connected once in Settings → Connectors → Add custom connector:
-  name it Higgsfield, address `https://mcp.higgsfield.ai/mcp`, then Connect and sign in) — your AI clone and your
+- **Higgsfield** (from Week 5, your own paid account, connected once in Settings → Connectors → find Higgsfield → Connect → sign
+  in; not in your list? Add custom connector, name Higgsfield, address `https://mcp.higgsfield.ai/mcp`) — your AI clone and your
   YouTube thumbnails are made from it, right here in the chat. You never open Higgsfield yourself; each picture uses a
   few of your Higgsfield credits, and pictures are only made when you ask.
 
@@ -91,8 +91,8 @@ connection, or set up on a free Google account instead so nothing blocks you tod
 **Your CRM:** a Google Sheet needs no connection. You name your CRM in Week 2's tools conversation; GoHighLevel or
 Follow Up Boss connect when a system asks for them — not now.
 
-**Higgsfield (Week 5, not now):** from Week 5, your own paid account, connected once in Settings → Connectors → Add
-custom connector (name Higgsfield, address `https://mcp.higgsfield.ai/mcp`, Connect, sign in). It is what your AI
+**Higgsfield (Week 5, not now):** from Week 5, your own paid account, connected once in Settings → Connectors → find
+Higgsfield → Connect → sign in (not in your list? Add custom connector, address `https://mcp.higgsfield.ai/mcp`). It is what your AI
 clone and your YouTube thumbnails are made with; the YouTube sitting reminds you when it's time.
 
 ---
@@ -438,7 +438,7 @@ owns them and created only with your yes; every one is draft-only.
 | 3 | **Design Studio video kit** — one Claude Design skill (zip 08): the overlays your editor lays over every video (name card, the guide and call pop-ups, end cards, call-to-action banners in your words) and the spec your editor reads; registered with your editor in Week 4 (`register my video brand kit`) | `design my pop-ups` · `design my video kit` | — |
 | 4 | **ManyChat sequence templates** — required for your two keywords: install ManyChat yourself (the free plan starts you), import Mike's templates into your own account, then say the phrase and your short-form plugin writes out the steps. You never connect ManyChat to Claude | `set up my ManyChat` | — |
 | **5** (date to be confirmed) | **Plugin 6 · YouTube** — one phrase is the whole Week 5 sitting (section 7): your channel optimized for the agents you want to attract (two pieces to paste: the description and your three links — Book a call, your calendar link, is the call in every piece), your YouTube Game Plan (the four pillars; one video a week), your next 30 days on the YouTube tab of your board, your Monday Kickoff and its short email note, your first video complete — the script in both forms, the optimization, your three thumbnail ideas, in one document | `set up my YouTube for agents` | Monday Kickoff (Mondays; on the first Monday of the month it reviews last month too) — switched on with your one yes; a short email to your own address when something is ready and your mail is connected |
-| 5 | **No new upload.** Every video's document ends with your three thumbnail ideas (the words on it, the story, your face). Connect Higgsfield once (Settings → Connectors → Add custom connector — your own paid account), say `build my AI clone` once, then `make my thumbnail` makes the three finished pictures here in the chat. Your banner is the one your brand kit made in Week 3 | `build my AI clone` (once) · `make my thumbnail` | — |
+| 5 | **No new upload.** Every video's document ends with your three thumbnail ideas (the words on it, the story, your face). Connect Higgsfield once (Settings → Connectors → Higgsfield → Connect — your own paid account), say `build my AI clone` once, then `make my thumbnail` makes the three finished pictures here in the chat. Your banner is the one your brand kit made in Week 3 | `build my AI clone` (once) · `make my thumbnail` | — |
 | **6** | **Plugin 7 · Conversion & Sales** | `launch my conversion system` — one sitting: your enrollment call script, your presentation, your objection playbook, your Morning Call Prep, then two project steps (Context → Add Stacy's card; Instructions → Edit, paste the Stacy block under your seatbelt) and a new chat: tap the sound-wave icon and say `Stacy, train me` — the Sales Trainer plays the agent, scores you and makes you say it again, out loud, in your project; typed, `Launch Stacy, my sales trainer`. Then `train me` any day; `prep my call` before every partner call; `debrief my call` after | Morning Call Prep (daily; Mondays adds your follow-ups, the 1st adds anyone who went quiet) — ONE workflow |
 | 6 | **Plugin 8 · AI Admin** — one phrase, two messages: your first Morning Brief built from your Brain, calendar and inbox (today's calls with prep, inquiries with reply drafts, follow-ups drafted in your voice, content due, the week so far, three moves, one coaching note) and your pipeline at a glance — then one yes. Nothing is asked that your Brain already knows | `set up my attraction admin` | from one consent card: Morning Brief (extends your Debrief) · Daily Follow-Up Queue right after it · your Daily Debrief, if it isn't on yet |
 | **7** (bonus week, date to be confirmed) | **Plugin 9 · Events & Workshops** | `plan my workshop` | Post-Event Follow-Up |

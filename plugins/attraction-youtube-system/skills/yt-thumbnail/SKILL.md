@@ -57,9 +57,10 @@ over has all six:
 
 Look for the Higgsfield tools (`generate_image`, `media_upload`). If they are missing, say this once and wait:
 
-> "One two-minute setup first, once. In Claude go to Settings, then Connectors, then Add custom connector. Name it
-> Higgsfield, paste `https://mcp.higgsfield.ai/mcp`, press Connect and sign in to your Higgsfield account (it needs
-> a paid Higgsfield plan). Then say 'make my thumbnail' again."
+> "One two-minute setup first, once. In Claude go to Settings, then Connectors, find Higgsfield in the list and
+> press Connect, then sign in to your Higgsfield account (it needs a paid Higgsfield plan — the price is on
+> Higgsfield's own site). If Higgsfield is not in your list: Add custom connector, name it Higgsfield, address
+> `https://mcp.higgsfield.ai/mcp`, Connect, sign in. Then say 'make my thumbnail' again."
 
 ## Step 1 — The AI clone comes first (required)
 

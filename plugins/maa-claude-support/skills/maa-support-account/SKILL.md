@@ -56,7 +56,7 @@ money policies: `${CLAUDE_PLUGIN_ROOT}/shared/cohort-kb.md`.
     their CRM or brokerage tools).
   - **Never a cost in this OS:** Descript (never — the editor is Riverside),
     Netlify / Zapier (realtor-cohort build-alongs, not here).
-  - **Higgsfield:** the member's own paid account, from Week 5, connected once as a custom connector; their AI
+  - **Higgsfield:** the member's own paid account, from Week 5, connected once from Claude's connector directory; their AI
     clone and their YouTube thumbnails are made from it in the chat, and each picture spends a few of their
     Higgsfield credits (FAQ Q91). Its price is Higgsfield's own site's — never quoted from memory.
   - Third-party prices: the tool's own site is the authority — never quoted from memory. Optional

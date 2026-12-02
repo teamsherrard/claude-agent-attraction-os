@@ -539,8 +539,9 @@ the YouTube one included. So:
 ## 18. Thumbnails are made in the chat from the member's AI clone; the banner comes with the brand kit (the owner, 2026-11-14 · updated 2026-12-01)
 
 **Thumbnails (updated 2026-12-01).** The member never opens Higgsfield. The pictures still come from the member's own
-Higgsfield account — through the Higgsfield connector (Settings → Connectors → Add custom connector, name Higgsfield,
-address `https://mcp.higgsfield.ai/mcp`, Connect, sign in; a paid Higgsfield plan) — and they are made here, in the
+Higgsfield account — through the Higgsfield connector (Higgsfield is in Claude's connector directory: Settings → Connectors → find
+Higgsfield → Connect → sign in; the custom-connector address `https://mcp.higgsfield.ai/mcp` only as the fallback when it is
+not listed; a paid Higgsfield plan) — and they are made here, in the
 chat. Never Claude Design, never a design canvas. Three pieces:
 - **THE THUMBNAIL, the third part of every video's package (§0.8) = the three thumbnail IDEAS** — written with the
   script by `yt-script` Step 6 (inside the sitting, `yt-make-video` and the Monday Kickoff), the same block in the
