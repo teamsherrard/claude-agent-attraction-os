@@ -2,6 +2,10 @@
 
 All notable changes to the Agent Attraction OS marketplace. Versions are per plugin; the repo `VERSION` is the marketplace release.
 
+## [0.50.2] — 2026-12-02
+
+**The Higgsfield Connect card pops up in the chat (YouTube 0.14.2 · Support 0.2.31).** The owner: "They don't have to go around searching for it." When a member says "build my AI clone" or "make my thumbnail" and Higgsfield is not connected, the skill puts the Higgsfield card with its Connect button right under its message and says "press Connect on the card below and sign in". The sitting's close does the same. The Settings path is spoken only when no card can be shown; the custom-connector address only when Higgsfield is not listed at all.
+
 ## [0.50.1] — 2026-12-02
 
 **Higgsfield is in Claude's connector directory (YouTube 0.14.1 · Support 0.2.30).** Members connect it with Settings → Connectors → Higgsfield → Connect → sign in; no address to paste. The custom-connector address stays in every instruction as the fallback for an account where it is not listed. Nothing else changes.

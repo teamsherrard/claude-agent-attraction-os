@@ -27,15 +27,21 @@ thumbnails are made with a different model that takes the face photos directly a
 face photos: no ten-minute training, no training credits. Never call `show_characters` with action `train` in this
 skill. (The Brain's `Face model:` line stays "not needed".)
 
-## Step 0 — Is Higgsfield connected?
+## Step 0 — Is Higgsfield connected? (pop the connector up — never send them searching)
 
-Look for the Higgsfield tools (`generate_image_batch`, `media_upload`). If they are missing, say this once and wait —
-never a stop, never a detour to anything else:
+Look for the Higgsfield tools (`generate_image_batch`, `media_upload`). If they are missing, **put the Higgsfield
+Connect card in the chat yourself**: call the connector directory's search (`search_mcp_registry`, keyword
+"higgsfield") and then `suggest_connectors` with the Higgsfield entry it returned (keyword "thumbnails"). A card with a
+Connect button appears right under your message. Say this once and wait — never a stop, never a detour to anything
+else:
 
-> "One two-minute setup first, once. In Claude go to Settings, then Connectors, find Higgsfield in the list and
-> press Connect, then sign in to your Higgsfield account (it needs a paid Higgsfield plan — the price is on
-> Higgsfield's own site). If Higgsfield is not in your list: Add custom connector, name it Higgsfield, address
-> `https://mcp.higgsfield.ai/mcp`, Connect, sign in. Then say 'build my AI clone' again."
+> "One two-minute setup first, once. Press **Connect** on the Higgsfield card below and sign in to your Higgsfield
+> account (it needs a paid Higgsfield plan — the price is on Higgsfield's own site). Then say 'build my AI clone' again."
+
+If the directory tools are not available in this chat (no card can be shown), say the path instead, in the same
+breath: *"In Claude go to Settings, then Connectors, find Higgsfield in the list and press Connect, then sign in. (Not
+in your list? Add custom connector, name it Higgsfield, address `https://mcp.higgsfield.ai/mcp`.) Then say 'build my AI clone'
+again."*
 
 ## Step 1 — Is there a clone already?
 

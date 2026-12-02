@@ -53,14 +53,21 @@ over has all six:
 6. **The brokerage as a character.** The member's brokerage logo is a hero: on a building, a sign, a card or a glossy
    tile — as `identity/compliance.md` allows the brokerage's mark to appear.
 
-## Step 0 — Is Higgsfield connected?
+## Step 0 — Is Higgsfield connected? (pop the connector up — never send them searching)
 
-Look for the Higgsfield tools (`generate_image`, `media_upload`). If they are missing, say this once and wait:
+Look for the Higgsfield tools (`generate_image_batch`, `media_upload`). If they are missing, **put the Higgsfield
+Connect card in the chat yourself**: call the connector directory's search (`search_mcp_registry`, keyword
+"higgsfield") and then `suggest_connectors` with the Higgsfield entry it returned (keyword "thumbnails"). A card with a
+Connect button appears right under your message. Say this once and wait — never a stop, never a detour to anything
+else:
 
-> "One two-minute setup first, once. In Claude go to Settings, then Connectors, find Higgsfield in the list and
-> press Connect, then sign in to your Higgsfield account (it needs a paid Higgsfield plan — the price is on
-> Higgsfield's own site). If Higgsfield is not in your list: Add custom connector, name it Higgsfield, address
-> `https://mcp.higgsfield.ai/mcp`, Connect, sign in. Then say 'make my thumbnail' again."
+> "One two-minute setup first, once. Press **Connect** on the Higgsfield card below and sign in to your Higgsfield
+> account (it needs a paid Higgsfield plan — the price is on Higgsfield's own site). Then say 'make my thumbnail' again."
+
+If the directory tools are not available in this chat (no card can be shown), say the path instead, in the same
+breath: *"In Claude go to Settings, then Connectors, find Higgsfield in the list and press Connect, then sign in. (Not
+in your list? Add custom connector, name it Higgsfield, address `https://mcp.higgsfield.ai/mcp`.) Then say 'make my thumbnail'
+again."*
 
 ## Step 1 — The AI clone comes first (required)
 
