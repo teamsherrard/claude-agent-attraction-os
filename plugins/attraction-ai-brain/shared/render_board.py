@@ -668,6 +668,8 @@ def build_outer(ctx):
                 if sf['week_rows']:
                     body += '\n\n## This week\n' + '\n'.join('| %s | %s | %s |' % (r[0], r[1], r[2]) for r in [('Day', 'Post', 'Status')] + sf['week_rows'])
                 body += '\n\n## Your pillars\n' + (md_to_book(ctx['pillars_md'], demo) if (ctx['pillars_md'] and not is_template(ctx['pillars_md'])) else '@note: The Game Plan writes your pillars; say \u201cbuild my short-form game plan\u201d if this is empty.')
+                if sf.get('analytics'):
+                    body += '\n\n## Your analytics\n' + (('Read %s:\n' % long_date(sf['analytics'][0])) if sf['analytics'][0] else '') + '\n'.join('\u2022 ' + l_ for l_ in sf['analytics'][1]) + '\nFor a fresh read, the page and the full report, say \u201claunch my Instagram analytics\u201d.'
                 if sf['perf']:
                     body += '\n\n## Your last performance read\n' + sf['perf']
                 if sf['news'] or sf['batch_date']:
@@ -699,6 +701,8 @@ def build_outer(ctx):
                     body += '\n\n## This week’s video\n' + '\n'.join('| %s | %s | %s | %s |' % r for r in [('Date', 'Video', 'Kind', 'Status')] + y['week_rows'])
                 if y['kickoff']:
                     body += '\n\n## From your Monday Kickoff\n' + (('Week of %s:\n' % long_date(y['kickoff'][0])) if y['kickoff'][0] else '') + '\n'.join('• ' + l_ for l_ in y['kickoff'][1])
+                if y.get('analytics'):
+                    body += '\n\n## Your analytics\n' + (('Read %s:\n' % long_date(y['analytics'][0])) if y['analytics'][0] else '') + '\n'.join('\u2022 ' + l_ for l_ in y['analytics'][1]) + '\nFor a fresh read, the page and the full report, say \u201claunch my YouTube analytics\u201d.'
                 if y['review']:
                     body += '\n\n## Your last monthly review\n' + '\n'.join('• ' + l_ for l_ in y['review'][1])
                 if not (y['lanes'] or y['week_rows'] or y['tasks_on']):
@@ -1166,6 +1170,11 @@ def main():
         lines_ = [l.strip() for l in read(pf).split('\n') if l.strip() and not l.strip().startswith(('─', '═', '—', '[[', '▸'))]
         lines_ = [l for l in lines_[1:] if not (l.count('·') >= 2 and len(l) < 90 and re.search(r'\d{4}-\d\d-\d\d|\b(January|February|March|April|May|June|July|August|September|October|November|December)\b', l))]  # drop the meta line
         sf['perf'] = '\n'.join(lines_[:5])
+    sf['analytics'] = None
+    af_ = latest_export(brain, 'analytics-instagram-')
+    if af_:
+        als_ = [l.strip() for l in read(af_).split('\n') if l.strip() and not l.strip().startswith(('─', '═', '—', '[[', '▸'))]
+        sf['analytics'] = (date_in(os.path.basename(af_)), [clean(l_, demo) for l_ in als_[1:7]])
     nw = latest_export(brain, 'news-watch-')
     if nw:
         nl = [l.strip() for l in read(nw).split('\n') if l.strip() and not l.strip().startswith(('─', '═', '—', '[[', '▸'))]
@@ -1202,7 +1211,7 @@ def main():
         yweek = [r for d_, r in ydated if today <= d_ < today + dt.timedelta(days=7)]
         yup = yweek or [r for d_, r in ydated if d_ >= today][:3] or [r for _, r in ydated][:3]
         yt['week_rows'] = [(clean(r[2] or r[1], demo), clean(r[6], demo)[:70], clean(r[5], demo), clean(r[8], demo)) for r in yup[:5]]
-    for key_, pre_ in (('kickoff', 'youtube-kickoff-'), ('review', 'youtube-review-'), ('read', 'youtube-read-')):
+    for key_, pre_ in (('kickoff', 'youtube-kickoff-'), ('review', 'youtube-review-'), ('read', 'youtube-read-'), ('analytics', 'analytics-youtube-')):
         f_ = latest_export(brain, pre_)
         if f_:
             ls_ = [l.strip() for l in read(f_).split('\n') if l.strip() and not l.strip().startswith(('─', '═', '—', '[[', '▸'))]

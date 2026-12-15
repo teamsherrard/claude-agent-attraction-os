@@ -1087,3 +1087,18 @@ Easy to fix, and nothing you have is lost.
 - Each new picture uses a few of your Higgsfield credits
 
 Next step: when you're happy, upload all three in YouTube Studio under Test and compare — YouTube picks the winner.
+
+**Q93. How do I see my analytics? Does it work with Metricool, or do I need the live data connection? (Weeks 4 and 5)**
+Say one phrase in a new chat in your Agent Attraction project:
+
+- **"launch my Instagram analytics"** (or "tell me my short-form data") for your Reels, carousels and stories
+- **"launch my YouTube analytics"** for your channel
+- **"connect my YouTube numbers"** once, first, if you want your real view counts read for you
+
+Each read gives you three things: the full report in your Content folder, a page in the chat with your numbers
+as pictures, coaching points, ideas and what Mike would tell you, and your Brain Board updated. Metricool, the
+live data connection, or both all work: with both, Metricool gives your post numbers and best times, and the
+live connection adds watch time and audience. With neither, Claude reads the screenshots you add ("add my
+numbers"). Everything is read-only; nothing posts.
+
+Next step: say "launch my Instagram analytics" now; it tells you if anything needs connecting.

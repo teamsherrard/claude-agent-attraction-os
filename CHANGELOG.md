@@ -2,6 +2,16 @@
 
 All notable changes to the Agent Attraction OS marketplace. Versions are per plugin; the repo `VERSION` is the marketplace release.
 
+## [0.51.0] — 2026-12-14
+
+**Analytics in one phrase, with a page you can see (Short-Form 0.11.0 · YouTube 0.15.0 · Brain 0.9.32 · Support 0.2.33).** The owner: members say "launch my Instagram analytics", "tell me my short-form data" or "connect my YouTube numbers", and Cowork picks a skill by its name, so the phrases now have skills named after them. Every deep dive now ends with the full report, a page in the chat and the Brain Board updated.
+
+- **Three new skills, named after the phrase:** launch-my-instagram-analytics (Short-Form), launch-my-youtube-analytics and connect-my-youtube-numbers (YouTube). Each is a door into the existing analytics skill, run exactly as written there; nothing was renamed.
+- **The analytics page** (shared/render_analytics.py, identical in both plugins; the gate checks it): one self-contained page in a calm neutral look that suits every member, branded or not: the verdict and the one move, four numbers with their change, a trend chart, a bar chart, what started agent conversations, the best posts or videos, three coaching points, three ideas, what Mike would tell you (from his own playbook files only, never an invented quote or number) and the next seven days. Every number is one the dive already read; a missing number is left out, never estimated.
+- **The Brain Board** shows a "Your analytics" section on the Short-Form and YouTube pages, from the dive's analytics export.
+- **Metricool and the live data connection together:** Metricool gives post numbers and best times, the live connection adds watch time, audience and comments, never the same numbers twice (unchanged, now said in Support).
+- Support: FAQ Q93 (how to see your analytics), stack-map rows and skill counts.
+
 ## [0.50.3] — 2026-12-02
 
 **Each member's own thumbnail style (YouTube 0.14.3 · Brain 0.9.31 · Support 0.2.32).** The owner's patch of 2026-12-02 ("the three brands, one idea: that looks good"): with one fixed look, every member's thumbnails looked the same, above all members at the same brokerage. Now four things, and only four, follow the brand the member built in Week 3 — the colour world (their dominant colour tints the scene, their accent is the box), the type feel (classic serif · modern rounded · bold condensed italic), the box and arrow shape, and the scene mood (from their Creative direction's Photos and Energy). Worked out once from the Brain, written as one line in the brand file, the same on every thumbnail so the channel looks like one channel and like nobody else's. The member does nothing: no upload, no toggle. Brand files dropped into the chat win over an empty Brain. "Change my thumbnail style" rewrites the line; "redo my last thumbnails in my brand" remakes the last three in the style (asked once, credits). No brand yet → the bold yellow default and one line that says so. Tested on one story in three brands.
