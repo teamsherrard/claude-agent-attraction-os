@@ -101,7 +101,7 @@ say "── 5. shared files that must stay identical across plugins"
 python3 - <<'PY' || FAIL=1
 import glob,hashlib,collections,sys
 bad=False
-for name in ("render_doc.py","notion-board-spec.md","how-we-speak.md","ask-once-default.md","connectors.md","composio-data-engine.md"):
+for name in ("render_doc.py","notion-board-spec.md","how-we-speak.md","ask-once-default.md","connectors.md","composio-data-engine.md","render_analytics.py"):
     paths=sorted(glob.glob(f"plugins/*/shared/{name}"))
     if len(paths)<2: continue
     by=collections.defaultdict(list)
