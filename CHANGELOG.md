@@ -2,6 +2,10 @@
 
 All notable changes to the Agent Attraction OS marketplace. Versions are per plugin; the repo `VERSION` is the marketplace release.
 
+## [0.51.1] — 2026-12-15
+
+**YouTube analytics reads Metricool (YouTube 0.15.1 · Support 0.2.34).** The owner: many members already run Metricool, and "launch my YouTube analytics" only read the live data connection, Studio screenshots or the public channel. Now, when the member's channel is connected in Metricool, the YouTube read takes subscribers, views and watch time from Metricool first; the live data connection adds only what Metricool does not give (comments, the upload catalog); never the same number twice. Day-by-day counts that lag are "not in yet", never zero. "Connect my YouTube numbers" says the channel already comes through Metricool, with one proof line, and nothing to connect. Support's analytics answer says the same.
+
 ## [0.51.0] — 2026-12-14
 
 **Analytics in one phrase, with a page you can see (Short-Form 0.11.0 · YouTube 0.15.0 · Brain 0.9.32 · Support 0.2.33).** The owner: members say "launch my Instagram analytics", "tell me my short-form data" or "connect my YouTube numbers", and Cowork picks a skill by its name, so the phrases now have skills named after them. Every deep dive now ends with the full report, a page in the chat and the Brain Board updated.

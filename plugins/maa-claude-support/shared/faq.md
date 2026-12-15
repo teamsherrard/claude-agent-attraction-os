@@ -1093,12 +1093,14 @@ Say one phrase in a new chat in your Agent Attraction project:
 
 - **"launch my Instagram analytics"** (or "tell me my short-form data") for your Reels, carousels and stories
 - **"launch my YouTube analytics"** for your channel
-- **"connect my YouTube numbers"** once, first, if you want your real view counts read for you
+- **"connect my YouTube numbers"** once, first, if you want your real view counts read for you (if Metricool
+  already has your channel, it tells you so and there is nothing to connect)
 
 Each read gives you three things: the full report in your Content folder, a page in the chat with your numbers
 as pictures, coaching points, ideas and what Mike would tell you, and your Brain Board updated. Metricool, the
 live data connection, or both all work: with both, Metricool gives your post numbers and best times, and the
-live connection adds watch time and audience. With neither, Claude reads the screenshots you add ("add my
+live connection adds watch time and audience (on YouTube, Metricool gives subscribers, views and watch time, and the
+live connection adds comments). With neither, Claude reads the screenshots you add ("add my
 numbers"). Everything is read-only; nothing posts.
 
 Next step: say "launch my Instagram analytics" now; it tells you if anything needs connecting.

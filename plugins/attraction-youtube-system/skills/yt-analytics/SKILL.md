@@ -3,7 +3,7 @@ name: yt-analytics
 description: >
   YouTube numbers for the Agent Attraction YouTube System (Week 5) — measured in agent
   conversations, not views. Reads which videos produced agent comments, messages and booked calls
-  from the Brain's ledgers; joins them to how each video did from live data when connected, the
+  from the Brain's ledgers; joins them to how each video did from Metricool or live data when connected, the
   Studio screenshot pack or the public channel read; runs the deep dive on demand: growth, every
   video by topic, where viewers drop between watching and calling, the next 30 days at the member's
   pace. Owns the on-demand video read — how a video did, which videos agents named — and writes what
@@ -30,6 +30,8 @@ the plain names.
 
 ## Step 0 — Live numbers: use them only when they are already there (every dive, every read)
 Read the `Live data:` line of `identity/channel.md` first, then look at the tools in this session.
+- **Metricool reads the channel** (its tools are in this session and `getBrandSettings` shows a YouTube channel on
+  the member's brand) → that is live numbers already: use it (source 1 below), no connect line is ever needed for it.
 - **`active` on file AND the tools are here** → use them for this job (the data engine, read-only). The first call
   in a session may pop a permission box — say so one line before it.
 - **Anything else** (`not connected`, `declined`, no line, or `active` on file but the tools are not in this
@@ -46,6 +48,11 @@ The owner's ruling (2026-11-14): connecting is a named step the member takes on 
 time later — never part of the setup sitting, never something a task asks for halfway. The setup close names it
 once; this is what the phrase does. Told, never asked — look at the session and say the one case that is true
 (`${CLAUDE_PLUGIN_ROOT}/shared/composio-data-engine.md` → "THE NAMED CONNECT STEP" is the source):
+0. **Metricool already reads the channel** (Step 0's first case) → one line and one small read as proof, nothing to
+   connect: *"Your YouTube numbers already come through Metricool. I can see [channel name]: [N] subscribers, [N]
+   videos in the last 30 days. Say 'launch my YouTube analytics' for your full read."* Write `Live data: metricool
+   YYYY-MM-DD` to `identity/channel.md`. The member may still add the live connection later for comments; never
+   pushed.
 1. **The tools are not in this session** → the exact clicks, in ONE message, in the app's own words — the one place the
    service is named, because the member has to type it, so the sentence says what it is: *"This uses a service called
    Composio — it is what lets me read your YouTube numbers, and it only reads. In the left sidebar click Customize →
@@ -97,8 +104,15 @@ title's two CTAs take verbatim), `identity/goals.md` (the hours line — the ste
 quick read opens only the file the question needs; the video read (below) names its own.
 
 **Sources, best first, never blocked on any one — and every read says in one line which source it used:**
+0. **Metricool, when the member's YouTube channel is connected there** (Step 0 found it; the owner, 2026-12-15: many
+   members already run Metricool): read FIRST through `getAnalyticsAvailableMetrics` (what the brand exposes for
+   YouTube) then `getAnalyticsDataByMetrics` for the window — subscribers, views, watch time and likes, per video
+   where the brand exposes them. Per-video lists are the reliable read; day-by-day counts can lag a few days, so a
+   blank recent day is "not in yet", never zero. Read-only: never a scheduling or posting tool here. Metricool and
+   the live connection together: Metricool for the numbers, the live connection only for what Metricool does not
+   give (comments, the upload catalog) — never the same number twice.
 1. **The live data connection** (`${CLAUDE_PLUGIN_ROOT}/shared/composio-data-engine.md`, read-only): channel
-   stats, the upload catalog, per-video views/likes/length/date, playlists, comments (once; a 403 is said) — never
+   stats, the upload catalog, per-video views/likes/length/date, playlists, comments (once; a 403 is said; with Metricool on, only what Metricool does not give) — never
    other channels (Mike, 2026-11-23: no competition analysis reaches the member) — **only when Step 0 found it
    already active**; otherwise this source is skipped
    without a word here (Step 0's one closing line names the connect phrase). The sign-in itself — the click path,
